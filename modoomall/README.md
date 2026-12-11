@@ -1,6 +1,7 @@
 # 모두몰 홈페이지 (v0.2)
 
 > 임시 주소: https://jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/ , 추후 독립 저장소로 이전 가능
+> 짧은 주소(QR): tinyurl.com/264jtgqn → 같은 곳
 
 부평역 지하상가 「모두몰」 소개 홈페이지입니다. 서버 없이 파일만으로 열리는 정적 사이트입니다.
 
@@ -21,6 +22,8 @@
 | `office.html` | 지소 소개 |
 | `contact.html` | 문의·건의 |
 | `ads.html` | 광고·입점(분류별 배너 자리 100칸) |
+| `qr.html` | QR·알리기 — A4 인쇄용 QR 안내판(인쇄하기 단추) |
+| `qr/modoomall-QR.png` | 홈페이지 QR 코드(800×800, `tinyurl.com/264jtgqn`) |
 | `.nojekyll` | GitHub Pages가 밑줄 파일을 빼지 않게 하는 빈 파일 |
 | `assets/css/style.css` | 화면 꾸미기(색·크기·모바일 하단 탭) |
 | `assets/js/main.js` | 메뉴, 글씨 크기, 점포 검색, 안내도 크게 보기 |

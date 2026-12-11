@@ -785,3 +785,91 @@ a.chip{display:inline-block; text-decoration:none}
 .sponsorbox b{color:#fff}
 .sponsorbox__note{margin-top:14px !important; font-size:.82rem !important; color:#9fb0cc !important}
 @media (max-width:640px){ .sponsorbox{padding:22px 20px} }
+
+/* ---------- QR·짧은 주소 알리기 (푸터 위) ---------- */
+.qrband{background:var(--green-soft); border-top:1px solid #dbe6d7; padding:56px 0}
+.qrband__card{
+  display:grid; grid-template-columns:1fr auto; gap:36px; align-items:center;
+  background:#fff; border:1px solid var(--line); border-radius:var(--radius);
+  box-shadow:var(--shadow); padding:34px 38px;
+}
+.qrband__text h2{font-size:clamp(1.35rem,2.6vw,1.9rem); margin:0; letter-spacing:-.02em}
+.qrband__lead{margin:12px 0 0; color:var(--muted); font-size:.98rem; line-height:1.8; max-width:52ch}
+.qrband__url{
+  display:inline-block; margin:16px 0 0; font-size:clamp(1.25rem,2.6vw,1.9rem); font-weight:800;
+  letter-spacing:-.01em; color:var(--green-deep); border-bottom:3px solid var(--green); line-height:1.35;
+}
+.qrband__url:hover{color:var(--green-ink); border-bottom-color:var(--green-ink)}
+.qrband__note{margin:12px 0 0; font-size:.9rem; color:#4a5b4d}
+.qrband__acts{display:flex; flex-wrap:wrap; gap:10px; margin-top:20px}
+.qrband__qr{text-align:center; flex:none}
+.qrband__qr img{
+  width:150px; height:150px; margin:0 auto; padding:9px; background:#fff;
+  border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow);
+}
+.qrband__qr p{margin:8px 0 0; font-size:.78rem; font-weight:700; color:var(--green-ink); letter-spacing:.02em}
+@media (min-width:761px){
+  .qrband__qr{padding-left:36px; border-left:1px solid var(--line)}
+}
+@media (max-width:760px){
+  .qrband{padding:40px 0}
+  .qrband__card{grid-template-columns:1fr; gap:22px; padding:26px 20px; text-align:center; justify-items:center}
+  .qrband__lead{max-width:none}
+  .qrband__acts{justify-content:center}
+  .qrband__qr{order:-1}
+}
+
+/* ---------- QR 인쇄용 안내판 (qr.html) ---------- */
+.qrprint__bar{background:var(--gray-50); border-bottom:1px solid var(--line); padding:16px 0}
+.qrprint__bar .wrap{display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap}
+.qrprint__back{font-size:.92rem; font-weight:700; color:var(--green-ink)}
+.qrprint__back:hover{text-decoration:underline; text-underline-offset:4px}
+.qrprint__stage{background:var(--gray-50); padding:40px 0 56px}
+.qrprint__sheet{
+  width:min(720px, calc(100% - 32px)); margin:0 auto; background:#fff;
+  border:3px solid var(--navy); border-radius:20px; box-shadow:var(--shadow-lg);
+  padding:44px 40px 40px; text-align:center;
+}
+.qrprint__org{margin:0; font-size:.82rem; font-weight:800; letter-spacing:.06em; color:var(--green-ink)}
+.qrprint__title{margin:14px 0 0; font-size:clamp(1.7rem,4.2vw,2.5rem); letter-spacing:-.03em; line-height:1.25; color:var(--navy)}
+.qrprint__sub{margin:8px 0 0; font-size:clamp(1.05rem,2.6vw,1.3rem); font-weight:700; color:var(--green-deep)}
+.qrprint__qrwrap{margin:26px auto 0; width:min(340px,100%)}
+.qrprint__qr{width:100%; height:auto; margin:0 auto; image-rendering:pixelated}
+.qrprint__hint{margin:14px 0 0; font-size:.98rem; font-weight:700; color:#333b49}
+.qrprint__url{margin:6px 0 0}
+.qrprint__url a{
+  font-size:clamp(1.3rem,3.6vw,1.85rem); font-weight:800; letter-spacing:-.01em;
+  color:var(--green-deep); border-bottom:3px solid var(--green); line-height:1.5; word-break:break-all;
+}
+.qrprint__line{margin:18px 0 0; font-size:.92rem; color:#333b49}
+.qrprint__foot{margin:6px 0 0; font-size:.82rem; color:var(--muted)}
+.qrprint__howurl{margin:26px 0 0; font-size:.9rem; color:var(--muted)}
+.qrprint__howurl a{color:var(--green-deep); font-weight:800}
+@media (max-width:640px){
+  .qrprint__stage{padding:22px 0 30px}
+  .qrprint__sheet{padding:26px 18px 24px; border-width:2px; border-radius:16px}
+}
+
+/* 인쇄: 안내판 한 장만 A4에 담습니다 */
+@media print{
+  @page{size:A4 portrait; margin:12mm}
+  html, body{background:#fff !important}
+  body.page-qr{padding-bottom:0 !important}
+  .topbar, .header, .mobile-nav, .tabbar,
+  .qrprint__bar, .qrprint__how, .dirsec, .qrband, .footer{display:none !important}
+  .qrprint__stage{background:#fff !important; padding:0 !important}
+  .qrprint__sheet{
+    width:auto; max-width:none; margin:0; border:3px solid #111; border-radius:0; box-shadow:none;
+    padding:14mm 12mm; min-height:calc(297mm - 24mm);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+  }
+  .qrprint__org{font-size:11pt}
+  .qrprint__title{font-size:27pt; margin-top:6mm}
+  .qrprint__sub{font-size:15pt}
+  .qrprint__qrwrap{width:100mm; margin-top:10mm}
+  .qrprint__hint{font-size:13pt; margin-top:6mm}
+  .qrprint__url a{font-size:20pt}
+  .qrprint__line{font-size:11pt; margin-top:8mm}
+  .qrprint__foot{font-size:9.5pt}
+  *{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+}
