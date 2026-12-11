@@ -25,6 +25,9 @@
 | `qr.html` | QR·알리기 — A4 인쇄용 QR 안내판(인쇄하기 단추) |
 | `qr/modoomall-QR.png` | 홈페이지 QR 코드(800×800, `tinyurl.com/264jtgqn`) |
 | `.nojekyll` | GitHub Pages가 밑줄 파일을 빼지 않게 하는 빈 파일 |
+| `sitemap.xml` | 검색엔진에 알리는 사이트 지도(19쪽). `build.py`가 날짜를 넣어 자동 생성 |
+| `robots.txt` | 검색 로봇 허용 + 사이트 지도 위치. `build.py`가 자동 생성 |
+| `assets/og-cover.png` | 카카오톡·문자로 주소를 보냈을 때 뜨는 미리보기 그림(1200×630) |
 | `assets/css/style.css` | 화면 꾸미기(색·크기·모바일 하단 탭) |
 | `assets/js/main.js` | 메뉴, 글씨 크기, 점포 검색, 안내도 크게 보기 |
 | `assets/logo-modo-mall.png` | 로고(투명 배경) — 헤더·워터마크 |
@@ -107,6 +110,14 @@ AD_SLOTS = {"women": [{"name": "상호", "href": "https://…", "img": "assets/a
 - `HOTPLACES`에 넣은 만큼 카드가 늘고, 모자란 자리는 "추천 매장 자리"로 채워집니다.
 - `AD_SLOTS`는 분류 키 `women` `kids` `men` `acc` `etc` 에 dict를 넣으면 그 칸이 실제 배너로 바뀝니다(분류마다 20칸).
 - 배너 규격 720×240px(3:1), JPG/PNG, 1MB 이하.
+
+## 검색에 잡히게 하기 (2026-12-11)
+
+- 모든 쪽에 제목·설명·키워드·`canonical`·공유 카드(og/twitter)가 들어갑니다. 홈에는 구조화 데이터(이름·주소·전화·이용시간)도 있습니다.
+- `build.py`를 실행하면 `sitemap.xml`과 `robots.txt`가 함께 다시 만들어집니다.
+- 네이버 서치어드바이저·구글 서치콘솔에서 'HTML 태그' 방식으로 소유확인을 하면, 그 확인값을 `build.py` 맨 위 `VERIFY_NAVER` / `VERIFY_GOOGLE` 따옴표 안에 넣고 다시 빌드하면 모든 쪽에 자동으로 들어갑니다.
+- 등록 주소: 네이버 https://searchadvisor.naver.com · 구글 https://search.google.com/search-console
+- 사이트 지도 주소: https://jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/sitemap.xml
 
 ## 공개 주소 (GitHub Pages)
 
