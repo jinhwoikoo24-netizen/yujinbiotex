@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/sitemap.xml
