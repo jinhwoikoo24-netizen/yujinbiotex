@@ -193,3 +193,29 @@ git add -A && git commit -m "내용 수정" && git push
 - 협찬 확정 업체: 없음
 - 주변 병원·숙박·극장 안내는 협찬과 무관한 참고 정보로만 실었습니다.
 - 예식장은 상호가 자주 바뀌어 일반 명사로만 적었습니다(`NEARBY["wedding"]` 는 빈 배열).
+
+---
+
+## 매일 올리는 글 「모두몰 이야기」 (2026-12-13 시작)
+
+하루 세 편씩 안내 글을 올리는 구조입니다. 이 저장소의 `modoomall/` 폴더가 **공개 사이트의 원본**입니다(깃허브 Pages는 `gh-pages` 브랜치를 봅니다).
+
+| 파일 | 내용 |
+|---|---|
+| `contents.html` | 이야기 목록(자동 생성). 날짜별 카드 |
+| `story-{슬러그}.html` | 이야기 한 편(자동 생성) |
+| `content/{슬러그}.json` | 그 글의 제목·요약·주제 묶음·날짜·출처 |
+| `content/{슬러그}.html` | 그 글의 본문 조각(표·문답·목록) |
+| `data/stories.json` | 발행 대장(슬러그·제목·주소·글자수). 같은 슬러그·제목은 두 번 발행되지 않음 |
+| `tools/publish_stories.py` | 발행기. 아래 명령으로 실행 |
+
+```bash
+cd modoomall
+python3 tools/publish_stories.py --check    # 검사만 (600자 미만·출처 없음·중복이면 중단)
+python3 tools/publish_stories.py            # 발행 + 목록·첫화면 자리·꼬리말·사이트맵 갱신
+```
+
+- 공개 반영은 **두 브랜치 모두** 푸시해야 합니다: `git push origin main` 그리고 `git push origin main:gh-pages`.
+- 주제는 `/workspace/documents/2026-12-13-모두몰-콘텐츠-캘린더/캘린더.json`에서 고릅니다(하루 세 편, 서로 다른 주제 묶음).
+- **주의**: `documents/2026-12-11-모두몰-홈페이지/build.py`(이 저장소에는 없음)를 다시 돌리면 이야기 페이지·`contents.html`·사이트맵에 더한 줄이 지워집니다. 새 글은 위 `publish_stories.py`로만 올립니다.
+- 글 원칙: 확인된 사실만(출처는 인천시설공단·인천교통공사·인천투어·행정안전부 공개 자료 등), 600자 이상, 가짜 리뷰·조작 금지, 의료기관은 사실 정보만.
