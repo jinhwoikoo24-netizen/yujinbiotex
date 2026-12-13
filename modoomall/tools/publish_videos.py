@@ -121,7 +121,7 @@ CARD_CSS = """
 .ritem{border:1px solid var(--line); border-radius:var(--radius-sm); background:#fff; padding:16px 18px}
 .ritem a{font-weight:700; color:var(--ink); text-decoration:none; line-height:1.5}
 .ritem a:hover{color:var(--green-deep); text-decoration:underline}
-.ritem span{display:block; margin-top:6px; font-size:.85rem; color:#6b7280}
+.ritem>span{display:block; margin-top:6px; font-size:.85rem; color:#6b7280}
 @media (max-width:640px){
   .vgrid{grid-template-columns:1fr; gap:16px}
   .vbody{padding:16px 16px 18px}
