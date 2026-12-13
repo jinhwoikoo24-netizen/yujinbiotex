@@ -202,6 +202,9 @@ git add -A && git commit -m "내용 수정" && git push
 
 | 파일 | 내용 |
 |---|---|
+| `videos.html` | 「영상으로 보는 부평 지하상가」 — 영상 카드·읽을거리(자동 생성) |
+| `data/videos.json` | 영상 목록·읽을거리 원본. 영상 추가 방법은 `영상-추가-방법.md` |
+| `tools/publish_videos.py` | 영상 페이지 발행기. `python3 tools/publish_videos.py` |
 | `contents.html` | 이야기 목록(자동 생성). 날짜별 카드 |
 | `story-{슬러그}.html` | 이야기 한 편(자동 생성) |
 | `content/{슬러그}.json` | 그 글의 제목·요약·주제 묶음·날짜·출처 |
@@ -218,4 +221,5 @@ python3 tools/publish_stories.py            # 발행 + 목록·첫화면 자리�
 - 공개 반영은 **두 브랜치 모두** 푸시해야 합니다: `git push origin main` 그리고 `git push origin main:gh-pages`.
 - 주제는 `/workspace/documents/2026-12-13-모두몰-콘텐츠-캘린더/캘린더.json`에서 고릅니다(하루 세 편, 서로 다른 주제 묶음).
 - **주의**: `documents/2026-12-11-모두몰-홈페이지/build.py`(이 저장소에는 없음)를 다시 돌리면 이야기 페이지·`contents.html`·사이트맵에 더한 줄이 지워집니다. 새 글은 위 `publish_stories.py`로만 올립니다.
+- 영상 페이지는 `tools/publish_videos.py`로만 고칩니다(발행 전에 유튜브 oEmbed로 영상 존재·임베드 여부를 확인하고, 없는 영상은 카드에서 뺍니다). 영상 파일은 내려받아 올리지 않고 임베드·링크만 씁니다.
 - 글 원칙: 확인된 사실만(출처는 인천시설공단·인천교통공사·인천투어·행정안전부 공개 자료 등), 600자 이상, 가짜 리뷰·조작 금지, 의료기관은 사실 정보만.
