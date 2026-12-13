@@ -211,7 +211,7 @@ def render_page(videos, reading):
     head = build_head(head_part, PAGE_TITLE, PAGE_DESC, PAGE_URL, ld)
     cards = "\n".join(card(v) for v in videos)
     ritems = "".join(
-        '<li class="ritem"><a href="%s" target="_blank" rel="noopener">%s <span aria-hidden="true">↗</span></a>'
+        '<li class="ritem"><a href="%s" target="_blank" rel="noopener" title="새 창에서 열립니다">%s</a>'
         '<span>%s · %s</span></li>'
         % (r["url"], html.escape(r["title"]), html.escape(r["source"]), html.escape(r["date"]))
         for r in reading)
