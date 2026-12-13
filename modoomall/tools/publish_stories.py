@@ -226,7 +226,7 @@ def render_contents(ledger):
 def update_index_block(ledger):
     p = os.path.join(ROOT, "index.html")
     s = read(p)
-    latest = sorted(ledger, key=lambda x: (x["date"], x.get("order", 0)), reverse=True)[:3]
+    latest = sorted(ledger, key=lambda x: (x["date"], -x.get("order", 0)), reverse=True)[:3]
     cards = "".join(
         '<li><a href="story-%s.html"><span class="tag tag--coral">%s</span>'
         '<span class="t">%s</span><span class="d">%s</span></a></li>'
@@ -262,7 +262,7 @@ def update_footer_links():
             continue
         p = os.path.join(ROOT, fn)
         s = read(p)
-        if 'href="contents.html"' in s:
+        if '<li><a href="contents.html">모두몰 이야기</a></li>' in s:
             continue
         if '<li><a href="qr.html">QR·알리기</a></li>' in s:
             s = s.replace('<li><a href="qr.html">QR·알리기</a></li>',
