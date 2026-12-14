@@ -49,6 +49,7 @@ NAV = [
     ("index.html#business", "사업분야", "business"),
     ("index.html#tech", "기술", "tech"),
     ("news.html", "소식", "news"),
+    ("videos.html", "영상", "videos"),
     ("index.html#history", "연혁", "history"),
     ("index.html#contact", "오시는 길", "contact"),
 ]
@@ -339,7 +340,8 @@ def update_index(ledger):
 def update_sitemap(ledger):
     today = datetime.date.today().isoformat()
     latest = max([x["date"] for x in ledger], default=today)
-    urls = [(SITE, latest, "daily", "1.0"), (SITE + "news.html", latest, "daily", "0.9")]
+    urls = [(SITE, latest, "daily", "1.0"), (SITE + "news.html", latest, "daily", "0.9"),
+            (SITE + "videos.html", latest, "monthly", "0.8")]
     pages = (len(ledger) + PER_PAGE - 1) // PER_PAGE
     for p in range(2, pages + 1):
         urls.append((SITE + "news/page-%d.html" % p, latest, "daily", "0.6"))
