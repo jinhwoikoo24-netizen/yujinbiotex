@@ -35,7 +35,7 @@
   align-items:flex-start; justify-content:space-between; text-align:left}
 .qrprint__logo{display:block; height:40px; width:auto}
 .qrprint__headtitle{margin:12px 0 0; font-size:clamp(1.25rem,3.4vw,1.55rem); font-weight:800; letter-spacing:-.02em; color:#fff; line-height:1.3}
-.qrprint__headurl{margin:2px 0 0; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.78rem;
+.qrprint__headurl{margin:2px 0 0 auto; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.78rem;
   color:#c3cfe4; text-align:right; word-break:break-all; text-decoration:none; letter-spacing:.01em}
 .qrprint__headurl:hover{color:#fff; text-decoration:underline; text-underline-offset:3px}
 .qrprint__body{padding:34px 30px 30px; text-align:center}
@@ -59,7 +59,7 @@
   @page{size:A4 portrait; margin:10mm}
   .qrprint__sheet{width:auto; max-width:none; margin:0; border:0; border-radius:0; box-shadow:none; padding:0;
     min-height:calc(297mm - 20mm); display:flex; flex-direction:column; justify-content:flex-start}
-  .qrprint__head{padding:9mm 9mm 8mm; flex-wrap:nowrap}
+  .qrprint__head{padding:9mm 9mm 8mm; flex-wrap:wrap; row-gap:2mm}
   .qrprint__logo{height:13mm}
   .qrprint__headtitle{font-size:18pt; margin-top:3.5mm}
   .qrprint__headurl{font-size:8.5pt; align-self:flex-start}
