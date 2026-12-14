@@ -823,6 +823,10 @@ a.chip{display:inline-block; text-decoration:none}
 
 /* ---------- 첫 화면 대표 영상 카드 (KBS 다큐3일) ---------- */
 .qrtop__card--film{grid-template-columns:minmax(0,1fr) 214px; gap:26px}
+.qrtop__card--solo{grid-template-columns:minmax(0,1fr); margin-top:14px}
+/* 첫 화면 영상 카드를 위아래 두 장으로 나란히 붙였을 때 한 덩어리로 보이게 */
+.qrtop__card--solo .qrtop__film{grid-template-columns:minmax(0,330px) minmax(0,1fr)}
+@media (max-width:760px){.qrtop__card--solo .qrtop__film{grid-template-columns:minmax(0,1fr)}}
 .qrtop__film{display:grid; grid-template-columns:minmax(0,330px) minmax(0,1fr); gap:24px; align-items:center; min-width:0}
 .qrtop__frame{
   position:relative; display:block; width:100%; aspect-ratio:16/9; background:#0d1117;
