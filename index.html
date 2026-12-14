@@ -97,6 +97,19 @@
     border-radius:4px; padding:14px 16px; margin-top:28px;}
 
   footer{padding:34px 0 46px; text-align:center; color:var(--sub); font-size:13.5px;}
+
+  /* 최신 소식 */
+  .latest{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  .latest a{display:block; background:#fff; border:1px solid var(--line); border-radius:3px;
+    padding:20px 20px 22px; text-decoration:none; color:var(--ink);}
+  .latest a:hover{border-color:var(--accent);}
+  .latest .tag{margin-bottom:10px;}
+  .latest b{display:block; font-size:16.5px; line-height:1.55; margin-bottom:8px; font-weight:700;}
+  .latest .d{font-size:13px; color:var(--sub);}
+  @media(max-width:760px){.latest{grid-template-columns:1fr;}}
+  @media(max-width:640px){
+    nav a{font-size:14px; margin-left:12px;}
+  }
 </style>
 </head>
 <body>
@@ -108,6 +121,7 @@
       <a href="#about">회사소개</a>
       <a href="#business">사업분야</a>
       <a href="#tech">기술</a>
+      <a href="news.html">소식</a>
       <a href="#history">연혁</a>
       <a href="#contact">오시는 길</a>
     </nav>
@@ -237,6 +251,18 @@
   </div>
 </section>
 
+<!-- LATEST_NEWS:START -->
+<section id="news">
+  <div class="wrap">
+    <p class="eyebrow">NEWS</p>
+    <h2>최신 소식</h2>
+    <p class="lead">원단·공정·제품·업계 동향을 매일 다섯 편씩 올립니다.</p>
+    <div class="latest"><a href="news/dyeing-bath-penetration.html"><span class="tag">기능성 원단·가공 기술</span><b>염색조에 기능성 입자를 함께 넣는다는 것 — 표면 후가공과 무엇이 다른가</b><span class="d">2026-12-14</span></a><a href="news/seamless-underwear-how-to-choose.html"><span class="tag">제품·착용 상식</span><b>무봉제 속옷, 봉제선이 없으면 무엇이 달라지나 — 고를 때 보는 네 가지</b><span class="d">2026-12-14</span></a><a href="news/eu-unsold-textile-ban-2026.html"><span class="tag">섬유·패션 업계 동향</span><b>EU, 미판매 의류 폐기 금지 시행 — 2026년 7월 19일부터 대기업 적용</b><span class="d">2026-12-14</span></a></div>
+    <div style="margin-top:26px"><a class="tag" href="news.html" style="text-decoration:none">소식 전체 보기 →</a></div>
+  </div>
+</section>
+<!-- LATEST_NEWS:END -->
+
 <section id="contact" class="info">
   <div class="wrap">
     <p class="eyebrow">CONTACT</p>
@@ -257,7 +283,7 @@
 </section>
 
 <footer>
-  <div class="wrap">유진바이오텍스 · 대표 구진회 · 692-17-02862 · 032-511-6201</div>
+  <div class="wrap">유진바이오텍스 · 대표 구진회 · 692-17-02862 · 032-511-6201 · <a href="news.html" style="color:var(--sub)">소식·이야기</a></div>
 </footer>
 
 </body>

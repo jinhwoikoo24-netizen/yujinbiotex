@@ -1,0 +1,108 @@
+/* 유진바이오텍스 소식·이야기 — 회사 홈페이지와 같은 색·글꼴을 쓴다 (2026-12-14) */
+:root{
+  --ivory:#faf7f2; --beige:#efe7db; --greige:#cfc4b6; --line:#e3dad0;
+  --ink:#33302c; --sub:#6f675e; --accent:#8c7a63;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0; background:var(--ivory); color:var(--ink);
+  font-family:"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",sans-serif;
+  line-height:1.85; font-size:17px; -webkit-text-size-adjust:100%;
+}
+img{display:block; max-width:100%; height:auto;}
+.wrap{max-width:980px; margin:0 auto; padding:0 20px;}
+a{color:inherit;}
+
+/* 상단 */
+header{border-bottom:1px solid var(--line); background:var(--ivory);}
+header .wrap{display:flex; align-items:center; justify-content:space-between;
+  padding-top:16px; padding-bottom:16px; gap:12px; flex-wrap:wrap;}
+.brand{font-size:20px; letter-spacing:.02em; font-weight:700; text-decoration:none; color:var(--ink);}
+.brand small{display:block; font-size:11px; letter-spacing:.22em; color:var(--accent); font-weight:500;}
+nav.mainnav{display:flex; flex-wrap:wrap; gap:2px 18px;}
+nav.mainnav a{color:var(--sub); text-decoration:none; font-size:15px;}
+nav.mainnav a:hover{color:var(--ink);}
+nav.mainnav a[aria-current="page"]{color:var(--ink); font-weight:700; border-bottom:2px solid var(--greige);}
+@media(max-width:640px){
+  nav.mainnav{gap:0 12px;}
+  nav.mainnav a{font-size:14px;}
+}
+
+/* 머리말 */
+.pagehead{padding:44px 0 30px; border-bottom:1px solid var(--line);}
+.crumb{font-size:13.5px; color:var(--sub); margin-bottom:14px;}
+.crumb a{text-decoration:none; color:var(--sub);}
+.crumb span{margin:0 6px; color:var(--greige);}
+.tag{display:inline-block; font-size:12px; letter-spacing:.1em; color:var(--accent);
+  border:1px solid var(--greige); border-radius:2px; padding:2px 8px; margin-bottom:12px; background:#fff;}
+.pagehead h1{font-size:clamp(22px,3vw,31px); line-height:1.5; margin:0 0 14px; font-weight:700;}
+.pagehead .meta{font-size:14px; color:var(--sub); margin:0 0 16px;}
+.pagehead .lead{font-size:16.5px; color:var(--ink); background:#fff; border:1px solid var(--line);
+  border-left:4px solid var(--accent); border-radius:3px; padding:16px 18px; margin:0;}
+.pagehead .lead b{font-weight:700;}
+
+/* 본문 */
+.section{padding:46px 0;}
+.section--tight{padding:34px 0;}
+.prose{font-size:17px;}
+.prose h2{font-size:20px; margin:38px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line); line-height:1.5;}
+.prose h2:first-child{margin-top:0;}
+.prose h3{font-size:17.5px; margin:26px 0 8px;}
+.prose p{margin:0 0 18px;}
+.prose ul, .prose ol{margin:0 0 20px; padding-left:22px;}
+.prose li{margin-bottom:8px;}
+.prose table{width:100%; border-collapse:collapse; margin:8px 0 22px; font-size:15.5px;}
+.prose th, .prose td{border:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top;}
+.prose th{background:var(--beige); font-weight:700; white-space:nowrap;}
+.prose caption{caption-side:top; text-align:left; font-size:13.5px; color:var(--sub); padding-bottom:8px;}
+.prose small{font-size:13.5px; color:var(--sub);}
+.prose .note{background:#fff; border:1px solid var(--line); border-radius:3px; padding:14px 16px;
+  font-size:15px; color:var(--sub); margin:0 0 22px;}
+
+/* 목록 */
+.newslist{list-style:none; margin:0; padding:0;}
+.newslist li{border-bottom:1px solid var(--line); padding:22px 0;}
+.newslist li:first-child{padding-top:4px;}
+.newslist a{text-decoration:none; display:block;}
+.newslist a:hover h3{text-decoration:underline;}
+.newslist h3{margin:0 0 6px; font-size:18px; line-height:1.55; font-weight:700;}
+.newslist .sum{margin:0 0 8px; color:var(--sub); font-size:15.5px; line-height:1.75;}
+.newslist .line{font-size:13.5px; color:var(--sub);}
+.newslist .tag{margin:0 8px 0 0; font-size:11.5px; padding:1px 7px;}
+.daygroup{margin:34px 0 0; font-size:14px; letter-spacing:.08em; color:var(--accent); font-weight:700;}
+.pager{display:flex; gap:10px; flex-wrap:wrap; margin-top:30px;}
+.pager a, .pager span{font-size:14.5px; padding:9px 16px; border:1px solid var(--greige); border-radius:3px;
+  text-decoration:none; color:var(--sub); background:#fff;}
+.pager a:hover{border-color:var(--accent); color:var(--ink);}
+
+/* 근거·함께 보기 */
+.sources{background:#fff; border:1px solid var(--line); border-radius:3px; padding:20px 22px; margin:36px 0 0;}
+.sources h2{font-size:15px; letter-spacing:.08em; color:var(--accent); margin:0 0 12px; border:0; padding:0;}
+.sources ul{margin:0; padding-left:20px; font-size:14.5px; color:var(--sub);}
+.sources li{margin-bottom:7px;}
+.sources p{font-size:13.5px; color:var(--sub); margin:12px 0 0;}
+.sources .checked{margin-top:14px; padding-top:12px; border-top:1px solid var(--line);}
+
+.relgrid{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; margin-top:18px;}
+.relcard{display:block; background:#fff; border:1px solid var(--line); border-radius:3px; padding:18px 20px; text-decoration:none;}
+.relcard:hover{border-color:var(--accent);}
+.relcard b{display:block; font-size:16px; line-height:1.55; margin-bottom:6px;}
+.relcard span{font-size:13.5px; color:var(--sub);}
+
+.btnrow{display:flex; gap:10px; flex-wrap:wrap; margin-top:34px;}
+.btn{display:inline-block; font-size:15px; padding:11px 20px; border-radius:3px; text-decoration:none;
+  border:1px solid var(--greige); color:var(--ink); background:#fff;}
+.btn--dark{background:var(--ink); color:#fff; border-color:var(--ink);}
+.btn:hover{border-color:var(--accent);}
+
+footer{padding:34px 0 46px; text-align:center; color:var(--sub); font-size:13.5px; border-top:1px solid var(--line);}
+footer a{color:var(--sub);}
+
+/* 첫 화면 최신 소식 카드 */
+.latest{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+@media(max-width:760px){.latest{grid-template-columns:1fr;}}
+.latest a{display:block; background:#fff; border:1px solid var(--line); border-radius:3px; padding:20px 20px 22px; text-decoration:none;}
+.latest a:hover{border-color:var(--accent);}
+.latest .tag{margin-bottom:10px;}
+.latest b{display:block; font-size:16.5px; line-height:1.55; margin-bottom:8px; font-weight:700;}
+.latest span.d{font-size:13px; color:var(--sub);}
