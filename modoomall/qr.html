@@ -27,6 +27,53 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="stylesheet" href="assets/css/style.css">
+<style>
+/* QR 인쇄판 — A안: 남색 머리띠 + 초록 테두리 QR판 + 초록 띠 */
+.qrprint__sheet{width:min(640px, calc(100% - 32px)); margin:0 auto; background:#fff; border:0; border-radius:22px;
+  box-shadow:0 2px 6px rgba(17,20,24,.06), 0 24px 60px rgba(17,20,24,.12); padding:0; overflow:hidden; text-align:center}
+.qrprint__head{background:var(--navy); padding:30px 34px 32px; display:flex; flex-wrap:wrap; gap:14px 24px;
+  align-items:flex-start; justify-content:space-between; text-align:left}
+.qrprint__logo{display:block; height:40px; width:auto}
+.qrprint__headtitle{margin:12px 0 0; font-size:clamp(1.25rem,3.4vw,1.55rem); font-weight:800; letter-spacing:-.02em; color:#fff; line-height:1.3}
+.qrprint__headurl{margin:2px 0 0; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.78rem;
+  color:#c3cfe4; text-align:right; word-break:break-all; text-decoration:none; letter-spacing:.01em}
+.qrprint__headurl:hover{color:#fff; text-decoration:underline; text-underline-offset:3px}
+.qrprint__body{padding:34px 30px 30px; text-align:center}
+.qrprint__panel{display:inline-block; padding:16px; background:var(--green-soft); border-radius:22px}
+.qrprint__frame{display:inline-block; padding:14px; background:#fff; border:4px solid var(--green-deep); border-radius:10px}
+.qrprint__qr{display:block; width:min(340px,64vw); height:auto; image-rendering:pixelated}
+.qrprint__hint{margin:24px 0 0; font-size:clamp(1.15rem,3.2vw,1.42rem); font-weight:800; color:var(--navy); letter-spacing:-.02em}
+.qrprint__sub{margin:9px 0 0; font-size:1rem; color:#5b6472}
+.qrprint__pill{display:inline-block; margin:22px 0 0; padding:13px 24px; background:var(--green-deep); color:#fff;
+  font-size:clamp(.95rem,2.6vw,1.06rem); font-weight:800; letter-spacing:-.01em; border-radius:12px}
+.qrprint__org{margin:20px 0 0; font-size:.9rem; color:#6b7280}
+@media (max-width:640px){
+  .qrprint__head{padding:22px 20px 24px; gap:8px}
+  .qrprint__logo{height:32px}
+  .qrprint__headurl{text-align:left; font-size:.72rem}
+  .qrprint__body{padding:24px 16px 24px}
+  .qrprint__panel{padding:12px}
+  .qrprint__frame{padding:10px; border-width:3px}
+}
+@media print{
+  @page{size:A4 portrait; margin:10mm}
+  .qrprint__sheet{width:auto; max-width:none; margin:0; border:0; border-radius:0; box-shadow:none; padding:0;
+    min-height:calc(297mm - 20mm); display:flex; flex-direction:column; justify-content:flex-start}
+  .qrprint__head{padding:9mm 9mm 8mm; flex-wrap:nowrap}
+  .qrprint__logo{height:13mm}
+  .qrprint__headtitle{font-size:18pt; margin-top:3.5mm}
+  .qrprint__headurl{font-size:8.5pt; align-self:flex-start}
+  .qrprint__body{flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:6mm 9mm 8mm}
+  .qrprint__panel{padding:5mm; border-radius:7mm}
+  .qrprint__frame{padding:4mm; border-width:1.2mm}
+  .qrprint__qr{width:112mm}
+  .qrprint__hint{font-size:18pt; margin-top:8mm}
+  .qrprint__sub{font-size:11.5pt; margin-top:3mm}
+  .qrprint__pill{font-size:12.5pt; padding:3.5mm 7mm; margin-top:6mm; border-radius:3mm}
+  .qrprint__org{font-size:10pt; margin-top:5mm}
+  .qrprint__sheet, .qrprint__head, .qrprint__pill{-webkit-print-color-adjust:exact; print-color-adjust:exact}
+}
+</style>
 </head>
 <body class="page-qr">
 <a href="#main" class="sr-only">본문 바로가기</a>
@@ -75,16 +122,24 @@
 
 <section class="qrprint__stage">
   <div class="qrprint__sheet">
-    <p class="qrprint__org">소상공인연합회 부평구지회 부평역 지소</p>
-    <h1 class="qrprint__title">부평 지하도상가 모두몰</h1>
-    <p class="qrprint__sub">1,397개 가게를 한눈에</p>
-    <div class="qrprint__qrwrap">
-      <img class="qrprint__qr" src="qr/modoomall-QR.png" width="340" height="340" alt="부평 지하도상가 모두몰 홈페이지 QR 코드 · tinyurl.com/264jtgqn">
+    <div class="qrprint__head">
+      <div class="qrprint__headbrand">
+        <img class="qrprint__logo" src="assets/logo-modo-mall-white.png" alt="modoomall · 부평 지하도상가 모두몰">
+        <h1 class="qrprint__headtitle">부평 지하도상가 모두몰</h1>
+      </div>
+      <a class="qrprint__headurl" href="https://jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/">jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/</a>
     </div>
-    <p class="qrprint__hint">카메라로 찍어 보세요</p>
-    <p class="qrprint__url"><a href="https://tinyurl.com/264jtgqn">tinyurl.com/264jtgqn</a></p>
-    <p class="qrprint__line">5개 권역 · 1,397개 가게 · 10:00 ~ 22:00</p>
-    <p class="qrprint__foot">문의 소상공인연합회 부평구지회 부평역 지소 · 010-8448-6201</p>
+    <div class="qrprint__body">
+      <div class="qrprint__panel">
+        <div class="qrprint__frame">
+          <img class="qrprint__qr" src="qr/modoomall-QR.png" width="400" height="400" alt="부평 지하도상가 모두몰 홈페이지로 가는 QR 코드">
+        </div>
+      </div>
+      <p class="qrprint__hint">스마트폰 카메라로 찍어 보세요</p>
+      <p class="qrprint__sub">앱 설치 없이 바로 열립니다</p>
+      <p class="qrprint__pill">5개 권역 · 1,397개 점포 · 길찾기 · 품목 한눈에</p>
+      <p class="qrprint__org">소상공인연합회 부평구지회 부평역 지소</p>
+    </div>
   </div>
 </section>
 
@@ -93,14 +148,14 @@
     <div class="section-head">
       <span class="eyebrow">붙이는 방법</span>
       <h2>한 장으로 인쇄해 붙이기</h2>
-      <p>A4 한 장으로 인쇄됩니다. 색으로 나오면 더 잘 보입니다. 폰에서는 인쇄 버튼을 누른 뒤 'PDF로 저장'을 골라도 됩니다.</p>
+      <p>A4 한 장으로 인쇄됩니다. 인쇄 미리보기에서 '배경 그래픽'을 켜면 남색 머리띠와 초록 띠까지 그대로 나옵니다. 폰에서는 인쇄 버튼을 누른 뒤 'PDF로 저장'을 골라도 됩니다.</p>
     </div>
     <div class="trio">
       <div class="trio__a"><span class="trio__k">1단계</span><b>인쇄하기</b><span>위의 '인쇄하기' 버튼을 누르세요. 미리보기에서 QR이 한 장에 다 들어오는지 봅니다.</span></div>
       <div class="trio__a"><span class="trio__k">2단계</span><b>가게 앞에 붙이기</b><span>카운터, 가게 입구, 상가 안내판, 전단에 붙입니다.</span></div>
       <div class="trio__a"><span class="trio__k">3단계</span><b>손님께 한마디</b><span>“필요한 가게를 여기서 한 번에 찾을 수 있어요” 하고 건네면 됩니다.</span></div>
     </div>
-    <p class="qrprint__howurl">짧은 주소 <a href="https://tinyurl.com/264jtgqn">tinyurl.com/264jtgqn</a> · 인쇄가 어려우면 지소(010-8448-6201)로 전화 주세요.</p>
+    <p class="qrprint__howurl">주소 <a href="https://jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/">jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/</a> · 인쇄가 어려우면 지소(010-8448-6201)로 전화 주세요.</p>
   </div>
 </section>
 
