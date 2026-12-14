@@ -226,7 +226,8 @@ def render_contents(ledger):
 def update_index_block(ledger):
     p = os.path.join(ROOT, "index.html")
     s = read(p)
-    latest = sorted(ledger, key=lambda x: (x["date"], -x.get("order", 0)), reverse=True)[:3]
+    # 첫 화면에는 가장 최근 날짜의 글을 그날 올린 순서대로 다섯 편까지 보여 준다.
+    latest = sorted(ledger, key=lambda x: (x["date"], x.get("order", 0)), reverse=True)[:5]
     cards = "".join(
         '<li><a href="story-%s.html"><span class="tag tag--coral">%s</span>'
         '<span class="t">%s</span><span class="d">%s</span></a></li>'
