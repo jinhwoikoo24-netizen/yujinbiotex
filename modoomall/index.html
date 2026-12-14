@@ -103,20 +103,54 @@
 
 <section class="qrtop" aria-labelledby="qrtoph">
   <div class="wrap">
-    <div class="qrtop__card">
-      <div class="qrtop__text">
-        <span class="eyebrow">손에 들고 보는 안내 책자</span>
-        <h2 id="qrtoph">핸드폰으로 열어 두고 다니세요</h2>
-        <a class="qrtop__url" href="https://jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/">모두몰 바로가기</a>
-        <p class="qrtop__hint">핸드폰 카메라로 찍어 보세요</p>
-        <p class="qrtop__more"><a href="qr.html">가게·안내판에 붙일 QR 안내판 보기 →</a></p>
+    <div class="qrtop__card qrtop__card--film">
+      <!-- 첫 화면 대표 영상 — data/videos.json 의 SPVV_lVl_BA (KBS 다큐 공식 채널) -->
+      <div class="qrtop__film">
+        <div class="qrtop__frame" role="button" tabindex="0" data-yt="SPVV_lVl_BA" data-yt-title="[다큐3일] 세계 최대 땅 밑 세상 - 인천 부평지하상가 72시간 | KBS 2017.02.12" aria-label="영상 재생: KBS 다큐3일, 세계 최대 땅 밑 세상 - 인천 부평지하상가 72시간">
+          <img src="https://i.ytimg.com/vi/SPVV_lVl_BA/hqdefault.jpg" width="480" height="270" alt="KBS 다큐3일 「세계 최대 땅 밑 세상 - 인천 부평지하상가 72시간」 썸네일" loading="lazy">
+          <span class="qrtop__play" aria-hidden="true"><i>▶</i></span>
+          <span class="qrtop__len">51:11</span>
+        </div>
+        <div class="qrtop__filmcopy">
+          <span class="eyebrow">KBS2 다큐멘터리 3일 · 2017년 2월 12일 방송</span>
+          <h2 id="qrtoph">세계 최대 땅 밑 세상,<br>인천 부평지하상가 72시간</h2>
+          <p class="qrtop__hint">썸네일을 누르면 이 자리에서 바로 재생됩니다. 모두몰을 처음 보는 분께 먼저 보여 주세요.</p>
+          <p class="qrtop__more"><a href="videos.html">영상 8편 더 보기 →</a> · <a href="qr.html">가게·안내판에 붙일 QR 안내판 →</a></p>
+        </div>
       </div>
       <div class="qrtop__qr">
         <img src="qr/modoomall-QR.png" width="190" height="190" alt="부평 지하도상가 모두몰 홈페이지로 가는 QR 코드">
+        <p class="qrtop__qrnote"><b>모두몰 바로가기</b><br>폰 카메라로 찍어 열기</p>
+        <p class="qrtop__addr">jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/</p>
       </div>
     </div>
   </div>
 </section>
+<script>
+/* 첫 화면 대표 영상: 썸네일을 누르면 그 자리에서 유튜브를 틉니다(개인정보 보호 모드). */
+(function(){
+  function play(f){
+    if(!f || f.getAttribute('data-loaded')) return;
+    var id=f.getAttribute('data-yt'), t=f.getAttribute('data-yt-title')||'';
+    var ifr=document.createElement('iframe');
+    ifr.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+    ifr.title=t;
+    ifr.loading='lazy';
+    ifr.setAttribute('allowfullscreen','');
+    ifr.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+    ifr.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+    f.innerHTML='';
+    f.appendChild(ifr);
+    f.setAttribute('data-loaded','1');
+  }
+  document.querySelectorAll('.qrtop__frame').forEach(function(f){
+    f.addEventListener('click', function(){ play(f); });
+    f.addEventListener('keydown', function(e){
+      if(e.key==='Enter'||e.key===' '){ e.preventDefault(); play(f); }
+    });
+  });
+})();
+</script>
 
 <section class="hero">
   <div class="hero__wm" aria-hidden="true"></div>
@@ -494,9 +528,8 @@
       <div class="qrband__text">
         <span class="eyebrow">손님께 알리기</span>
         <h2 id="qrh">이 안내 책자를 손님께 알리기</h2>
-        <p class="qrband__lead">카메라로 QR을 찍거나 '모두몰 바로가기'를 눌러 바로 열 수 있습니다. 상가 입구·안내판·전단에 붙여 쓰세요.</p>
-        <a class="qrband__url" href="https://jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/">모두몰 바로가기</a>
-        <p class="qrband__note">상인 여러분께는 이 QR을 인쇄해 붙이시면 됩니다.</p>
+        <p class="qrband__lead">카메라로 QR을 찍으면 지금 이 화면(모두몰)이 열립니다. 상가 입구·안내판·전단에 붙여 쓰세요.</p>
+        <p class="qrband__note">주소 jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/ · 상인 여러분께는 이 QR을 인쇄해 붙이시면 됩니다.</p>
         <div class="qrband__acts">
           <a class="btn btn--primary" href="qr.html">인쇄할 수 있는 QR 안내판</a>
           <a class="btn btn--ghost" href="qr.html#how">붙이는 방법 보기</a>
