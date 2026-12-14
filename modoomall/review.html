@@ -181,10 +181,13 @@
 </nav>
 <script src="assets/js/main.js" defer></script>
 <script>
-/* 손님 글 게시판 — 구글 시트(공개)의 CSV를 읽어 카드로 보여 준다. 2026-12-14 */
 (function(){
+  /* 손님 글 게시판 — 구글 시트(공개)를 읽어 카드로 보여 준다. 2026-12-14
+     시트 주소는 탭 이름(sheet)과 탭 번호(gid) 두 가지로 차례로 시도하고,
+     브라우저가 막는 경우(CORS)를 대비해 JSONP 방식도 뒤이어 시도한다. */
   var SHEET_ID = '1kP7Ox4AzgvY8sETFPNXAQ37IG4adMt3wpE8XxX0L99g';
   var TAB = '구매 후기';
+  var GID = '164457596';
   var MODE = 'review';
   var list = document.getElementById('board');
   var statusEl = document.getElementById('board-status');
@@ -201,7 +204,7 @@
       var ch = text[i];
       if (q){
         if (ch === '"'){
-          if (text[i+1] === '"'){ cur += '"'; i++; } else { q = false; }
+          if (text[i + 1] === '"'){ cur += '"'; i++; } else { q = false; }
         } else { cur += ch; }
       } else {
         if (ch === '"'){ q = true; }
@@ -218,16 +221,16 @@
     s = String(s || '').trim();
     var m = s.match(/(\d{4})\D{1,2}(\d{1,2})\D{1,2}(\d{1,2})/);
     if (!m) return s;
-    return m[1] + '-' + ('0'+m[2]).slice(-2) + '-' + ('0'+m[3]).slice(-2);
+    return m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2);
   }
   function stars(v){
     var n = parseInt(v, 10); if (isNaN(n)) n = 0; n = Math.max(0, Math.min(5, n));
     var o = '';
-    for (var i = 0; i < 5; i++){ o += (i < n ? '★' : '☆'); }
-    return '<span class="stars" aria-label="별점 ' + n + '점(5점 만점)">' + o + ' <b>' + n + '</b></span>';
+    for (var i = 0; i < 5; i++){ o += (i < n ? '\u2605' : '\u2606'); }
+    return '<span class="stars" aria-label="\ubcc4\uc810 ' + n + '\uc810(5\uc810 \ub9cc\uc810)">' + o + ' <b>' + n + '</b></span>';
   }
   function card(r){
-    var name = (r[1] || '').trim() || '손님';
+    var name = (r[1] || '').trim() || '\uc190\ub2d8';
     var date = fmtDate(r[0]);
     if (MODE === 'review'){
       var item = (r[2] || '').trim();
@@ -255,25 +258,52 @@
       if (one){ html += one; n++; }
     }
     if (!html){
-      list.innerHTML = '<p class="bempty">아직 ' + (MODE === 'review' ? '후기' : '남겨 주신 글') + '가 없습니다. ' +
-        (MODE === 'review' ? '첫 후기를' : '한마디를') + ' 남겨 주세요.</p>';
+      list.innerHTML = '<p class="bempty">\uc544\uc9c1 ' + (MODE === 'review' ? '\ud6c4\uae30' : '\ub0a8\uaca8 \uc8fc\uc2e0 \uae00') + '\uac00 \uc5c6\uc2b5\ub2c8\ub2e4. ' +
+        (MODE === 'review' ? '\uccab \ud6c4\uae30\ub97c' : '\ud55c\ub9c8\ub514\ub97c') + ' \ub0a8\uaca8 \uc8fc\uc138\uc694.</p>';
     } else {
       list.innerHTML = html;
-      if (statusEl) statusEl.textContent = '모두 ' + n + '건';
+      if (statusEl) statusEl.textContent = '\ubaa8\ub450 ' + n + '\uac74';
     }
     shown = true;
   }
   function fail(){
     if (shown) return;
-    list.innerHTML = '<p class="bempty">글을 불러오지 못했습니다. 잠시 뒤 새로 고침해 주세요.</p>';
+    list.innerHTML = '<p class="bempty">\uae00\uc744 \ubd88\ub7ec\uc624\uc9c0 \ubabb\ud588\uc2b5\ub2c8\ub2e4. \uc7a0\uc2dc \ub4a4 \uc0c8\ub85c \uace0\uce68\ud574 \uc8fc\uc138\uc694.</p>';
     shown = true;
   }
-  function loadJSONP(){
+
+  var base = 'https://docs.google.com/spreadsheets/d/' + SHEET_ID + '/gviz/tq?tqx=out:';
+  var sel = ['&sheet=' + encodeURIComponent(TAB), '&gid=' + GID];
+  var tries = [];
+  for (var a = 0; a < sel.length; a++){ tries.push({kind: 'csv', sel: sel[a]}); }
+  for (var b = 0; b < sel.length; b++){ tries.push({kind: 'jsonp', sel: sel[b]}); }
+  var idx = 0;
+
+  function next(){
+    if (shown) return;
+    if (idx >= tries.length){ fail(); return; }
+    var t = tries[idx++];
+    if (t.kind === 'csv'){ loadCSV(base + 'csv' + t.sel); } else { loadJSONP(base + 'json' + t.sel); }
+  }
+  function loadCSV(url){
+    fetch(url, {cache: 'no-store'})
+      .then(function(r){ if (!r.ok) throw new Error('http ' + r.status); return r.text(); })
+      .then(function(t){
+        if (/^\s*</.test(t) || t.indexOf('accounts.google.com') !== -1) throw new Error('not csv');
+        var rows = parseCSV(t);
+        if (!rows.length) throw new Error('empty');
+        render(rows, true);
+      })
+      .catch(function(){ next(); });
+  }
+  function loadJSONP(url){
+    var done = false;
     window.google = window.google || {};
     google.visualization = google.visualization || {};
     google.visualization.Query = google.visualization.Query || {};
     google.visualization.Query.setResponse = function(resp){
-      if (!resp || !resp.table || !resp.table.rows){ fail(); return; }
+      done = true;
+      if (!resp || !resp.table || !resp.table.rows){ next(); return; }
       var rows = resp.table.rows.map(function(r){
         return (r.c || []).map(function(c){
           if (!c) return '';
@@ -284,18 +314,12 @@
       render(rows, false);
     };
     var s = document.createElement('script');
-    s.src = 'https://docs.google.com/spreadsheets/d/' + SHEET_ID + '/gviz/tq?tqx=out:json&sheet=' + encodeURIComponent(TAB);
-    s.onerror = fail;
+    s.src = url;
+    s.onerror = function(){ if (!done){ done = true; next(); } };
     document.head.appendChild(s);
-    setTimeout(function(){ if (!shown) fail(); }, 9000);
+    setTimeout(function(){ if (!done){ done = true; next(); } }, 6000);
   }
-  fetch('https://docs.google.com/spreadsheets/d/' + SHEET_ID + '/gviz/tq?tqx=out:csv&sheet=' + encodeURIComponent(TAB), {cache: 'no-store'})
-    .then(function(r){ if (!r.ok) throw new Error('http ' + r.status); return r.text(); })
-    .then(function(t){
-      if (/^\s*</.test(t) || t.indexOf('accounts.google.com') !== -1) throw new Error('not csv');
-      render(parseCSV(t), true);
-    })
-    .catch(loadJSONP);
+  next();
 })();
 </script>
 </body>
