@@ -1,0 +1,30 @@
+{
+  "slug": "denier-vs-count",
+  "h1": "데니어와 번수 — 실 굵기를 두 가지로 말하는 이유",
+  "title": "데니어와 번수 — 실 굵기를 두 단위로 말하는 이유와 환산",
+  "description": "데니어는 실 9,000m의 무게, 번수는 일정한 무게에 들어가는 실의 길이입니다. 숫자가 커질 때 굵어지는 단위와 가늘어지는 단위가 갈리는 이유, 텍스·데시텍스로의 환산과 원단 현장에서의 쓰임을 정리했습니다.",
+  "lead": "실 굵기는 지름으로 재지 않습니다. 데니어와 번수는 같은 굵기를 서로 반대 방향으로 세는 두 단위입니다. 숫자가 커지면 굵어지는 쪽과 가늘어지는 쪽이 갈리고, 그래서 현장에서 단위를 빠뜨리면 뜻이 뒤집힙니다.",
+  "date": "2026-12-15",
+  "axis": "E",
+  "slot": 5,
+  "tags": ["데니어", "번수", "용어"],
+  "checked": "2026-12-15",
+  "sources": [
+    {
+      "text": "ISO 1144:2016, 「Textiles — Universal system for designating linear density (Tex System)」 — 직접식·간접식의 구분, tex 1g/1km, 데니어 1g/9,000m와 tex 환산계수 0.1111 (2026-12-15 확인)",
+      "url": "https://www.iso.org/standard/70774.html"
+    },
+    {
+      "text": "Cotton Incorporated, 「Yarn Numbering Systems」 기술자료(TRI 1014) — 직접식·간접식 정의, 데니어 1g/9,000m, 면 번수 Ne 840야드/1파운드, 450데니어·1.5데니어 필라멘트 300가닥 예시, 9,000m 기준의 유래가 불분명하다는 서술 (2026-12-15 확인)",
+      "url": "https://www.cottoninc.com/wp-content/uploads/2017/12/TRI-1014-Yarn-Numbering-Systems.pdf"
+    },
+    {
+      "text": "Swicofil, 「Yarn numbering system and textile conversions」 — tex·dtex·데니어·Nm·Ne 정의와 상호 환산식(dtex→den 0.9배, Ne→tex 591/Ne, Nm→tex 1,000/Nm) (2026-12-15 확인)",
+      "url": "https://www.swicofil.com/commerce/basic-information/yarn-manual/yarn-numbering-systems"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 부위별 75데니어·100데니어 설계, 라이크라 원사 사용",
+      "url": ""
+    }
+  ]
+}

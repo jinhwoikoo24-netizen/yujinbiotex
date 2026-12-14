@@ -120,5 +120,176 @@
       "섬유 단위의 정의(1데니어 = 실 9,000m의 무게가 1g) — 이 글 5편 ‘원단 거래의 단위’ 참고"
     ],
     "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/seamless-underwear-how-to-choose.html"
+  },
+  {
+    "slug": "denier-vs-count",
+    "h1": "데니어와 번수 — 실 굵기를 두 가지로 말하는 이유",
+    "title": "데니어와 번수 — 실 굵기를 두 단위로 말하는 이유와 환산",
+    "description": "데니어는 실 9,000m의 무게, 번수는 일정한 무게에 들어가는 실의 길이입니다. 숫자가 커질 때 굵어지는 단위와 가늘어지는 단위가 갈리는 이유, 텍스·데시텍스로의 환산과 원단 현장에서의 쓰임을 정리했습니다.",
+    "lead": "실 굵기는 지름으로 재지 않습니다. 데니어와 번수는 같은 굵기를 서로 반대 방향으로 세는 두 단위입니다. 숫자가 커지면 굵어지는 쪽과 가늘어지는 쪽이 갈리고, 그래서 현장에서 단위를 빠뜨리면 뜻이 뒤집힙니다.",
+    "date": "2026-12-15",
+    "axis": "E",
+    "slot": 5,
+    "tags": [
+      "데니어",
+      "번수",
+      "용어"
+    ],
+    "chars": 1238,
+    "sources": [
+      {
+        "text": "ISO 1144:2016, 「Textiles — Universal system for designating linear density (Tex System)」 — 직접식·간접식의 구분, tex 1g/1km, 데니어 1g/9,000m와 tex 환산계수 0.1111 (2026-12-15 확인)",
+        "url": "https://www.iso.org/standard/70774.html"
+      },
+      {
+        "text": "Cotton Incorporated, 「Yarn Numbering Systems」 기술자료(TRI 1014) — 직접식·간접식 정의, 데니어 1g/9,000m, 면 번수 Ne 840야드/1파운드, 450데니어·1.5데니어 필라멘트 300가닥 예시, 9,000m 기준의 유래가 불분명하다는 서술 (2026-12-15 확인)",
+        "url": "https://www.cottoninc.com/wp-content/uploads/2017/12/TRI-1014-Yarn-Numbering-Systems.pdf"
+      },
+      {
+        "text": "Swicofil, 「Yarn numbering system and textile conversions」 — tex·dtex·데니어·Nm·Ne 정의와 상호 환산식(dtex→den 0.9배, Ne→tex 591/Ne, Nm→tex 1,000/Nm) (2026-12-15 확인)",
+        "url": "https://www.swicofil.com/commerce/basic-information/yarn-manual/yarn-numbering-systems"
+      },
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 부위별 75데니어·100데니어 설계, 라이크라 원사 사용",
+        "url": ""
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/denier-vs-count.html"
+  },
+  {
+    "slug": "homepage-born",
+    "h1": "홈페이지를 만든 날 — 2026년 12월 1일",
+    "title": "유진바이오텍스 홈페이지를 만든 날 — 2026년 12월 1일의 기록",
+    "description": "유진바이오텍스는 2026년 12월 1일 홈페이지를 열었습니다. 왜 필요했는지, 그날 오후에 무엇을 했는지, 보름 사이에 무엇이 바뀌었고 무엇이 아직 없는지를 날짜별로 정리했습니다.",
+    "lead": "유진바이오텍스는 2026년 12월 1일 회사 홈페이지를 열었습니다. 사업자등록증과 사업계획서에 있는 사실만으로 시작해 그날 오후에 공개 주소가 열렸고, 보름 뒤에는 매일 다섯 편의 글을 올리는 자리가 생겼습니다.",
+    "date": "2026-12-15",
+    "axis": "D",
+    "slot": 4,
+    "tags": [
+      "회사기록",
+      "홈페이지",
+      "연혁"
+    ],
+    "chars": 1226,
+    "sources": [
+      {
+        "text": "유진바이오텍스 홈페이지 제작 기록(2026-12-01) — 사업자등록증(개업일 2026-07-01)과 사업계획서를 바탕으로 소개 문구·연혁 작성, 이미지 8장 제작, 같은 날 13:47:42 공개 주소 응답 확인",
+        "url": ""
+      },
+      {
+        "text": "유진바이오텍스 홈페이지 변경 기록 — 2026-12-02 ‘복부 보정 팬티’를 ‘거들’로 수정, 2026-12-09 인사말 개편(5060→30~70대), 2026-12-14 소식·영상 칸 신설",
+        "url": ""
+      },
+      {
+        "text": "특허 출원 기록(2026-12-03) — 임시명세서 출원번호 10-2026-0249746, 등록 전",
+        "url": ""
+      },
+      {
+        "text": "유진바이오텍스 홈페이지(2026-12-15 확인) — 회사 정보 표(사업자등록번호 692-17-02862, 032-511-6201, 인천광역시 부평구 경인로1009번길 5)",
+        "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/"
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/homepage-born.html"
+  },
+  {
+    "slug": "polyester-125c",
+    "h1": "왜 125℃인가 — 폴리에스터 염색 온도와 기능 성분이 견디는 선",
+    "title": "폴리에스터 염색 온도 125℃ — 일반 130~140℃에서 내려 잡은 이유",
+    "description": "폴리에스터 고온염색은 보통 130~140℃에서 40~60분 합니다. 유진바이오텍스가 125℃·30분으로 낮춰 잡은 이유와, 온도 구간마다 섬유 속에서 벌어지는 일, 아직 확인하지 못한 부분을 정리했습니다.",
+    "lead": "폴리에스터는 100℃ 근처에서는 염료가 거의 들어가지 않아, 압력을 걸어 130~140℃로 올리는 고온염색을 씁니다. 유진바이오텍스는 그보다 낮은 125℃·30분을 택했습니다. 함께 넣은 콜라겐과 라이크라가 견디는 선 때문입니다.",
+    "date": "2026-12-15",
+    "axis": "A",
+    "slot": 1,
+    "tags": [
+      "염색온도",
+      "폴리에스터",
+      "공정"
+    ],
+    "chars": 1405,
+    "sources": [
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 염색조 125℃·30분, pH 4.5~5.5, 텐터 140~145℃, 콜라겐 50℃ 이하 투입 기재",
+        "url": ""
+      },
+      {
+        "text": "S. M. Burkinshaw·K. Liu, 「The roles of polymer relaxation phenomena, aqueous dye solubility and the physical properties of water in the mechanism of adsorption of a disperse dye on poly(ethylene terephthalate) fibres: Part 1」, Coloration Technology, 2022 — 폴리에스터의 유리전이 구간(<65℃, 65~110℃, 110~130℃)과 110~130℃ 구간에 흡착이 몰리는 점 (2026-12-15 확인)",
+        "url": "https://doi.org/10.1111/cote.12604"
+      },
+      {
+        "text": "S. M. Burkinshaw, 「The roles of elevated temperature and carriers in the dyeing of polyester fibres using disperse dyes: Part 1 fundamental aspects」, Coloration Technology, 2023 — 고온염색 110~130℃, 캐리어 염색 95~100℃, 90~130℃의 임계온도 구간 (2026-12-15 확인)",
+        "url": "https://doi.org/10.1111/cote.12715"
+      },
+      {
+        "text": "S. M. Burkinshaw, Physico-chemical Aspects of Textile Coloration 8.1.7(Dyeing of PES Fibres), Society of Dyers and Colourists — 130~140℃ 압력 염색 조건 (2026-12-15 확인)",
+        "url": "https://sdc.org.uk/wp-content/uploads/2026/01/Burkinshaw_book_Chpt8section.pdf"
+      },
+      {
+        "text": "대영산업(주) 기술연구소, 「분산염료에 의한 폴리에스테르섬유의 염색」 — 실무 고온염색 공정 pH 4.5~5.0, 130~140℃ 승온 후 40~60분 (2026-12-15 확인)",
+        "url": "http://www.youngartron.co.kr/artron/data/upload/temp/tech1/%EB%B6%84%EC%82%B0%EC%97%BC%EB%A3%8C%20%EC%9E%90%EB%A3%8C.pdf"
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/polyester-125c.html"
+  },
+  {
+    "slug": "textile-export-2026-11",
+    "h1": "2026년 11월 섬유 수출 9억 4,100만 달러 — 두 달 연속 늘었다",
+    "title": "2026년 11월 섬유 수출 9억 4,100만 달러 — 품목·지역별 흐름과 읽는 법",
+    "description": "산업통상부가 2026년 12월 1일 발표한 11월 수출입 동향에서 섬유류 수출은 9억 4,100만 달러로 전년 동월보다 5.2% 늘었습니다. 원료·사와 겨울 제품의 흐름, 지역별 증감, 통관 수출액을 읽을 때 주의할 점을 정리했습니다.",
+    "lead": "2026년 11월 섬유류 수출은 9억 4,100만 달러로 전년 같은 달보다 5.2% 늘었습니다. 9월 감소에서 10월 증가로 돌아선 뒤 두 달 연속입니다. 무엇이 늘었고 어디로 갔는지, 발표 원문의 숫자로 정리했습니다.",
+    "date": "2026-12-15",
+    "axis": "C",
+    "slot": 3,
+    "tags": [
+      "섬유수출",
+      "산업통상부",
+      "업계동향"
+    ],
+    "chars": 1203,
+    "sources": [
+      {
+        "text": "산업통상부, 「2026년 11월 수출입 동향」, 2026-12-01 — 20대 품목별 수출표(섬유 9.4억 달러, +5.2%), 섬유 원료·사 단가 상승과 패션제품 동절기 수요 설명 (2026-12-15 확인)",
+        "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view"
+      },
+      {
+        "text": "위 보도자료 첨부 「2026년 11월 수출입동향_3보_최종(수정)」 PDF 36쪽 — 월별 품목 수출 추이(섬유 941백만 달러·+5.2%, 10월 962·+24.7%, 9월 878·-6.8%), 11.1~25일 품목·지역별 세부(섬유사·직물·제품, 아시아·중국·미국), 석유화학 물량 285만 톤(-3.7%)·단가 1,492달러(+42.1%) (2026-12-15 확인)",
+        "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1c518cc2b46be58447d92230951193ec/778bdbf5db9ced7c8fd52756c00bf0cd"
+      },
+      {
+        "text": "KDI 경제교육·정보센터, 「2026년 11월 수출입 동향」 자료 목록(발표일 2026-12-01, 36쪽) — 원문 배포처 확인 (2026-12-15 확인)",
+        "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=290515"
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/textile-export-2026-11.html"
+  },
+  {
+    "slug": "why-take-off",
+    "h1": "보정 속옷을 왜 벗고 싶어지는가 — 압박과 자국",
+    "title": "보정 속옷이 불편한 이유 — 압력이 몰리는 네 자리와 자국 보는 법",
+    "description": "보정 속옷을 벗고 싶어지는 불편은 대개 특정 자리에서 시작됩니다. 압력이 몰리는 네 자리와 그 원인, 아침에 맞던 옷이 오후에 조여지는 이유, 입기 전에 스스로 확인할 다섯 가지를 정리했습니다.",
+    "lead": "보정 속옷이 서랍으로 들어가는 이유는 대개 하나입니다. 벗고 싶어서. 불편은 힘의 크기만이 아니라 그 힘이 걸리는 면적에서 옵니다. 압력이 몰리는 자리와, 하루 중 조여지는 시점을 보면 원인이 좁혀집니다.",
+    "date": "2026-12-15",
+    "axis": "B",
+    "slot": 2,
+    "tags": [
+      "보정속옷",
+      "압박",
+      "착용"
+    ],
+    "chars": 1238,
+    "sources": [
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 중장년 보정의류의 스틸본·강한 밴드 문제, 라이크라 원사 신축으로 감싸는 설계, 부위별 75·100데니어 설계",
+        "url": ""
+      },
+      {
+        "text": "유진바이오텍스 홈페이지 제품·기술 안내(2026-12-15 확인) — 와이어·스틸본을 쓰지 않는 무봉제 라인과 3D 입체 봉제",
+        "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/"
+      },
+      {
+        "text": "시제품·보정속옷 시장 조사 정리(2026-12-03 사내 자료) — 국내외 보정속옷이 스틸본과 강한 밴드 중심으로 설계되어 있는 점",
+        "url": ""
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/why-take-off.html"
   }
 ]

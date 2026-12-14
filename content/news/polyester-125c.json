@@ -1,0 +1,34 @@
+{
+  "slug": "polyester-125c",
+  "h1": "왜 125℃인가 — 폴리에스터 염색 온도와 기능 성분이 견디는 선",
+  "title": "폴리에스터 염색 온도 125℃ — 일반 130~140℃에서 내려 잡은 이유",
+  "description": "폴리에스터 고온염색은 보통 130~140℃에서 40~60분 합니다. 유진바이오텍스가 125℃·30분으로 낮춰 잡은 이유와, 온도 구간마다 섬유 속에서 벌어지는 일, 아직 확인하지 못한 부분을 정리했습니다.",
+  "lead": "폴리에스터는 100℃ 근처에서는 염료가 거의 들어가지 않아, 압력을 걸어 130~140℃로 올리는 고온염색을 씁니다. 유진바이오텍스는 그보다 낮은 125℃·30분을 택했습니다. 함께 넣은 콜라겐과 라이크라가 견디는 선 때문입니다.",
+  "date": "2026-12-15",
+  "axis": "A",
+  "slot": 1,
+  "tags": ["염색온도", "폴리에스터", "공정"],
+  "checked": "2026-12-15",
+  "sources": [
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 염색조 125℃·30분, pH 4.5~5.5, 텐터 140~145℃, 콜라겐 50℃ 이하 투입 기재",
+      "url": ""
+    },
+    {
+      "text": "S. M. Burkinshaw·K. Liu, 「The roles of polymer relaxation phenomena, aqueous dye solubility and the physical properties of water in the mechanism of adsorption of a disperse dye on poly(ethylene terephthalate) fibres: Part 1」, Coloration Technology, 2022 — 폴리에스터의 유리전이 구간(<65℃, 65~110℃, 110~130℃)과 110~130℃ 구간에 흡착이 몰리는 점 (2026-12-15 확인)",
+      "url": "https://doi.org/10.1111/cote.12604"
+    },
+    {
+      "text": "S. M. Burkinshaw, 「The roles of elevated temperature and carriers in the dyeing of polyester fibres using disperse dyes: Part 1 fundamental aspects」, Coloration Technology, 2023 — 고온염색 110~130℃, 캐리어 염색 95~100℃, 90~130℃의 임계온도 구간 (2026-12-15 확인)",
+      "url": "https://doi.org/10.1111/cote.12715"
+    },
+    {
+      "text": "S. M. Burkinshaw, Physico-chemical Aspects of Textile Coloration 8.1.7(Dyeing of PES Fibres), Society of Dyers and Colourists — 130~140℃ 압력 염색 조건 (2026-12-15 확인)",
+      "url": "https://sdc.org.uk/wp-content/uploads/2026/01/Burkinshaw_book_Chpt8section.pdf"
+    },
+    {
+      "text": "대영산업(주) 기술연구소, 「분산염료에 의한 폴리에스테르섬유의 염색」 — 실무 고온염색 공정 pH 4.5~5.0, 130~140℃ 승온 후 40~60분 (2026-12-15 확인)",
+      "url": "http://www.youngartron.co.kr/artron/data/upload/temp/tech1/%EB%B6%84%EC%82%B0%EC%97%BC%EB%A3%8C%20%EC%9E%90%EB%A3%8C.pdf"
+    }
+  ]
+}

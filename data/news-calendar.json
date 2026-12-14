@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 5,
-    "근거 확보": 47,
-    "조사 필요": 53
+    "발행": 10,
+    "근거 확보": 43,
+    "조사 필요": 52
   },
   "items": [
     {
@@ -92,8 +92,9 @@
       "slug": "polyester-125c",
       "title": "왜 125℃인가 — 폴리에스터 염색 온도와 기능 성분이 견디는 선",
       "angle": "온도를 올리면 빨라지지만 재료가 상한다",
-      "status": "근거 확보",
-      "sources_hint": "소개서 공정 조건, 12-03 배합 정리"
+      "status": "발행",
+      "sources_hint": "소개서 공정 조건, 12-03 배합 정리",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/polyester-125c.html"
     },
     {
       "id": "20261215-2",
@@ -104,8 +105,9 @@
       "slug": "why-take-off",
       "title": "보정 속옷을 왜 벗고 싶어지는가 — 압박과 자국",
       "angle": "현장에서 본 문제의식",
-      "status": "근거 확보",
-      "sources_hint": "소개서 2장"
+      "status": "발행",
+      "sources_hint": "소개서 2장",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/why-take-off.html"
     },
     {
       "id": "20261215-3",
@@ -116,8 +118,9 @@
       "slug": "textile-export-2026-11",
       "title": "2026년 11월 섬유 수출 9억 4,100만 달러 — 두 달 연속 늘었다",
       "angle": "품목·지역별 흐름과 읽는 법",
-      "status": "근거 확보",
-      "sources_hint": "산업통상부 「2026년 11월 수출입 동향」 2026-12-01"
+      "status": "발행",
+      "sources_hint": "산업통상부 「2026년 11월 수출입 동향」 2026-12-01",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/textile-export-2026-11.html"
     },
     {
       "id": "20261215-4",
@@ -128,8 +131,9 @@
       "slug": "homepage-born",
       "title": "홈페이지를 만든 날 — 2026년 12월 1일",
       "angle": "왜 회사 홈페이지가 필요했나",
-      "status": "근거 확보",
-      "sources_hint": "홈페이지 제작 기록"
+      "status": "발행",
+      "sources_hint": "홈페이지 제작 기록",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/homepage-born.html"
     },
     {
       "id": "20261215-5",
@@ -140,8 +144,9 @@
       "slug": "denier-vs-count",
       "title": "데니어와 번수 — 실 굵기를 두 가지로 말하는 이유",
       "angle": "장섬유와 방적사의 다른 단위",
-      "status": "조사 필요",
-      "sources_hint": "섬유 교재"
+      "status": "발행",
+      "sources_hint": "섬유 교재",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/denier-vs-count.html"
     },
     {
       "id": "20261216-1",
