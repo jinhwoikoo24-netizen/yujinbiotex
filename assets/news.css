@@ -56,6 +56,12 @@ nav.mainnav a[aria-current="page"]{color:var(--ink); font-weight:700; border-bot
 .prose th{background:var(--beige); font-weight:700; white-space:nowrap;}
 .prose caption{caption-side:top; text-align:left; font-size:13.5px; color:var(--sub); padding-bottom:8px;}
 .prose small{font-size:13.5px; color:var(--sub);}
+@media(max-width:640px){
+  .prose{font-size:16px;}
+  .prose table{font-size:14px;}
+  .prose th{white-space:normal;}
+  .prose th, .prose td{padding:8px 9px;}
+}
 .prose .note{background:#fff; border:1px solid var(--line); border-radius:3px; padding:14px 16px;
   font-size:15px; color:var(--sub); margin:0 0 22px;}
 
