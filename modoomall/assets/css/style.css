@@ -967,3 +967,24 @@ a.chip{display:inline-block; text-decoration:none}
   .qrprint__foot{font-size:9.5pt}
   *{-webkit-print-color-adjust:exact; print-color-adjust:exact}
 }
+
+/* ---------- 첫 화면 큰 제목: 부평 지하상가 ---------- */
+.bigtitle{background:linear-gradient(180deg,#fff 0%,#f4f7f2 100%); border-bottom:1px solid var(--line); padding:46px 0 40px; text-align:center}
+.bigtitle__kick{display:inline-block; margin:0 0 16px; font-size:.82rem; font-weight:800; letter-spacing:.16em; color:var(--green-ink); background:var(--green-soft); padding:8px 18px; border-radius:999px}
+.bigtitle__h{margin:0; font-size:clamp(2.6rem,8.2vw,5.4rem); font-weight:900; letter-spacing:-.05em; line-height:1.06; color:var(--navy)}
+.bigtitle__hl{display:inline-block; position:relative; z-index:0}
+.bigtitle__hl::after{content:""; position:absolute; left:-.02em; right:-.02em; bottom:.08em; height:.22em; background:var(--yellow); border-radius:.06em; z-index:-1}
+.bigtitle__sub{margin:20px 0 0; font-size:1.02rem; color:#3c444d; line-height:1.75}
+.bigtitle__sub b{color:var(--green-ink)}
+.bigtitle__ask{margin:22px 0 0; display:flex; flex-wrap:wrap; gap:12px 14px; align-items:center; justify-content:center; font-size:.98rem; font-weight:700; color:var(--navy)}
+.bigtitle__tel{display:inline-block; font-size:1.18rem; font-weight:900; color:var(--green-deep); text-decoration:underline; text-underline-offset:4px}
+.bigtitle__sep{color:#c8cdc4}
+.hero .hero__slogan{font-size:clamp(2.5rem,5.6vw,4rem); letter-spacing:-.055em; line-height:1.14; font-weight:800; color:var(--ink); margin:0}
+.hero .hero__slogan .hl-green{color:var(--green-deep)}
+@media (max-width:760px){
+  .bigtitle{padding:30px 0 26px}
+  .bigtitle__sub{font-size:.94rem; margin-top:14px}
+  .bigtitle__ask{gap:8px 10px; margin-top:16px; font-size:.9rem}
+  .bigtitle__tel{font-size:1.06rem}
+  .bigtitle__sep{display:none}
+}
