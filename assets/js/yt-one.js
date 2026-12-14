@@ -202,6 +202,14 @@
     rec.cover.classList.add('is-on');
     rec.cover.removeAttribute('aria-hidden');
     rec.frame.classList.add('is-covered');
+    /* 영상을 전체화면으로 보고 있었다면 덮개가 보이도록 전체화면을 풀어 줍니다 */
+    try {
+      var fs = document.fullscreenElement || document.webkitFullscreenElement || null;
+      if (fs && (fs === rec.iframe || (rec.frame.contains && rec.frame.contains(fs)))) {
+        var exit = document.exitFullscreen || document.webkitExitFullscreen;
+        if (exit) exit.call(document);
+      }
+    } catch (e) {}
   }
 
   /* ---------- 다시 보기 ---------- */
