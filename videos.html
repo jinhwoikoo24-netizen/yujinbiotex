@@ -64,16 +64,16 @@
 
 <section class="section section--tight">
   <div class="wrap">
-    <div class="vidguide"><p><b>보시는 방법</b> — 썸네일을 누르면 유튜브에서 그 영상이 열립니다. 영상을 우리 서버에 내려받아 다시 올리지 않고, 유튜브에 공개된 영상으로만 연결합니다.</p></div>
+    <div class="vidguide"><p><b>보시는 방법</b> — 썸네일을 누르면 이 화면에서 그 영상이 바로 재생됩니다. 영상을 우리 서버에 내려받아 다시 올리지 않고, 유튜브에 공개된 영상으로만 연결합니다.</p></div>
 
     <ul class="vidlist">
 
       <li class="vidcard">
-        <a class="vidthumb" href="https://www.youtube.com/watch?v=4VcBtzrhQAA" target="_blank" rel="noopener noreferrer external">
+        <div class="vidthumb" role="button" tabindex="0" data-yt="4VcBtzrhQAA" data-yt-title="환편 원단 편직 공정 (Knitting process)" aria-label="영상 재생: 환편 원단 편직 공정">
           <img src="https://i.ytimg.com/vi/4VcBtzrhQAA/hqdefault.jpg" alt="환편기에서 짜낸 원단을 손으로 살펴보는 장면" width="480" height="360" loading="lazy">
           <span class="playbadge" aria-hidden="true"><span>▶</span></span>
           <span class="viddur">2분 47초</span>
-        </a>
+        </div>
         <div class="vidbody">
           <span class="hw">01 · 원단·편직</span>
           <span class="tag">원단이 짜이는 과정</span>
@@ -85,11 +85,11 @@
       </li>
 
       <li class="vidcard">
-        <a class="vidthumb" href="https://www.youtube.com/watch?v=hR5Txqi2dx4" target="_blank" rel="noopener noreferrer external">
+        <div class="vidthumb" role="button" tabindex="0" data-yt="hR5Txqi2dx4" data-yt-title="섬유지식기초 4-4, 염색원리, 소재와 염료의 화학적 궁합" aria-label="영상 재생: 섬유지식기초 4-4, 염색원리">
           <img src="https://i.ytimg.com/vi/hR5Txqi2dx4/maxresdefault.jpg" alt="주황색과 노란색으로 염색된 원단 다발" width="1280" height="720" loading="lazy">
           <span class="playbadge" aria-hidden="true"><span>▶</span></span>
           <span class="viddur">3분 9초</span>
-        </a>
+        </div>
         <div class="vidbody">
           <span class="hw">02 · 염색·가공</span>
           <span class="tag">색이 드는 원리</span>
@@ -101,11 +101,11 @@
       </li>
 
       <li class="vidcard">
-        <a class="vidthumb" href="https://www.youtube.com/watch?v=tsSLgQOpV3s" target="_blank" rel="noopener noreferrer external">
+        <div class="vidthumb" role="button" tabindex="0" data-yt="tsSLgQOpV3s" data-yt-title="제봉선 없는 옷, 심리스 기술 / YTN 사이언스" aria-label="영상 재생: 제봉선 없는 옷, 심리스 기술">
           <img src="https://i.ytimg.com/vi/tsSLgQOpV3s/maxresdefault.jpg" alt="심리스(Seamless) 기술을 설명하는 YTN 사이언스 화면" width="1280" height="720" loading="lazy">
           <span class="playbadge" aria-hidden="true"><span>▶</span></span>
           <span class="viddur">3분 43초</span>
-        </a>
+        </div>
         <div class="vidbody">
           <span class="hw">03 · 무봉제·제품</span>
           <span class="tag">봉제선을 줄인 옷</span>
@@ -144,5 +144,7 @@
     <a href="index.html">회사 홈페이지</a> · <a href="news.html">소식·이야기 전체</a> · <a href="videos.html">영상·이야기</a>
   </div>
 </footer>
+<!-- 영상: 썸네일을 누르면 그 자리에서 재생, 끝나면 다음 영상 없이 「다시 보기」만 -->
+<script src="assets/js/yt-one.js" defer></script>
 </body>
 </html>

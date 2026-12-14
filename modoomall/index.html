@@ -160,31 +160,8 @@
     </div>
   </div>
 </section>
-<script>
-/* 첫 화면 대표 영상: 썸네일을 누르면 그 자리에서 유튜브를 틉니다(개인정보 보호 모드). */
-(function(){
-  function play(f){
-    if(!f || f.getAttribute('data-loaded')) return;
-    var id=f.getAttribute('data-yt'), t=f.getAttribute('data-yt-title')||'';
-    var ifr=document.createElement('iframe');
-    ifr.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
-    ifr.title=t;
-    ifr.loading='lazy';
-    ifr.setAttribute('allowfullscreen','');
-    ifr.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
-    ifr.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
-    f.innerHTML='';
-    f.appendChild(ifr);
-    f.setAttribute('data-loaded','1');
-  }
-  document.querySelectorAll('.qrtop__frame').forEach(function(f){
-    f.addEventListener('click', function(){ play(f); });
-    f.addEventListener('keydown', function(e){
-      if(e.key==='Enter'||e.key===' '){ e.preventDefault(); play(f); }
-    });
-  });
-})();
-</script>
+<!-- 영상: 썸네일을 누르면 그 자리에서 재생, 끝나면 다음 영상 없이 「다시 보기」만 (../assets/js/yt-one.js) -->
+<script src="../assets/js/yt-one.js" defer></script>
 
 <section class="hero">
   <div class="hero__wm" aria-hidden="true"></div>
