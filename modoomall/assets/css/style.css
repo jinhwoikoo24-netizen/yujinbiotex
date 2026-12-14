@@ -857,6 +857,7 @@ a.chip{display:inline-block; text-decoration:none}
   .qrtop__filmcopy h2{font-size:1.12rem}
   .qrtop__filmcopy .qrtop__hint{font-size:.9rem}
   .qrtop__filmcopy .qrtop__more{display:block; margin-top:10px}
+  .qrtop__filmcopy .qrtop__more a{display:inline-block; white-space:nowrap}
   .qrtop__qrnote{font-size:.8rem}
 }
 
