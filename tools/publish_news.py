@@ -219,7 +219,7 @@ def render_list(ledger, page, pages):
         out.append(
             '<li><a href="%s"><span class="tag">%s</span><h3>%s</h3>'
             '<p class="sum">%s</p><p class="line">%s · %s</p></a></li>'
-            % (pp + ("news/%s.html" % it["slug"] if page == 1 else "%s.html" % it["slug"]),
+            % (("news/%s.html" % it["slug"]) if page == 1 else ("%s.html" % it["slug"]),
                html.escape(AXES.get(it.get("axis", ""), "")), html.escape(it["h1"]),
                html.escape(it["description"]), it["date"], html.escape(AXES.get(it.get("axis", ""), ""))))
     # 날짜 묶음마다 ul 을 닫아 준다
