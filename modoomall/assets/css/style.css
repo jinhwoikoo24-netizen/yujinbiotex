@@ -1265,7 +1265,7 @@ h2{font-weight:900}
 }
 /* 좌우 여백에 고정 — 화면 가운데 1200px 본문 바깥으로 12px 띄워 붙인다.
    화면이 좁아지면 본문 밖으로 밀려 잘리므로 글자를 덮지 않는다. */
-.sdeco__i[data-warm]{opacity:.72}
+.sdeco__i[data-warm]{opacity:.75; filter:drop-shadow(0 0 14px rgba(255,214,170,.16))}
 .sdeco__i--l{right:calc(50% + 612px)}
 .sdeco__i--r{left:calc(50% + 612px)}
 @media (max-width:1439px){ .sdeco{display:none} }
