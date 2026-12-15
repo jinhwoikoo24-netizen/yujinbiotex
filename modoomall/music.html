@@ -83,8 +83,8 @@
 .songcard__acts{display:flex; gap:12px; flex-wrap:wrap}
 .songcard__note{margin:18px 0 0; font-size:1rem; color:var(--muted-2); line-height:1.8}
 .vgrid2{display:grid; grid-template-columns:1.55fr .75fr; gap:26px; align-items:start}
-.vplayer{width:100%; display:block; border:1px solid var(--line); border-radius:var(--radius-sm); background:#0d1117}
-.vplayer--short{max-width:360px}
+.vplayer{width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; display:block; border:1px solid var(--line); border-radius:var(--radius-sm); background:#0d1117}
+.vplayer--short{max-width:360px; aspect-ratio:9/16}
 .vcap{margin:12px 0 0; font-size:1.02rem; color:var(--muted); line-height:1.7}
 .vcap b{color:var(--ink)}
 .lybox{border:1px solid var(--line); border-radius:var(--radius); background:var(--card); padding:34px 38px}
@@ -149,14 +149,14 @@
     </div>
     <div class="vgrid2">
       <div>
-        <video class="vplayer" controls preload="metadata" poster="assets/music-poster.jpg" playsinline width="1920" height="1080">
+        <video class="vplayer" controls preload="metadata" poster="assets/music-poster.jpg" playsinline>
           <source src="assets/video/모두몰-부평-노래영상.mp4" type="video/mp4">
           이 브라우저에서는 영상을 바로 재생할 수 없습니다. <a href="assets/video/모두몰-부평-노래영상.mp4">영상 파일 내려받기</a>
         </video>
         <p class="vcap"><b>가로 영상</b> &middot; 1분 47초 &middot; 1920&times;1080 &middot; 홈페이지&middot;유튜브에 올릴 때</p>
       </div>
       <div>
-        <video class="vplayer vplayer--short" controls preload="metadata" poster="assets/music-poster-세로.jpg" playsinline width="1080" height="1920">
+        <video class="vplayer vplayer--short" controls preload="metadata" poster="assets/music-poster-세로.jpg" playsinline>
           <source src="assets/video/모두몰-부평-노래영상-세로.mp4" type="video/mp4">
           <a href="assets/video/모두몰-부평-노래영상-세로.mp4">영상 파일 내려받기</a>
         </video>
