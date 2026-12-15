@@ -1,0 +1,30 @@
+{
+  "slug": "eu-dpp",
+  "h1": "EU 디지털 제품 여권(DPP) — 섬유에 붙으면 무엇이 달라지나",
+  "title": "EU 디지털 제품 여권(DPP)과 섬유 — 2027년 위임법, 그 뒤 18개월",
+  "description": "유럽연합의 디지털 제품 여권(DPP)이 섬유 의류에 어떻게 붙는지, 에코디자인 규정(ESPR)의 조문과 집행위원회·JRC 자료로 정리했습니다. 등록부 일정, 섬유에 실릴 정보, 원단 공급자가 남겨야 할 기록과 아직 확정되지 않은 부분을 함께 적었습니다.",
+  "lead": "유럽연합은 제품마다 정보를 담은 디지털 제품 여권(DPP)을 붙이는 제도를 ESPR 규정으로 밀고 있습니다. 섬유 의류 위임법은 2027년 4분기 채택이 예정돼 있고, 위임법은 발효 뒤 최소 18개월이 지나야 적용되므로 실제 의무는 2029년 무렵이 됩니다. 원단·의류를 유럽에 대는 회사라면 지금부터 남겨야 할 기록이 있습니다.",
+  "date": "2026-12-16",
+  "axis": "C",
+  "slot": 3,
+  "tags": ["EU", "DPP", "ESPR", "수출"],
+  "checked": "2026-12-16",
+  "sources": [
+    {
+      "text": "Regulation (EU) 2024/1781 (ESPR) — 제9조(DPP가 있어야 시장에 출시 가능, 데이터는 정확·완전·최신), 제10조(고유 제품식별자·데이터 매체 부착·개방 표준·고객 개인정보는 동의 없이 저장 금지), 제13조(2026-07-19까지 등록부 설치, 사업자가 고유 식별자 등록), 제4조 4항(위임법 적용일은 발효 뒤 18개월 이전일 수 없음) (2026-12-16 확인)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781"
+    },
+    {
+      "text": "European Commission, 「Digital Product Passport」 — 2026년 7월 등록부 체계, 2026-07-20 등록부 운영 개시, 2026년 11월 나머지 두 표준 집행결정, 2027년 2월 18일 배터리 의무화, 2027년 3~4분기 섬유·알루미늄·타이어 위임법 채택, 위임법 채택 뒤 최소 18개월 전환기간 (2026-12-16 확인)",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en"
+    },
+    {
+      "text": "European Commission, 「Textile Apparel and the Digital Product Passport」 — 섬유 DPP 요건은 에코디자인 요건과 같은 위임법에서 정함, QR 등 데이터 매체와 온라인 판매점에서 접근, 예상 정보 항목(제품 식별·특성, 섬유 조성, 사용·수리·유지, 재사용·재판매·분해·재활용·폐기, 원산지, 사업자 식별), 2027년 4분기 위임법 채택 예정 (2026-12-16 확인)",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en"
+    },
+    {
+      "text": "European Commission JRC Product Bureau, 「Textile products」 — 섬유 예비연구 최종 초안과 섬유 의류 DPP 내용 연구 최종 초안을 2026-12-08 게시, 추가 협의 대상 아님, JRC 최종 발간 전 편집·서식 검토 예정 (2026-12-16 확인)",
+      "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/project-plan"
+    }
+  ]
+}

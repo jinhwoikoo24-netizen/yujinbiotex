@@ -291,5 +291,192 @@
       }
     ],
     "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/why-take-off.html"
+  },
+  {
+    "slug": "eu-dpp",
+    "h1": "EU 디지털 제품 여권(DPP) — 섬유에 붙으면 무엇이 달라지나",
+    "title": "EU 디지털 제품 여권(DPP)과 섬유 — 2027년 위임법, 그 뒤 18개월",
+    "description": "유럽연합의 디지털 제품 여권(DPP)이 섬유 의류에 어떻게 붙는지, 에코디자인 규정(ESPR)의 조문과 집행위원회·JRC 자료로 정리했습니다. 등록부 일정, 섬유에 실릴 정보, 원단 공급자가 남겨야 할 기록과 아직 확정되지 않은 부분을 함께 적었습니다.",
+    "lead": "유럽연합은 제품마다 정보를 담은 디지털 제품 여권(DPP)을 붙이는 제도를 ESPR 규정으로 밀고 있습니다. 섬유 의류 위임법은 2027년 4분기 채택이 예정돼 있고, 위임법은 발효 뒤 최소 18개월이 지나야 적용되므로 실제 의무는 2029년 무렵이 됩니다. 원단·의류를 유럽에 대는 회사라면 지금부터 남겨야 할 기록이 있습니다.",
+    "date": "2026-12-16",
+    "axis": "C",
+    "slot": 3,
+    "tags": [
+      "EU",
+      "DPP",
+      "ESPR",
+      "수출"
+    ],
+    "chars": 1605,
+    "sources": [
+      {
+        "text": "Regulation (EU) 2024/1781 (ESPR) — 제9조(DPP가 있어야 시장에 출시 가능, 데이터는 정확·완전·최신), 제10조(고유 제품식별자·데이터 매체 부착·개방 표준·고객 개인정보는 동의 없이 저장 금지), 제13조(2026-07-19까지 등록부 설치, 사업자가 고유 식별자 등록), 제4조 4항(위임법 적용일은 발효 뒤 18개월 이전일 수 없음) (2026-12-16 확인)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781"
+      },
+      {
+        "text": "European Commission, 「Digital Product Passport」 — 2026년 7월 등록부 체계, 2026-07-20 등록부 운영 개시, 2026년 11월 나머지 두 표준 집행결정, 2027년 2월 18일 배터리 의무화, 2027년 3~4분기 섬유·알루미늄·타이어 위임법 채택, 위임법 채택 뒤 최소 18개월 전환기간 (2026-12-16 확인)",
+        "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en"
+      },
+      {
+        "text": "European Commission, 「Textile Apparel and the Digital Product Passport」 — 섬유 DPP 요건은 에코디자인 요건과 같은 위임법에서 정함, QR 등 데이터 매체와 온라인 판매점에서 접근, 예상 정보 항목(제품 식별·특성, 섬유 조성, 사용·수리·유지, 재사용·재판매·분해·재활용·폐기, 원산지, 사업자 식별), 2027년 4분기 위임법 채택 예정 (2026-12-16 확인)",
+        "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en"
+      },
+      {
+        "text": "European Commission JRC Product Bureau, 「Textile products」 — 섬유 예비연구 최종 초안과 섬유 의류 DPP 내용 연구 최종 초안을 2026-12-08 게시, 추가 협의 대상 아님, JRC 최종 발간 전 편집·서식 검토 예정 (2026-12-16 확인)",
+        "url": "https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/project-plan"
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/eu-dpp.html"
+  },
+  {
+    "slug": "gauge",
+    "h1": "게이지(gauge) — 편직기 1인치의 바늘 수, 원단 결의 촘촘함을 정하는 숫자",
+    "title": "편직기 게이지(gauge)란 — 1인치 바늘 수와 E·F 표기의 차이",
+    "description": "편직기 게이지가 무엇을 세는 단위인지, E와 F 표기가 어떻게 다른지, 게이지가 원단 결·실 굵기와 어떻게 이어지는지를 국제표준 원문과 편직 교재로 정리했습니다. 게이지와 원단 밀도를 혼동하지 않는 법도 함께 적었습니다.",
+    "lead": "게이지는 편직기 바늘 사이 간격을 1인치 안의 바늘 수로 센 값입니다. 국제표준은 25.4mm당 바늘 수를 E, 25.0mm당을 F로 적고 E14처럼 씁니다. 숫자가 클수록 바늘이 촘촘하고 가는 실로 얇은 원단을 짭니다. 같은 '게이지'라도 기계 종류에 따라 세는 길이가 달라 주의가 필요합니다.",
+    "date": "2026-12-16",
+    "axis": "E",
+    "slot": 5,
+    "tags": [
+      "게이지",
+      "편직",
+      "용어",
+      "ISO"
+    ],
+    "chars": 1626,
+    "sources": [
+      {
+        "text": "ISO 8188:2007, Textile machinery and accessories — Pitches of knitting machines — 피치 t는 같은 바늘대에서 이웃한 두 바늘 중심 사이 거리(mm), 게이지 E는 25.4mm당 바늘 수, 게이지 F는 25.0mm당 바늘 수, 표기는 E14처럼, 환편기는 t=πd/nmax, 표 1·2의 게이지별 피치 값 (2026-12-16 확인). 이 표준은 2025-06-25 폐지되었고 대체 표준이 표시되어 있지 않음",
+        "url": "https://www.iso.org/standard/43438.html"
+      },
+      {
+        "text": "ISO 8122:2003, Textile machinery — Knitting machines — Number of needles for circular knitting machines of large nominal diameter — 큰 지름 환편기의 바늘 수를 게이지 E와 지름으로 정함, 2003년 발행 후 2024년 재확인되어 현행 (2026-12-16 확인)",
+        "url": "https://www.iso.org/standard/32052.html"
+      },
+      {
+        "text": "Errol Wood, 「Machine Knitting」, Australian Wool Education Trust·UNE 교육자료 — 영국식 게이지는 1인치당 바늘 수, 평편기 3~18게이지·환편기 5~40게이지, 완전편직(full-fashioned)은 보통 1.5인치당 9~33, 기계 종류에 따라 정의가 다르다고 명시 (2026-12-16 확인)",
+        "url": "https://www.woolwise.com/wp-content/uploads/2017/07/WOOL-482-582-12-T-12.pdf"
+      },
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 부위별 원단 두께 설계(팬티·컵 75데니어, 거들·날개 100데니어), 편직 시 라이크라 원사 5% 투입, 무봉제 라인",
+        "url": ""
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/gauge.html"
+  },
+  {
+    "slug": "greeting-revision",
+    "h1": "인사말을 고친 이유 — 5060에서 30~70대로, 표현을 바꾼 기준",
+    "title": "홈페이지 인사말을 고친 이유 — 5060에서 30~70대로 바꾼 기준",
+    "description": "유진바이오텍스가 2026년 12월 9일 홈페이지 인사말을 고쳤습니다. 무엇을 왜 바꿨고 무엇을 남겨 두었는지, 문장을 고를 때 쓴 기준 세 가지를 문답으로 정리했습니다.",
+    "lead": "2026년 12월 9일 유진바이오텍스 홈페이지 인사말이 새 원고로 바뀌었습니다. 5060은 30~70대로, 염색산업단지에서 물들이는 일은 섬유 가공 30년 노하우로, 네 가지 기능성 성분은 새 문단으로 들어갔습니다. 바꾼 이유와 바꾸지 않은 것을 함께 적었습니다.",
+    "date": "2026-12-16",
+    "axis": "D",
+    "slot": 4,
+    "tags": [
+      "회사기록",
+      "홈페이지",
+      "문장"
+    ],
+    "chars": 1430,
+    "sources": [
+      {
+        "text": "유진바이오텍스 홈페이지 인사말 개편 기록(2026-12-09) — 5060을 30~70대로, '염색산업단지에서 물들이고'를 '섬유 가공 현장에서 쌓아 온 노하우'로 바꾸고 네 가지 기능성 성분 문단 추가, 인사말·사업분야 카드·검색 설명문 세 곳 반영, 인사말 원고는 구글 문서로 보관",
+        "url": ""
+      },
+      {
+        "text": "유진바이오텍스 제품 대상 범위 변경 기록(2026-12-02) — 처음 인천 부평 5060 여성에서 '한국 30~70대 여성(체형 불균형 포함)'으로 넓힘",
+        "url": ""
+      },
+      {
+        "text": "유진바이오텍스 홈페이지 인사말·첫 화면·연혁 현재 문구(2026-12-16 확인) — 인사말 본문과 서명, 첫 화면 제목 '30년 염색 현장의 기술로 만든', 사업분야 카드 제목 '무압박 바디슈트 · 팬티'가 그대로 남아 있음",
+        "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/"
+      },
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 공정 흐름과 네 가지 기능성 재료, 성능 수치는 시험기관 성적서 취득 전이라는 전제",
+        "url": ""
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/greeting-revision.html"
+  },
+  {
+    "slug": "ph-45-55",
+    "h1": "염액의 pH 4.5~5.5 — 산도는 염색을 돕는 게 아니라 염료를 지키는 조건이다",
+    "title": "폴리에스터 염색 pH 4.5~5.5 — 산성 염욕이 염료를 지키는 이유",
+    "description": "폴리에스터 분산염료 염색은 왜 산성에서 하는지, pH가 지나치게 낮거나 높으면 무엇이 상하는지, 자료마다 적힌 범위가 왜 다른지를 염색 교재와 연구 자료로 정리했습니다. 유진바이오텍스가 4.5~5.5를 잡은 이유와 아직 확인하지 못한 부분도 함께 적었습니다.",
+    "lead": "분산염료가 폴리에스터에 붙는 힘은 pH와 무관합니다. 그런데도 염욕을 산성으로 맞추는 이유는 염료를 지키기 위해서입니다. 아조 염료는 알칼리 고온에서 분해되고, 반대로 pH가 4 아래로 내려가면 섬유가 상합니다. 4.5~5.5는 그 사이의 좁은 창입니다.",
+    "date": "2026-12-16",
+    "axis": "A",
+    "slot": 1,
+    "tags": [
+      "염색pH",
+      "분산염료",
+      "폴리에스터",
+      "공정"
+    ],
+    "chars": 1807,
+    "sources": [
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 염색조 125℃·30분, pH 4.5~5.5, 고착액 pH 4.5~5.5·픽업 65% 설계 조건",
+        "url": ""
+      },
+      {
+        "text": "Society of Dyers and Colourists, 「Dyeing of Polyester Fibres」 2.4.1·2.4.6 — 염욕 pH를 아세트산으로 4~4.5로 맞춘 뒤 염료 투입, 산성 조건이 필요한 것은 일부 분산염료가 알칼리에서 불안정하기 때문, 아조 염료는 알칼리 고온 염욕에서 분해, 알칼리 염색은 전용 염료·완충제가 필요하며 트라이머 30% 이상 감소 (2026-12-16 확인)",
+        "url": "https://sdc.org.uk/wp-content/uploads/2026/01/syntheticfibredyeing_PESdyes.pdf"
+      },
+      {
+        "text": "T. L. Dawson, 「pH and Its Importance in Textile Coloration」, JSDC Vol.97, 1981 — 반데르발스형 염착은 pH와 무관하고 염료의 화학적 안정성이 재현성을 좌우, 분산염료의 폴리에스터 최적 pH 4~5, 민감한 염료는 ±0.1 pH에서도 색차, 아세트산·아세트산나트륨 완충(pKa 4.75), 온도에 따른 중성점 변화(25℃ 7.00, 100℃ 6.13) (2026-12-16 확인)",
+        "url": "https://sdc.org.uk/wp-content/uploads/JSDC/pH-and-Its-Importance-in-Textile-Coloration-JSDC.pdf"
+      },
+      {
+        "text": "Joonseok Koh, 「Dyeing with Disperse Dyes」, Textile Dyeing(IntechOpen, 2011) — 상업적 염색은 대개 pH 5.5~6.5, pH 4 미만이나 9 초과에서 섬유와 아조 염료의 가수분해, pH 8 위 고온 염욕은 폴리에스터를 심하게 손상 (2026-12-16 확인)",
+        "url": "https://cdn.intechopen.com/pdfs/25012/InTech-Dyeing_with_disperse_dyes.pdf"
+      },
+      {
+        "text": "S. M. Burkinshaw, Physico-chemical Aspects of Textile Coloration 8.1.7.1.5 — 분산염료의 pH 민감성과 가수분해, 알칼리에서의 영구적 열화, 아조 염료의 환원 분해를 줄이려고 pH 4.5~6.0의 약산성에서 염색 (2026-12-16 확인)",
+        "url": "https://sdc.org.uk/wp-content/uploads/2026/01/Burkinshaw_book_Chpt8section.pdf"
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/ph-45-55.html"
+  },
+  {
+    "slug": "what-is-steel-bone",
+    "h1": "스틸본이란 무엇이고 왜 부담이 되나 — 보정 속옷의 뼈대와 압력",
+    "title": "스틸본이란? 보정 속옷 철심이 압력을 한 점에 모으는 이유",
+    "description": "보정 속옷과 코르셋에 넣는 스틸본(강철 뼈대)의 구조와 종류, 뼈대가 압력을 어디로 모으는지를 피복과학 논문과 제작 자료로 정리했습니다. 스틸본을 뺀 무봉제 설계가 무엇을 바꾸고 무엇을 아직 확인해야 하는지도 적었습니다.",
+    "lead": "스틸본은 보정 속옷의 옆선이나 허리, 앞여밈 옆에 세로로 넣는 얇은 강철 띠입니다. 형태를 잡아 주는 대신 힘이 끝단과 한 점에 몰립니다. 코르셋 연구에서는 뼈대가 가장 많은 옷에서 최고 압력이 약 7kPa까지 올랐고, 그 자리는 겨드랑이 아래와 옆 허리였습니다.",
+    "date": "2026-12-16",
+    "axis": "B",
+    "slot": 2,
+    "tags": [
+      "스틸본",
+      "보정속옷",
+      "의복압",
+      "무봉제"
+    ],
+    "chars": 1766,
+    "sources": [
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 무봉제 라인, 편직 시 라이크라 원사 투입, '스틸본으로 누르는 대신 신축으로 감싸는 방식', 75·100데니어 설계 기준",
+        "url": ""
+      },
+      {
+        "text": "Youngjoo Na(인하대 의류학과), 「Clothing pressure and physiological responses according to boning type of non-stretchable corsets」, Fibers and Polymers 16, 471–478 (2015) — 뼈대 구성이 다른 코르셋 5종, 허리둘레 10~20% 축소 착용, 뼈대 최다형 최고 압력 약 7kPa, 압력 최고점은 겨드랑이 아래·옆 허리, 손끝 혈류 최대 36% 감소 등 (2026-12-16 확인)",
+        "url": "https://doi.org/10.1007/s12221-015-0471-5"
+      },
+      {
+        "text": "송경헌·김정화·박성하, 「Development and Application of Measurement System for Clothing Pressure」, Korean Journal of Human Ecology 11(3), 2002 — 거들은 딱딱한 형이 무른 형보다 압력이 높고 허리 밴드선·허벅지 옆이 높음, 와이어 브래지어는 가슴 아래선과 어깨끈이 높음, 40대가 20대보다 높음 (2026-12-16 확인)",
+        "url": "https://koreascience.or.kr/article/ArticleFullRecord.jsp?cn=HSGHBS_2002_v11n3_307"
+      },
+      {
+        "text": "정정림·김희은, 「Comparative Evaluation of Clothing Pressure and Subjective Sensation Exerted by Foundation」, 한국의류학회지 30(11), 2006 — 브래지어 밴드와 거들 허리선이 압력이 높아 개선이 필요한 자리 (2026-12-16 확인)",
+        "url": "https://koreascience.or.kr/article/ArticleFullRecord.jsp?cn=GORHB4_2006_v30n11s158_1531"
+      },
+      {
+        "text": "Apparel Search, 「Corset Boning — Steel & Synthetic Bones」 / TextileTuts, 「Boning And Corsetry」 — 납작한 철(플랫·스프렁)은 폭 방향으로 휘지 않고 곡선에 억지로 넣으면 들뜨거나 파고들며, 둥근 철(스파이럴)은 코일을 납작하게 눌러 만든 것으로 어느 방향으로도 휘고 끝단 마감이 필요, 폭 5~13mm (2026-12-16 확인)",
+        "url": "https://www.apparelsearch.com/corsetry/corsetry_boning.htm"
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/what-is-steel-bone.html"
   }
 ]

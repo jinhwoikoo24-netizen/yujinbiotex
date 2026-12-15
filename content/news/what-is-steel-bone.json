@@ -1,0 +1,34 @@
+{
+  "slug": "what-is-steel-bone",
+  "h1": "스틸본이란 무엇이고 왜 부담이 되나 — 보정 속옷의 뼈대와 압력",
+  "title": "스틸본이란? 보정 속옷 철심이 압력을 한 점에 모으는 이유",
+  "description": "보정 속옷과 코르셋에 넣는 스틸본(강철 뼈대)의 구조와 종류, 뼈대가 압력을 어디로 모으는지를 피복과학 논문과 제작 자료로 정리했습니다. 스틸본을 뺀 무봉제 설계가 무엇을 바꾸고 무엇을 아직 확인해야 하는지도 적었습니다.",
+  "lead": "스틸본은 보정 속옷의 옆선이나 허리, 앞여밈 옆에 세로로 넣는 얇은 강철 띠입니다. 형태를 잡아 주는 대신 힘이 끝단과 한 점에 몰립니다. 코르셋 연구에서는 뼈대가 가장 많은 옷에서 최고 압력이 약 7kPa까지 올랐고, 그 자리는 겨드랑이 아래와 옆 허리였습니다.",
+  "date": "2026-12-16",
+  "axis": "B",
+  "slot": 2,
+  "tags": ["스틸본", "보정속옷", "의복압", "무봉제"],
+  "checked": "2026-12-16",
+  "sources": [
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 무봉제 라인, 편직 시 라이크라 원사 투입, '스틸본으로 누르는 대신 신축으로 감싸는 방식', 75·100데니어 설계 기준",
+      "url": ""
+    },
+    {
+      "text": "Youngjoo Na(인하대 의류학과), 「Clothing pressure and physiological responses according to boning type of non-stretchable corsets」, Fibers and Polymers 16, 471–478 (2015) — 뼈대 구성이 다른 코르셋 5종, 허리둘레 10~20% 축소 착용, 뼈대 최다형 최고 압력 약 7kPa, 압력 최고점은 겨드랑이 아래·옆 허리, 손끝 혈류 최대 36% 감소 등 (2026-12-16 확인)",
+      "url": "https://doi.org/10.1007/s12221-015-0471-5"
+    },
+    {
+      "text": "송경헌·김정화·박성하, 「Development and Application of Measurement System for Clothing Pressure」, Korean Journal of Human Ecology 11(3), 2002 — 거들은 딱딱한 형이 무른 형보다 압력이 높고 허리 밴드선·허벅지 옆이 높음, 와이어 브래지어는 가슴 아래선과 어깨끈이 높음, 40대가 20대보다 높음 (2026-12-16 확인)",
+      "url": "https://koreascience.or.kr/article/ArticleFullRecord.jsp?cn=HSGHBS_2002_v11n3_307"
+    },
+    {
+      "text": "정정림·김희은, 「Comparative Evaluation of Clothing Pressure and Subjective Sensation Exerted by Foundation」, 한국의류학회지 30(11), 2006 — 브래지어 밴드와 거들 허리선이 압력이 높아 개선이 필요한 자리 (2026-12-16 확인)",
+      "url": "https://koreascience.or.kr/article/ArticleFullRecord.jsp?cn=GORHB4_2006_v30n11s158_1531"
+    },
+    {
+      "text": "Apparel Search, 「Corset Boning — Steel & Synthetic Bones」 / TextileTuts, 「Boning And Corsetry」 — 납작한 철(플랫·스프렁)은 폭 방향으로 휘지 않고 곡선에 억지로 넣으면 들뜨거나 파고들며, 둥근 철(스파이럴)은 코일을 납작하게 눌러 만든 것으로 어느 방향으로도 휘고 끝단 마감이 필요, 폭 5~13mm (2026-12-16 확인)",
+      "url": "https://www.apparelsearch.com/corsetry/corsetry_boning.htm"
+    }
+  ]
+}

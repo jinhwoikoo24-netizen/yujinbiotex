@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 10,
-    "근거 확보": 43,
-    "조사 필요": 52
+    "발행": 15,
+    "근거 확보": 42,
+    "조사 필요": 48
   },
   "items": [
     {
@@ -157,8 +157,9 @@
       "slug": "ph-45-55",
       "title": "염액의 pH 4.5~5.5 — 산도가 염색과 고착에 하는 일",
       "angle": "산성 염욕이 폴리에스터 분산염료에 왜 쓰이는가",
-      "status": "조사 필요",
-      "sources_hint": "염색 교재·KS 자료로 확인"
+      "status": "발행",
+      "sources_hint": "염색 교재·KS 자료로 확인",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/ph-45-55.html"
     },
     {
       "id": "20261216-2",
@@ -169,8 +170,9 @@
       "slug": "what-is-steel-bone",
       "title": "스틸본이란 무엇이고 왜 부담이 되나",
       "angle": "보정 속옷의 뼈대와 눌림",
-      "status": "조사 필요",
-      "sources_hint": "속옷 구조 자료"
+      "status": "발행",
+      "sources_hint": "속옷 구조 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/what-is-steel-bone.html"
     },
     {
       "id": "20261216-3",
@@ -181,8 +183,9 @@
       "slug": "eu-dpp",
       "title": "EU 디지털 제품 여권(DPP) — 섬유에 붙으면 무엇이 달라지나",
       "angle": "제품마다 정보가 따라붙는다",
-      "status": "조사 필요",
-      "sources_hint": "JRC Product Bureau, 집행위 자료"
+      "status": "발행",
+      "sources_hint": "JRC Product Bureau, 집행위 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/eu-dpp.html"
     },
     {
       "id": "20261216-4",
@@ -193,8 +196,9 @@
       "slug": "greeting-revision",
       "title": "인사말을 고친 이유 — 5060에서 30~70대로",
       "angle": "표현을 바꾼 기준",
-      "status": "근거 확보",
-      "sources_hint": "2026-12-09 개편 기록"
+      "status": "발행",
+      "sources_hint": "2026-12-09 개편 기록",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/greeting-revision.html"
     },
     {
       "id": "20261216-5",
@@ -205,8 +209,9 @@
       "slug": "gauge",
       "title": "게이지(gauge) — 편직기 1인치의 바늘 수",
       "angle": "원단 결이 촘촘한 정도",
-      "status": "조사 필요",
-      "sources_hint": "편직 자료"
+      "status": "발행",
+      "sources_hint": "편직 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/gauge.html"
     },
     {
       "id": "20261217-1",

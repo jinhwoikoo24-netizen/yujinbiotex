@@ -1,0 +1,34 @@
+{
+  "slug": "ph-45-55",
+  "h1": "염액의 pH 4.5~5.5 — 산도는 염색을 돕는 게 아니라 염료를 지키는 조건이다",
+  "title": "폴리에스터 염색 pH 4.5~5.5 — 산성 염욕이 염료를 지키는 이유",
+  "description": "폴리에스터 분산염료 염색은 왜 산성에서 하는지, pH가 지나치게 낮거나 높으면 무엇이 상하는지, 자료마다 적힌 범위가 왜 다른지를 염색 교재와 연구 자료로 정리했습니다. 유진바이오텍스가 4.5~5.5를 잡은 이유와 아직 확인하지 못한 부분도 함께 적었습니다.",
+  "lead": "분산염료가 폴리에스터에 붙는 힘은 pH와 무관합니다. 그런데도 염욕을 산성으로 맞추는 이유는 염료를 지키기 위해서입니다. 아조 염료는 알칼리 고온에서 분해되고, 반대로 pH가 4 아래로 내려가면 섬유가 상합니다. 4.5~5.5는 그 사이의 좁은 창입니다.",
+  "date": "2026-12-16",
+  "axis": "A",
+  "slot": 1,
+  "tags": ["염색pH", "분산염료", "폴리에스터", "공정"],
+  "checked": "2026-12-16",
+  "sources": [
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 염색조 125℃·30분, pH 4.5~5.5, 고착액 pH 4.5~5.5·픽업 65% 설계 조건",
+      "url": ""
+    },
+    {
+      "text": "Society of Dyers and Colourists, 「Dyeing of Polyester Fibres」 2.4.1·2.4.6 — 염욕 pH를 아세트산으로 4~4.5로 맞춘 뒤 염료 투입, 산성 조건이 필요한 것은 일부 분산염료가 알칼리에서 불안정하기 때문, 아조 염료는 알칼리 고온 염욕에서 분해, 알칼리 염색은 전용 염료·완충제가 필요하며 트라이머 30% 이상 감소 (2026-12-16 확인)",
+      "url": "https://sdc.org.uk/wp-content/uploads/2026/01/syntheticfibredyeing_PESdyes.pdf"
+    },
+    {
+      "text": "T. L. Dawson, 「pH and Its Importance in Textile Coloration」, JSDC Vol.97, 1981 — 반데르발스형 염착은 pH와 무관하고 염료의 화학적 안정성이 재현성을 좌우, 분산염료의 폴리에스터 최적 pH 4~5, 민감한 염료는 ±0.1 pH에서도 색차, 아세트산·아세트산나트륨 완충(pKa 4.75), 온도에 따른 중성점 변화(25℃ 7.00, 100℃ 6.13) (2026-12-16 확인)",
+      "url": "https://sdc.org.uk/wp-content/uploads/JSDC/pH-and-Its-Importance-in-Textile-Coloration-JSDC.pdf"
+    },
+    {
+      "text": "Joonseok Koh, 「Dyeing with Disperse Dyes」, Textile Dyeing(IntechOpen, 2011) — 상업적 염색은 대개 pH 5.5~6.5, pH 4 미만이나 9 초과에서 섬유와 아조 염료의 가수분해, pH 8 위 고온 염욕은 폴리에스터를 심하게 손상 (2026-12-16 확인)",
+      "url": "https://cdn.intechopen.com/pdfs/25012/InTech-Dyeing_with_disperse_dyes.pdf"
+    },
+    {
+      "text": "S. M. Burkinshaw, Physico-chemical Aspects of Textile Coloration 8.1.7.1.5 — 분산염료의 pH 민감성과 가수분해, 알칼리에서의 영구적 열화, 아조 염료의 환원 분해를 줄이려고 pH 4.5~6.0의 약산성에서 염색 (2026-12-16 확인)",
+      "url": "https://sdc.org.uk/wp-content/uploads/2026/01/Burkinshaw_book_Chpt8section.pdf"
+    }
+  ]
+}
