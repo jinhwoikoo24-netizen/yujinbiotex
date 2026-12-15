@@ -1144,59 +1144,61 @@ h2{font-weight:900}
    2026-12-15 — 첫 화면 맨 위 노래 영상 (모두몰 부평)
    "홈페이지 창에 들어가면 바로 보이게" 요청에 따라 화면 맨 위에 둔다.
    영상은 음소거 자동재생·반복, 「소리 켜기」를 누르면 처음부터 소리와 함께.
+   2026-12-15 (둘째) — 형제님 "조그맣게 해, 이렇게 크게 하지 말고" 지시로
+   영상을 화면 폭 가득이 아니라 620px 폭으로 줄이고 가운데 정렬. 제목·버튼도 함께 작게.
    ============================================================ */
 .topfilm{
   background:
     radial-gradient(circle at 50% 0%, rgba(47,224,127,.16), rgba(47,224,127,0) 62%),
     linear-gradient(180deg,#08120f 0%,#070a0f 100%);
   border-bottom:1px solid rgba(47,224,127,.22);
-  padding:18px 0 22px;
+  padding:14px 0 16px;
 }
-.topfilm__head{display:flex; align-items:center; justify-content:space-between; gap:8px 18px; flex-wrap:wrap; margin-bottom:12px}
-.topfilm__h{margin:0; font-size:clamp(1.06rem,2.2vw,1.34rem); font-weight:900; letter-spacing:-.03em; color:var(--ink)}
-.topfilm__link{font-size:.95rem; font-weight:800; color:var(--green); text-decoration:underline; text-underline-offset:3px}
+.topfilm__head{display:flex; align-items:center; justify-content:space-between; gap:6px 14px; flex-wrap:wrap; max-width:620px; margin:0 auto 9px}
+.topfilm__h{margin:0; font-size:clamp(.96rem,1.5vw,1.08rem); font-weight:900; letter-spacing:-.03em; color:var(--ink)}
+.topfilm__link{font-size:.86rem; font-weight:800; color:var(--green); text-decoration:underline; text-underline-offset:3px}
 .topfilm__link:hover{color:var(--green-ink)}
 
 .topfilm__frame{
-  position:relative; border-radius:18px; overflow:hidden; background:#000;
+  position:relative; max-width:620px; margin:0 auto; border-radius:14px; overflow:hidden; background:#000;
   border:1px solid rgba(47,224,127,.32);
-  box-shadow:0 20px 56px rgba(0,0,0,.6);
+  box-shadow:0 12px 34px rgba(0,0,0,.55);
 }
 .topfilm__v{display:block; width:100%; aspect-ratio:16/9; height:auto; object-fit:cover; background:#000}
 
 .topfilm__cover{
   position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
   display:inline-flex; align-items:center; justify-content:center; gap:10px;
-  min-height:64px; padding:16px 34px; border:0; border-radius:999px; cursor:pointer;
-  background:var(--green); color:#06170d; font-size:1.16rem; font-weight:900; letter-spacing:-.01em;
-  box-shadow:0 12px 34px rgba(0,0,0,.55);
+  min-height:48px; padding:12px 26px; border:0; border-radius:999px; cursor:pointer;
+  background:var(--green); color:#06170d; font-size:1rem; font-weight:900; letter-spacing:-.01em;
+  box-shadow:0 10px 26px rgba(0,0,0,.55);
 }
 .topfilm__cover:hover{background:var(--green-ink)}
 .topfilm__cover[hidden]{display:none}
 
-.topfilm__bar{display:flex; align-items:center; gap:10px 16px; flex-wrap:wrap; margin-top:12px}
+.topfilm__bar{display:flex; align-items:center; gap:8px 14px; flex-wrap:wrap; max-width:620px; margin:10px auto 0}
 .topfilm__sound{
   display:inline-flex; align-items:center; justify-content:center; gap:8px;
-  min-height:52px; padding:12px 26px; border-radius:999px; cursor:pointer;
+  min-height:42px; padding:8px 20px; border-radius:999px; cursor:pointer;
   background:var(--green-soft); color:var(--green-ink);
   border:1px solid rgba(47,224,127,.48);
-  font-size:1.06rem; font-weight:900; letter-spacing:-.01em;
+  font-size:.94rem; font-weight:900; letter-spacing:-.01em;
 }
 .topfilm__sound:hover{background:rgba(47,224,127,.22); color:#fff}
 .topfilm__sound[aria-pressed="true"]{background:var(--green); color:#06170d; border-color:var(--green)}
-.topfilm__note{margin:0; font-size:.92rem; color:var(--muted); line-height:1.6}
+.topfilm__note{margin:0; font-size:.86rem; color:var(--muted); line-height:1.55}
 .topfilm__note b{color:var(--green-ink)}
 
 @media (max-width:760px){
-  .topfilm{padding:12px 0 16px}
-  .topfilm .wrap{padding:0 14px}
-  .topfilm__head{margin-bottom:9px}
-  .topfilm__h{font-size:1.02rem}
-  .topfilm__link{font-size:.88rem}
-  .topfilm__frame{border-radius:12px}
-  .topfilm__cover{min-height:56px; padding:12px 24px; font-size:1.02rem}
-  .topfilm__bar{margin-top:9px}
-  .topfilm__sound{min-height:48px; padding:10px 18px; font-size:.98rem}
-  .topfilm__note{font-size:.84rem}
+  .topfilm{padding:10px 0 12px}
+  .topfilm .wrap{padding:0 18px}
+  .topfilm__head{max-width:100%; margin-bottom:8px}
+  .topfilm__h{font-size:.96rem}
+  .topfilm__link{font-size:.8rem}
+  .topfilm__frame{max-width:100%; border-radius:10px}
+  .topfilm__cover{min-height:44px; padding:10px 20px; font-size:.92rem}
+  .topfilm__bar{max-width:100%; margin-top:8px}
+  .topfilm__sound{min-height:40px; padding:8px 16px; font-size:.88rem}
+  .topfilm__note{font-size:.8rem}
 }
 @media print{ .topfilm{display:none !important} }
