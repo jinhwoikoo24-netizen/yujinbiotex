@@ -18,26 +18,26 @@
 <style>
   /* 손님 글 게시판 (2026-12-14 추가) — 글자를 크게, 손으로 누르기 쉽게 */
   .boardnav{display:flex; gap:10px; flex-wrap:wrap; margin:0 0 22px;}
-  .boardnav a{font-size:16.5px; padding:11px 20px; border:1px solid var(--greige); border-radius:3px; text-decoration:none; color:var(--ink); background:#fff;}
-  .boardnav a[aria-current="page"]{background:var(--ink); border-color:var(--ink); color:#fff; font-weight:700;}
-  .bnotice{background:#fff; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:3px;
+  .boardnav a{font-size:17px; padding:11px 20px; border:1px solid var(--greige); border-radius:6px; text-decoration:none; color:var(--ink); background:var(--card);}
+  .boardnav a[aria-current="page"]{background:var(--accent); border-color:var(--accent); color:var(--on-accent); font-weight:800;}
+  .bnotice{background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:6px;
     padding:16px 18px; font-size:16px; line-height:1.8; margin:0 0 26px; color:var(--ink);}
   .bnotice b{font-weight:700;}
   .boardhead{display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:0 0 14px;}
   .boardhead h2{font-size:20px; margin:0; padding:0; border:0;}
   .boardhead .cnt{font-size:14.5px; color:var(--sub);}
-  .bcard{background:#fff; border:1px solid var(--line); border-radius:3px; padding:20px 22px; margin:0 0 14px;}
+  .bcard{background:var(--card); border:1px solid var(--line); border-radius:6px; padding:20px 22px; margin:0 0 14px;}
   .bcard__top{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:6px;}
   .bcard__top strong{font-size:17px;}
   .bcard__item{font-size:15px; color:var(--accent); border:1px solid var(--greige); border-radius:2px; padding:1px 9px;}
   .bcard__date{font-size:14px; color:var(--sub); margin-left:auto;}
   .bcard__rate{margin:0 0 8px;}
-  .stars{font-size:20px; letter-spacing:2px; color:#c8952f;}
+  .stars{font-size:20px; letter-spacing:2px; color:#ffca4a;}
   .stars b{font-size:15.5px; color:var(--sub); letter-spacing:0;}
   .bcard__body{font-size:17px; line-height:1.85; margin:0;}
-  .bempty{background:#fff; border:1px dashed var(--greige); border-radius:3px; padding:28px 20px; text-align:center;
+  .bempty{background:var(--card); border:1px dashed var(--greige); border-radius:6px; padding:28px 20px; text-align:center;
     font-size:16.5px; color:var(--sub); margin:0;}
-  .formbox{background:#fff; border:1px solid var(--line); border-radius:3px; padding:16px; margin-top:16px;}
+  .formbox{background:var(--card); border:1px solid var(--line); border-radius:6px; padding:16px; margin-top:16px;}
   .formbox iframe{width:100%; border:0; height:1500px; border-radius:2px;}
   .formbox .alt{font-size:15.5px; margin:14px 0 0; color:var(--sub);}
   .formbox .alt a{color:var(--accent); font-weight:700;}

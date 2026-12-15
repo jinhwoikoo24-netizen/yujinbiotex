@@ -6,118 +6,141 @@
 <title>유진바이오텍스 | 30년 염색 기술로 만든 무압박 건강보정의류</title>
 <meta name="description" content="유진바이오텍스는 30년 염색·가공 기술로 와이어와 스틸본 없이 원단으로 몸을 받쳐 주는 30~70대 여성 건강보정의류를 만듭니다.">
 <style>
+  /* 2026-12-15 다크 개편 — 거의 검정 바탕 · 밝은 글자 · 청록(teal) 액센트 한 가지 */
   :root{
-    --ivory:#faf7f2; --beige:#efe7db; --greige:#cfc4b6; --line:#e3dad0;
-    --ink:#33302c; --sub:#6f675e; --accent:#8c7a63;
+    --ivory:#070b10; --beige:#0e1620; --greige:#33465a; --line:#1f2b38;
+    --card:#111a24; --card-2:#16212c;
+    --ink:#f4f8fb; --ink-2:#dbe5ee; --sub:#b9c6d3; --sub-2:#9fb0c0;
+    --accent:#2ee6c5; --accent-soft:rgba(46,230,197,.13); --on-accent:#04140f;
   }
   *{box-sizing:border-box;}
   body{
     margin:0; background:var(--ivory); color:var(--ink);
+    background-image:
+      radial-gradient(900px 520px at 88% -8%, rgba(46,230,197,.12), rgba(46,230,197,0) 62%),
+      radial-gradient(760px 480px at 2% 4%, rgba(80,120,255,.10), rgba(80,120,255,0) 60%);
+    background-repeat:no-repeat; background-attachment:fixed;
     font-family:"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",sans-serif;
-    line-height:1.85; font-size:17px; -webkit-text-size-adjust:100%;
+    line-height:1.85; font-size:18px; -webkit-text-size-adjust:100%;
   }
   img{display:block; width:100%; height:auto;}
   .wrap{max-width:980px; margin:0 auto; padding:0 20px;}
+  ::selection{background:var(--accent); color:var(--on-accent);}
+  :focus-visible{outline:3px solid var(--accent); outline-offset:3px; border-radius:4px;}
 
   /* 상단 */
-  header{border-bottom:1px solid var(--line); background:var(--ivory);}
+  header{border-bottom:1px solid var(--line); background:rgba(7,11,16,.94);}
   header .wrap{display:flex; align-items:center; justify-content:space-between;
     padding-top:16px; padding-bottom:16px; gap:12px; flex-wrap:wrap;}
-  .brand{font-size:20px; letter-spacing:.02em; font-weight:700;}
-  .brand small{display:block; font-size:11px; letter-spacing:.22em; color:var(--accent); font-weight:500;}
-  nav a{color:var(--sub); text-decoration:none; font-size:15px; margin-left:18px;}
+  .brand{font-size:21px; letter-spacing:.02em; font-weight:800;}
+  .brand small{display:block; font-size:11px; letter-spacing:.22em; color:var(--accent); font-weight:600;}
+  nav a{color:var(--sub); text-decoration:none; font-size:15.5px; font-weight:600; margin-left:18px;}
   nav a:first-child{margin-left:0;}
-  nav a:hover{color:var(--ink);}
+  nav a:hover{color:var(--accent);}
 
   /* 첫 화면 */
   .hero{position:relative; background:var(--beige);}
   .hero img{aspect-ratio:16/9; object-fit:cover;}
   .hero .text{position:absolute; inset:0; display:flex; flex-direction:column;
-    justify-content:center; padding:0 8%; background:linear-gradient(90deg,rgba(250,247,242,.92) 0%,rgba(250,247,242,.72) 45%,rgba(250,247,242,0) 75%);}
-  .hero h1{font-size:clamp(22px,3.6vw,40px); line-height:1.45; margin:0 0 14px; font-weight:700;}
-  .hero p{margin:0; color:var(--sub); font-size:clamp(14px,1.6vw,17px);}
+    justify-content:center; padding:0 8%;
+    background:linear-gradient(90deg,rgba(4,8,12,.94) 0%,rgba(4,8,12,.70) 44%,rgba(4,8,12,.12) 76%,rgba(4,8,12,0) 100%);}
+  .hero h1{font-size:clamp(23px,3.6vw,41px); line-height:1.42; margin:0 0 14px; font-weight:800;
+    letter-spacing:-.03em; color:#fff; text-shadow:0 3px 18px rgba(0,0,0,.75);}
+  .hero p{margin:0; color:#dbe5ee; font-size:clamp(14px,1.6vw,17.5px); font-weight:600;
+    text-shadow:0 2px 12px rgba(0,0,0,.8);}
   @media(max-width:640px){
-    .hero .text{position:static; padding:26px 20px; background:var(--ivory);}
+    .hero .text{position:static; padding:26px 20px; background:var(--beige);}
+    .hero h1{color:var(--ink); text-shadow:none;}
+    .hero p{color:var(--sub); text-shadow:none;}
   }
 
   section{padding:64px 0; border-bottom:1px solid var(--line);}
   section:last-of-type{border-bottom:0;}
-  h2{font-size:clamp(20px,2.4vw,27px); margin:0 0 10px; font-weight:700;}
-  .lead{color:var(--sub); margin:0 0 34px; font-size:16px;}
-  .eyebrow{font-size:12px; letter-spacing:.2em; color:var(--accent); margin:0 0 10px; font-weight:600;}
+  h2{font-size:clamp(21px,2.4vw,28px); margin:0 0 10px; font-weight:800; letter-spacing:-.03em;
+    color:var(--ink); position:relative; padding-bottom:12px;}
+  h2::after{content:""; position:absolute; left:0; bottom:0; width:52px; height:4px; border-radius:99px;
+    background:linear-gradient(90deg,var(--accent),rgba(46,230,197,0));}
+  .lead{color:var(--sub); margin:0 0 34px; font-size:17px;}
+  .eyebrow{font-size:12.5px; letter-spacing:.2em; color:var(--accent); margin:0 0 10px; font-weight:800;}
   p{margin:0 0 18px;}
+  b, strong{color:var(--ink);}
 
   /* 인사말 */
-  .greeting p{font-size:17px;}
-  .sign{margin-top:26px; color:var(--sub); font-size:15px;}
+  .greeting p{font-size:18px; color:var(--ink-2);}
+  .sign{margin-top:26px; color:var(--sub); font-size:16px;}
 
   /* 사업 */
   .cards{display:grid; grid-template-columns:1fr 1fr; gap:28px;}
   @media(max-width:760px){.cards{grid-template-columns:1fr;}}
-  .card{background:#fff; border:1px solid var(--line); border-radius:4px; overflow:hidden;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:6px; overflow:hidden;
+    box-shadow:0 18px 40px rgba(0,0,0,.45);}
   .card img{aspect-ratio:16/9; object-fit:cover;}
   .card .body{padding:24px 22px 26px;}
-  .card h3{margin:0 0 12px; font-size:18px;}
-  .card ul{margin:0; padding-left:18px; color:var(--sub); font-size:15.5px;}
+  .card h3{margin:0 0 12px; font-size:19px; color:var(--ink); font-weight:800;}
+  .card ul{margin:0; padding-left:18px; color:var(--sub); font-size:16px;}
   .card li{margin-bottom:9px;}
-  .tag{display:inline-block; font-size:12px; letter-spacing:.1em; color:var(--accent);
-    border:1px solid var(--greige); border-radius:2px; padding:2px 8px; margin-bottom:12px;}
+  .tag{display:inline-block; font-size:12.5px; letter-spacing:.1em; color:var(--accent);
+    border:1px solid rgba(46,230,197,.45); border-radius:999px; padding:2px 10px; margin-bottom:12px;
+    background:var(--accent-soft); font-weight:700; text-decoration:none;}
 
   /* 기술 */
   .tech{display:grid; grid-template-columns:1fr 1fr; gap:34px; align-items:center;}
   @media(max-width:760px){.tech{grid-template-columns:1fr;}}
-  .tech ul{margin:0; padding-left:18px;}
+  .tech ul{margin:0; padding-left:18px; color:var(--ink-2);}
   .tech li{margin-bottom:14px;}
-  .tech b{font-weight:700;}
-  .tech .shot img{border-radius:4px;}
+  .tech b{font-weight:800; color:var(--accent);}
+  .tech .shot img{border-radius:6px; border:1px solid var(--line);}
 
   /* 숫자 */
   .facts{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:36px;}
   @media(max-width:640px){.facts{grid-template-columns:1fr;}}
-  .fact{background:#fff; border:1px solid var(--line); border-radius:4px; padding:22px; text-align:center;}
-  .fact strong{display:block; font-size:26px; color:var(--accent); margin-bottom:4px;}
-  .fact span{font-size:14px; color:var(--sub);}
+  .fact{background:var(--card); border:1px solid var(--line); border-top:3px solid var(--accent);
+    border-radius:6px; padding:22px; text-align:center;}
+  .fact strong{display:block; font-size:30px; color:var(--accent); margin-bottom:4px; font-weight:900;
+    letter-spacing:-.03em;}
+  .fact span{font-size:15px; color:var(--sub);}
 
   /* 연혁 */
   .history{list-style:none; margin:0; padding:0; border-left:1px solid var(--greige);}
   .history li{position:relative; padding:0 0 26px 26px;}
   .history li:last-child{padding-bottom:0;}
   .history li::before{content:""; position:absolute; left:-5px; top:9px; width:9px; height:9px;
-    border-radius:50%; background:var(--accent);}
-  .history .year{display:block; font-size:13px; letter-spacing:.12em; color:var(--accent); font-weight:700;}
-  .history .what{font-size:16px;}
+    border-radius:50%; background:var(--accent); box-shadow:0 0 12px rgba(46,230,197,.7);}
+  .history .year{display:block; font-size:14px; letter-spacing:.12em; color:var(--accent); font-weight:800;}
+  .history .what{font-size:16.5px; color:var(--ink-2);}
 
   /* 회사 정보 */
-  .info table{width:100%; border-collapse:collapse; font-size:15.5px;}
+  .info table{width:100%; border-collapse:collapse; font-size:16px;}
   .info th, .info td{text-align:left; padding:13px 10px; border-bottom:1px solid var(--line); vertical-align:top;}
-  .info th{width:150px; color:var(--sub); font-weight:500; white-space:nowrap;}
-  @media(max-width:640px){.info th{width:104px; font-size:14px;}}
+  .info th{width:150px; color:var(--sub); font-weight:600; white-space:nowrap;}
+  .info td{color:var(--ink-2);}
+  @media(max-width:640px){.info th{width:104px; font-size:15px;}}
 
-  .notice{font-size:13px; color:var(--sub); background:#fff; border:1px solid var(--line);
-    border-radius:4px; padding:14px 16px; margin-top:28px;}
+  .notice{font-size:14.5px; color:var(--sub); background:var(--card); border:1px solid var(--line);
+    border-left:4px solid var(--greige); border-radius:6px; padding:14px 16px; margin-top:28px;}
 
-  footer{padding:34px 0 46px; text-align:center; color:var(--sub); font-size:13.5px;}
+  footer{padding:34px 0 46px; text-align:center; color:var(--sub-2); font-size:14px; background:#05080c;}
 
   /* 영상 안내 (첫 화면) */
   .videoteaser{background:var(--beige); border-bottom:1px solid var(--line); padding:22px 0;}
   .videoteaser .wrap{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;}
   .videoteaser .eyebrow{margin:0;}
-  .videoteaser p{margin:0; font-size:15.5px; color:var(--sub); flex:1 1 420px; min-width:0;}
+  .videoteaser p{margin:0; font-size:16px; color:var(--sub); flex:1 1 420px; min-width:0;}
   .videoteaser .tag{flex:0 0 auto;}
-  .videoteaser b{color:var(--ink); font-weight:700;}
-  .videoteaser .tag{background:var(--ivory); margin-bottom:0;}
+  .videoteaser b{color:var(--accent); font-weight:800;}
+  .videoteaser .tag{background:var(--accent-soft); margin-bottom:0;}
 
   /* 최신 소식 */
   .latest{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
-  .latest a{display:block; background:#fff; border:1px solid var(--line); border-radius:3px;
-    padding:20px 20px 22px; text-decoration:none; color:var(--ink);}
-  .latest a:hover{border-color:var(--accent);}
+  .latest a{display:block; background:var(--card); border:1px solid var(--line); border-radius:6px;
+    padding:20px 20px 22px; text-decoration:none; color:var(--ink); transition:border-color .18s, transform .18s;}
+  .latest a:hover{border-color:var(--accent); transform:translateY(-2px);}
   .latest .tag{margin-bottom:10px;}
-  .latest b{display:block; font-size:16.5px; line-height:1.55; margin-bottom:8px; font-weight:700;}
-  .latest .d{font-size:13px; color:var(--sub);}
+  .latest b{display:block; font-size:17px; line-height:1.55; margin-bottom:8px; font-weight:800;}
+  .latest .d{font-size:13.5px; color:var(--sub-2);}
   @media(max-width:760px){.latest{grid-template-columns:1fr;}}
   @media(max-width:640px){
-    nav a{font-size:14px; margin-left:12px;}
+    nav a{font-size:15px; margin-left:12px;}
   }
 </style>
 </head>
@@ -230,7 +253,7 @@
     <p class="eyebrow">LINEUP</p>
     <h2>제품</h2>
     <p class="lead">바디슈트, 이너탑, 거들, 허리 밴드를 한 가지 결로 만듭니다.</p>
-    <img src="img/yujinbiotex-lineup.jpg?v=20261202a" alt="유진바이오텍스 이너웨어 라인업" style="border-radius:4px; margin-bottom:26px;">
+    <img src="img/yujinbiotex-lineup.jpg?v=20261202a" alt="유진바이오텍스 이너웨어 라인업" style="border-radius:6px; margin-bottom:26px; border:1px solid var(--line);">
     <div class="cards">
       <div class="card">
         <img src="img/yujinbiotex-waistband.jpg?v=20261202a" alt="허리 밴드 네 색">
@@ -262,8 +285,8 @@
     <h2>구매 후기와 한마디</h2>
     <p class="lead">제품을 사서 써 보신 후기, 홈페이지에 들러 보신 소감을 손님이 직접 올립니다. 남기신 글은 이 홈페이지에 공개되며, 운영자가 확인 후 내릴 수 있습니다.</p>
     <div style="display:flex; gap:12px; flex-wrap:wrap">
-      <a href="review.html" style="display:inline-block; background:#33302c; color:#fff; text-decoration:none; font-size:17px; padding:15px 28px; border-radius:4px"><span aria-hidden="true">★</span> 구매 후기 보기·쓰기</a>
-      <a href="hanmadi.html" style="display:inline-block; background:#fff; color:#33302c; text-decoration:none; font-size:17px; padding:15px 28px; border:1px solid #cfc4b6; border-radius:4px"><span aria-hidden="true">✎</span> 지나가며 한마디</a>
+      <a href="review.html" style="display:inline-block; background:var(--accent); color:var(--on-accent); font-weight:800; text-decoration:none; font-size:17px; padding:15px 28px; border-radius:6px"><span aria-hidden="true">★</span> 구매 후기 보기·쓰기</a>
+      <a href="hanmadi.html" style="display:inline-block; background:transparent; color:var(--ink); font-weight:700; text-decoration:none; font-size:17px; padding:15px 28px; border:1px solid var(--greige); border-radius:6px"><span aria-hidden="true">✎</span> 지나가며 한마디</a>
     </div>
   </div>
 </section>

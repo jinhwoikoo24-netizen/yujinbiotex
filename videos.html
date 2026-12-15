@@ -21,17 +21,17 @@
   /* 영상 카드 */
   .vidlist{list-style:none; margin:0; padding:0;}
   .vidcard{display:grid; grid-template-columns:340px 1fr; gap:26px; align-items:start;
-    background:#fff; border:1px solid var(--line); border-radius:4px; padding:20px; margin-bottom:22px;}
+    background:var(--card); border:1px solid var(--line); border-radius:6px; padding:20px; margin-bottom:22px;}
   @media(max-width:760px){ .vidcard{grid-template-columns:1fr; gap:18px;} }
   .vidthumb{position:relative; display:block; text-decoration:none; border-radius:3px; overflow:hidden;
     background:var(--beige); aspect-ratio:16/9;}
   .vidthumb img{width:100%; height:100%; object-fit:cover;}
   .vidthumb .playbadge{position:absolute; inset:0; display:flex; align-items:center; justify-content:center;}
-  .vidthumb .playbadge span{width:52px; height:52px; border-radius:50%; background:rgba(51,48,44,.72);
+  .vidthumb .playbadge span{width:52px; height:52px; border-radius:50%; background:rgba(4,14,12,.76);
     color:#fff; font-size:18px; line-height:52px; text-align:center; padding-left:4px;}
-  .vidthumb .viddur{position:absolute; right:8px; bottom:8px; background:rgba(51,48,44,.82); color:#fff;
+  .vidthumb .viddur{position:absolute; right:8px; bottom:8px; background:rgba(0,0,0,.82); color:#fff;
     font-size:12.5px; line-height:1.4; padding:2px 7px; border-radius:2px;}
-  .vidthumb:hover .playbadge span{background:rgba(140,122,99,.9);}
+  .vidthumb:hover .playbadge span{background:rgba(46,230,197,.92); color:var(--on-accent);}
   .vidbody .tag{margin-bottom:10px;}
   .vidbody h2{font-size:18.5px; line-height:1.55; margin:0 0 8px; font-weight:700;}
   .vidbody h2 a{text-decoration:none;}
@@ -41,7 +41,7 @@
   .vidbody p.sum{margin:0 0 14px; font-size:15.5px; color:var(--sub); line-height:1.8;}
   .vidbody .btn{font-size:14px; padding:8px 15px;}
   .vidbody .hw{display:block; font-size:12px; letter-spacing:.16em; color:var(--accent); font-weight:700; margin-bottom:8px;}
-  .vidguide{background:var(--beige); border:1px solid var(--line); border-radius:3px; padding:16px 18px; margin:0 0 30px;}
+  .vidguide{background:var(--beige); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:6px; padding:16px 18px; margin:0 0 30px;}
   .vidguide p{margin:0; font-size:15px; color:var(--ink);}
   .vidguide b{font-weight:700;}
 </style>
