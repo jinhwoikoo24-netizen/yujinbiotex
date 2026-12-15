@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=20261215dark">
+<link rel="stylesheet" href="assets/css/style.css?v=20261215subdeco">
 <style>
 /* QR 인쇄판 — A안: 남색 머리띠 + 초록 테두리 QR판 + 초록 띠 */
 .qrprint__sheet{width:min(640px, calc(100% - 32px)); margin:0 auto; background:var(--card); border:1px solid rgba(47,224,127,.35); border-radius:22px;
@@ -143,7 +143,12 @@
   </div>
 </section>
 
-<section class="section section--tight qrprint__how" id="how">
+<section class="sdeco-host section section--tight qrprint__how" id="how">
+  <!-- 하위 페이지 장식 — 이 자리 글 주제에 맞춘 그림. 순수 장식이라 화면 낭독기·인쇄에서는 빠지고, 누르는 일에도 관여하지 않는다. -->
+  <div class="sdeco sdeco--sub" aria-hidden="true">
+        <img class="sdeco__i sdeco__i--l" src="assets/deco/휴대폰.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:96px;width:150px">
+        <img class="sdeco__i sdeco__i--r" src="assets/deco/깃발.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:265px;width:150px">
+  </div>
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">붙이는 방법</span>
@@ -159,6 +164,11 @@
   </div>
 </section>
 
+
+<!-- 폰 — 페이지 사이 띄어 있는 자리에만 작게. 넓은 화면에서는 숨긴다. -->
+<div class="gapse gapse--tail" aria-hidden="true">
+  <img src="assets/deco/휴대폰.svg" alt="" width="200" height="200" loading="lazy" decoding="async">
+</div>
 </main>
 
 <section class="section section--tight dirsec" aria-labelledby="dirh">

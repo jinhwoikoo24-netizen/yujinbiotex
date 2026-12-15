@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=20261215dark">
+<link rel="stylesheet" href="assets/css/style.css?v=20261215subdeco">
 <style>
   /* 손님 글 게시판 (2026-12-14 추가) — 가독성을 위해 본문 글자를 크게 */
   .boardhead{display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:14px;}
@@ -88,15 +88,29 @@
 <nav class="mobile-nav" id="mobileNav" aria-label="모바일 메뉴"><ul><li><a href="contents.html">모두몰 이야기</a></li><li><a href="zones.html">5권역 안내</a></li><li><a href="shops.html">점포 찾기</a></li><li><a href="items.html">품목 안내</a></li><li><a href="map.html">지도로 찾기</a></li><li><a href="around.html">부평역 주변</a></li><li><a href="support.html">상인 지원</a></li><li><a href="office.html">지소 소개</a></li><li><a href="ads.html">광고·입점</a></li><li><a href="videos.html">영상으로 보기</a></li><li><a href="music.html">노래 듣기</a></li><li><a href="hanmadi.html">지나가며 한마디</a></li><li><a href="review.html">구매 후기</a></li><li><a href="contact.html">문의하기</a></li></ul></nav>
 <main id="main">
 
-<section class="pagehead">
+<section class="sdeco-host pagehead">
+  <!-- 하위 페이지 장식 — 이 자리 글 주제에 맞춘 그림. 순수 장식이라 화면 낭독기·인쇄에서는 빠지고, 누르는 일에도 관여하지 않는다. -->
+  <div class="sdeco sdeco--sub" aria-hidden="true">
+        <img class="sdeco__i sdeco__i--l" src="assets/deco/말풍선.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:65px;width:150px">
+  </div>
   <div class="wrap">
     <div class="crumb"><a href="index.html">홈</a><span>/</span>지나가며 한마디</div>
     <h1>지나가며 한마디</h1>
     <p class="pagehead__lead">부평 지하상가에 다녀가신 소감, 궁금한 점, 하고 싶은 말을 한 줄 남겨 주세요. 짧아도 좋습니다. 다른 손님도 함께 봅니다.</p>
   </div>
 </section>
+<!-- 폰 — 페이지 사이 띄어 있는 자리에만 작게. 넓은 화면에서는 숨긴다. -->
+<div class="gapse" aria-hidden="true">
+  <img src="assets/deco/말풍선.svg" alt="" width="200" height="200" loading="lazy" decoding="async">
+  <img src="assets/deco/강아지.svg" alt="" width="200" height="200" loading="lazy" decoding="async">
+</div>
 
-<section class="section section--tight">
+<section class="sdeco-host section section--tight">
+  <!-- 하위 페이지 장식 — 이 자리 글 주제에 맞춘 그림. 순수 장식이라 화면 낭독기·인쇄에서는 빠지고, 누르는 일에도 관여하지 않는다. -->
+  <div class="sdeco sdeco--sub" aria-hidden="true">
+        <img class="sdeco__i sdeco__i--r" src="assets/deco/강아지.svg" alt="" width="200" height="200" loading="lazy" decoding="async" data-warm="1" style="top:102px;width:165px">
+        <img class="sdeco__i sdeco__i--l" src="assets/deco/말풍선.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:1147px;width:150px">
+  </div>
   <div class="wrap">
 
     <div class="boardnav">

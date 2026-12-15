@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=20261215dark">
+<link rel="stylesheet" href="assets/css/style.css?v=20261215subdeco">
 </head>
 <body>
 <a href="#main" class="sr-only">본문 바로가기</a>
@@ -75,7 +75,11 @@
 </div>
 
 
-<section class="pagehead">
+<section class="sdeco-host pagehead">
+  <!-- 하위 페이지 장식 — 이 자리 글 주제에 맞춘 그림. 순수 장식이라 화면 낭독기·인쇄에서는 빠지고, 누르는 일에도 관여하지 않는다. -->
+  <div class="sdeco sdeco--sub" aria-hidden="true">
+        <img class="sdeco__i sdeco__i--l" src="assets/deco/계단.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:74px;width:150px">
+  </div>
   <div class="wrap">
     <div class="crumb"><a href="index.html">홈</a><span>/</span><a href="zones.html">5권역 안내</a><span>/</span>신부평지하도상가</div>
     <span class="eyebrow" style="background:var(--green-soft); border-color:rgba(47,224,127,.35)">제05권역 · 부평 첫 지하상가</span>
@@ -83,8 +87,19 @@
     <p class="pagehead__lead">부평에서 가장 먼저 생긴 지하상가입니다. 1978년부터 지금까지 같은 자리를 지켰습니다.</p>
   </div>
 </section>
+<!-- 폰 — 페이지 사이 띄어 있는 자리에만 작게. 넓은 화면에서는 숨긴다. -->
+<div class="gapse" aria-hidden="true">
+  <img src="assets/deco/계단.svg" alt="" width="200" height="200" loading="lazy" decoding="async">
+  <img src="assets/deco/깃발.svg" alt="" width="200" height="200" loading="lazy" decoding="async">
+</div>
 
-<section class="section section--tight">
+<section class="sdeco-host section section--tight">
+  <!-- 하위 페이지 장식 — 이 자리 글 주제에 맞춘 그림. 순수 장식이라 화면 낭독기·인쇄에서는 빠지고, 누르는 일에도 관여하지 않는다. -->
+  <div class="sdeco sdeco--sub" aria-hidden="true">
+        <img class="sdeco__i sdeco__i--r" src="assets/deco/깃발.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:84px;width:155px">
+        <img class="sdeco__i sdeco__i--l" src="assets/deco/콤파스.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:862px;width:150px">
+        <img class="sdeco__i sdeco__i--r" src="assets/deco/지도핀.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:1882px;width:150px">
+  </div>
   <div class="wrap">
     <div class="split">
       <div>
@@ -168,6 +183,11 @@
   </div>
 </section>
 
+
+<!-- 폰 — 페이지 사이 띄어 있는 자리에만 작게. 넓은 화면에서는 숨긴다. -->
+<div class="gapse gapse--tail" aria-hidden="true">
+  <img src="assets/deco/지도핀.svg" alt="" width="200" height="200" loading="lazy" decoding="async">
+</div>
 </main>
 
 <section class="section section--tight dirsec" aria-labelledby="dirh">

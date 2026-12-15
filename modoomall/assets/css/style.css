@@ -1281,3 +1281,28 @@ h2{font-weight:900}
   .gapse img{display:block; width:44px; height:auto; opacity:.6; pointer-events:none}
 }
 @media print{ .gapse{display:none !important} }
+
+/* ============================================================
+   2026-12-15 (다섯째) — 형제님 "누르고 나면 화면이 뜨잖아. 그러면 그 안에도
+   그렇게 여백들도 채워 줘야지. 그것만 있으면 안 되잖아."
+   → 첫 화면만이 아니라 메뉴를 눌러 들어가는 하위 페이지에도 같은 그림 장식을
+     본문 1200px 바깥 좌우 여백에 놓는다. 글자·카드·단추와 겹치지 않게 바깥에만.
+   넓은 화면(1440px~)에서만 보이고, 폰에서는 .gapse 로 44px 안팎 몇 개만 보인다.
+   순수 장식: aria-hidden, pointer-events:none, 인쇄에서 빠짐.
+   ============================================================ */
+.sdeco--sub .sdeco__i{opacity:.6}
+/* 1440px 화면에서도 잘리지 않도록 — 남는 여백 폭만큼만 넓어진다 */
+.sdeco--sub .sdeco__i--l,
+.sdeco--sub .sdeco__i--r{max-width:calc((100vw - 1240px)/2 - 12px)}
+/* 본문이 짧아 오른쪽이 비는 글 페이지 — 본문 칼럼 오른쪽 끝에 맞춰 조금 크게 */
+.sdeco__i--ir{right:calc(50% - 576px)}
+
+/* 폰 — 꼬리 장식 한 줄(맨 아래 여백)은 양옆에 흐린 선을 두어 구분선처럼 보이게 */
+@media (max-width:760px){
+  .gapse--tail{gap:14px; padding-top:2px}
+  .gapse--tail::before,
+  .gapse--tail::after{
+    content:""; flex:0 1 120px; height:1px;
+    background:linear-gradient(90deg,rgba(160,185,210,0),rgba(160,185,210,.34),rgba(160,185,210,0));
+  }
+}
