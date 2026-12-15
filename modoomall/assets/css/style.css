@@ -1159,6 +1159,7 @@ h2{font-weight:900}
 .topfilm__link{font-size:.86rem; font-weight:800; color:var(--green); text-decoration:underline; text-underline-offset:3px}
 .topfilm__link:hover{color:var(--green-ink)}
 
+.topfilm__stage{position:relative}
 .topfilm__frame{
   position:relative; max-width:620px; margin:0 auto; border-radius:14px; overflow:hidden; background:#000;
   border:1px solid rgba(47,224,127,.32);
@@ -1202,3 +1203,47 @@ h2{font-weight:900}
   .topfilm__note{font-size:.8rem}
 }
 @media print{ .topfilm{display:none !important} }
+
+/* ============================================================
+   2026-12-15 (셋째) — 영상 양옆 빈 여백의 사계절 장식
+   형제님 "여백들을 꽃 모양·나뭇잎으로 사계절 표시해서 새싹·꽃·낙엽·눈…
+   큰 걸로 이렇게 하나씩 놓아 주면 안 되나. 너무 딱딱해." 요청.
+   영상을 가리지 않도록 여백에만 두고, 선을 얇게·투명도를 낮게 잡아 은은하게.
+   ============================================================ */
+.topfilm__deco{z-index:0; pointer-events:none}
+.topfilm__deco__item{display:block; height:auto; opacity:.30; pointer-events:none; user-select:none; -webkit-user-drag:none}
+
+/* 폰·좌우 여백이 좁은 화면 — 영상 아래에 네 계절을 작게 한 줄로 */
+.topfilm__deco{display:flex; align-items:center; justify-content:center; gap:18px; margin-top:10px}
+.topfilm__deco__item{width:48px; flex:0 0 auto}
+
+/* 넓은 화면 — 영상 왼쪽에 봄·여름, 오른쪽에 가을·겨울을 크게, 위아래로 엇갈리게 */
+@media (min-width:1120px){
+  .topfilm__stage{z-index:0}
+  .topfilm__deco{position:absolute; inset:0; display:block; margin:0}
+  .topfilm__deco__item{position:absolute; width:clamp(150px,18vw,220px); opacity:.24}
+  .topfilm__deco__item--spring{left:4px; top:-8px}
+  .topfilm__deco__item--summer{left:56px; top:198px; width:clamp(100px,12.5vw,158px)}
+  .topfilm__deco__item--autumn{right:4px; top:-8px}
+  .topfilm__deco__item--winter{right:56px; top:198px; width:clamp(100px,12.5vw,158px)}
+  .topfilm__stage>.topfilm__frame{z-index:1}
+}
+
+/* 태블릿·작은 노트북 — 양옆 여백이 좁아 한 단계 작게 양옆에 */
+@media (min-width:880px) and (max-width:1119px){
+  .topfilm__stage{z-index:0}
+  .topfilm__deco{position:absolute; inset:0; display:block; margin:0}
+  .topfilm__deco__item{position:absolute; width:clamp(76px,10.5vw,120px); opacity:.26}
+  .topfilm__deco__item--spring{left:2px; top:2px}
+  .topfilm__deco__item--summer{left:22px; top:206px; width:clamp(60px,8.5vw,96px)}
+  .topfilm__deco__item--autumn{right:2px; top:2px}
+  .topfilm__deco__item--winter{right:22px; top:206px; width:clamp(60px,8.5vw,96px)}
+  .topfilm__stage>.topfilm__frame{z-index:1}
+}
+
+@media (max-width:760px){
+  .topfilm__deco{gap:14px; margin-top:8px}
+  .topfilm__deco__item{width:44px}
+}
+
+@media print{ .topfilm__deco{display:none !important} }

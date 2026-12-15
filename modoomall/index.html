@@ -61,7 +61,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=20261215film2">
+<link rel="stylesheet" href="assets/css/style.css?v=20261215deco1">
 </head>
 <body>
 <a href="#main" class="sr-only">본문 바로가기</a>
@@ -108,15 +108,25 @@
       <h2 id="topfilm-h" class="topfilm__h">모두몰 부평 — 부평역 지하상가 노래</h2>
       <a class="topfilm__link" href="music.html">노래 페이지에서 가사 보기 →</a>
     </div>
-    <div class="topfilm__frame" data-topfilm>
-      <video id="topfilmV" class="topfilm__v" width="1920" height="1080"
-             autoplay muted loop playsinline preload="auto"
-             poster="assets/video/모두몰-부평-노래영상-poster.jpg"
-             aria-label="모두몰 부평 — 부평역 지하상가 노래 영상">
-        <source src="assets/video/모두몰-부평-노래영상.mp4" type="video/mp4">
-        이 브라우저에서는 영상을 바로 재생할 수 없습니다. <a href="assets/video/모두몰-부평-노래영상.mp4">영상 파일 내려받기</a>
-      </video>
-      <button class="topfilm__cover" type="button" data-topfilm-play hidden>▶ 영상 재생</button>
+    <div class="topfilm__stage">
+      <div class="topfilm__frame" data-topfilm>
+        <video id="topfilmV" class="topfilm__v" width="1920" height="1080"
+               autoplay muted loop playsinline preload="auto"
+               poster="assets/video/모두몰-부평-노래영상-poster.jpg"
+               aria-label="모두몰 부평 — 부평역 지하상가 노래 영상">
+          <source src="assets/video/모두몰-부평-노래영상.mp4" type="video/mp4">
+          이 브라우저에서는 영상을 바로 재생할 수 없습니다. <a href="assets/video/모두몰-부평-노래영상.mp4">영상 파일 내려받기</a>
+        </video>
+        <button class="topfilm__cover" type="button" data-topfilm-play hidden>▶ 영상 재생</button>
+      </div>
+      <!-- 사계절 장식 — 영상 양옆 빈 여백을 봄 새싹·여름 꽃·가을 낙엽·겨울 눈으로 은은하게 채운다.
+         순수 장식이라 화면 낭독기·인쇄에서는 빠지고, 누르는 일에도 관여하지 않는다. -->
+      <div class="topfilm__deco" aria-hidden="true">
+        <img class="topfilm__deco__item topfilm__deco__item--spring" src="assets/deco/봄-새싹.svg" alt="" width="200" height="200" decoding="async">
+        <img class="topfilm__deco__item topfilm__deco__item--summer" src="assets/deco/여름-꽃.svg" alt="" width="200" height="200" decoding="async">
+        <img class="topfilm__deco__item topfilm__deco__item--autumn" src="assets/deco/가을-낙엽.svg" alt="" width="200" height="200" decoding="async">
+        <img class="topfilm__deco__item topfilm__deco__item--winter" src="assets/deco/겨울-눈.svg" alt="" width="200" height="200" decoding="async">
+      </div>
     </div>
     <div class="topfilm__bar">
       <button class="topfilm__sound" type="button" data-topfilm-sound aria-pressed="false" aria-controls="topfilmV">🔊 소리 켜기</button>
@@ -129,7 +139,7 @@
   var box = document.querySelector('[data-topfilm]');
   if (!box) return;
   var v = document.getElementById('topfilmV');
-  var snd = box.parentNode.querySelector('[data-topfilm-sound]');
+  var snd = document.querySelector('[data-topfilm-sound]');
   var cover = box.querySelector('[data-topfilm-play]');
   if (!v) return;
 
