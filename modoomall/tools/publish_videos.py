@@ -98,7 +98,7 @@ def build_head(head_part, title, desc, url, ld):
 
 CARD_CSS = """
 .vgrid{display:grid; gap:20px; grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
-.vcard{display:flex; flex-direction:column; border:1px solid var(--line); border-radius:var(--radius-sm); background:#fff; overflow:hidden}
+.vcard{display:flex; flex-direction:column; border:1px solid var(--line); border-radius:var(--radius-sm); background:var(--card); overflow:hidden}
 .vframe{position:relative; display:block; width:100%; aspect-ratio:16/9; background:#0d1117; cursor:pointer; border:0; padding:0; overflow:hidden}
 .vframe img{width:100%; height:100%; object-fit:cover; display:block}
 .vframe iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
@@ -111,17 +111,17 @@ CARD_CSS = """
 .vbody{padding:18px 20px 22px; display:flex; flex-direction:column; flex:1}
 .vtag{align-self:flex-start; display:inline-block; font-size:.78rem; font-weight:700; color:var(--green-ink); background:var(--green-soft); border-radius:999px; padding:3px 10px; margin-bottom:10px}
 .vtitle{margin:0 0 8px; font-size:1.04rem; line-height:1.5; color:var(--ink)}
-.vmeta{margin:0 0 10px; font-size:.85rem; color:#6b7280}
-.vdesc{margin:0 0 12px; font-size:.95rem; line-height:1.75; color:#333b49}
-.vfoot{margin:0 0 12px; font-size:.82rem; color:#6b7280}
+.vmeta{margin:0 0 10px; font-size:.88rem; color:var(--muted-2)}
+.vdesc{margin:0 0 12px; font-size:1rem; line-height:1.78; color:var(--ink-2)}
+.vfoot{margin:0 0 12px; font-size:.86rem; color:var(--muted-2)}
 .vlink{margin-top:auto; font-size:.92rem; font-weight:700; color:var(--green-deep); text-decoration:none}
 .vlink:hover{text-decoration:underline}
-.vnote{display:grid; gap:8px; margin:0; padding-left:20px; color:#333b49; line-height:1.8}
+.vnote{display:grid; gap:8px; margin:0; padding-left:20px; color:var(--ink-2); line-height:1.8}
 .rlist{list-style:none; margin:0; padding:0; display:grid; gap:12px}
-.ritem{border:1px solid var(--line); border-radius:var(--radius-sm); background:#fff; padding:16px 18px}
+.ritem{border:1px solid var(--line); border-radius:var(--radius-sm); background:var(--card); padding:16px 18px}
 .ritem a{font-weight:700; color:var(--ink); text-decoration:none; line-height:1.5}
 .ritem a:hover{color:var(--green-deep); text-decoration:underline}
-.ritem>span{display:block; margin-top:6px; font-size:.85rem; color:#6b7280}
+.ritem>span{display:block; margin-top:6px; font-size:.88rem; color:var(--muted-2)}
 @media (max-width:640px){
   .vgrid{grid-template-columns:1fr; gap:16px}
   .vbody{padding:16px 16px 18px}
@@ -287,7 +287,7 @@ def render_index_band(videos):
              " font-style:normal; font-size:.76rem; font-weight:600; padding:1px 6px; border-radius:4px}"
              ".vstrip__card b{display:block; margin:10px 0 4px; font-size:.95rem; line-height:1.5}"
              ".vstrip__card:hover b{color:var(--green-deep)}"
-             ".vstrip__ch{display:block; font-size:.82rem; color:#6b7280}"
+             ".vstrip__ch{display:block; font-size:.86rem; color:var(--muted-2)}"
              "@media (max-width:760px){.vstrip{grid-template-columns:1fr}}"
              "</style>")
     return (style +

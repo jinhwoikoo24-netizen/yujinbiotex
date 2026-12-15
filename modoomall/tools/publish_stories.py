@@ -130,7 +130,7 @@ def render_story(m, body):
     <div class="crumb"><a href="index.html">홈</a><span>/</span><a href="contents.html">모두몰 이야기</a><span>/</span>{html.escape(cluster)}</div>
     <h1>{html.escape(m["h1"])}</h1>
     <p class="pagehead__lead">{html.escape(m["lead"])}</p>
-    <p class="small" style="color:#6b7280; margin-top:14px">{m["date"]} · {html.escape(cluster)} · 부평역 지소</p>
+    <p class="small" style="color:var(--muted-2); margin-top:14px">{m["date"]} · {html.escape(cluster)} · 부평역 지소</p>
   </div>
 </section>
 
@@ -190,7 +190,7 @@ def render_contents(ledger):
                 '<a class="storycard" href="story-%s.html">'
                 '<span class="badge badge--green">%s</span>'
                 '<b>%s</b>'
-                '<span class="small" style="color:#4b5563">%s</span>'
+                '<span class="small" style="color:var(--muted-2)">%s</span>'
                 '</a>' % (it["slug"], html.escape(it.get("cluster", "")),
                           html.escape(it["h1"]), html.escape(it["description"])))
         blocks.append(
@@ -200,10 +200,10 @@ def render_contents(ledger):
     return f"""{head}
 <style>
 .storygrid{{display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}}
-.storycard{{display:block; border:1px solid var(--line); border-radius:var(--radius-sm); background:#fff; padding:18px 20px; text-decoration:none}}
+.storycard{{display:block; border:1px solid var(--line); border-radius:var(--radius-sm); background:var(--card); padding:18px 20px; text-decoration:none}}
 .storycard b{{display:block; margin:10px 0 8px; color:var(--ink); font-size:1.02rem; line-height:1.55}}
 .storycard .small{{display:block; line-height:1.7}}
-.storycard:hover{{border-color:var(--green); box-shadow:0 6px 18px rgba(0,0,0,.06)}}
+.storycard:hover{{border-color:var(--green); box-shadow:0 10px 26px rgba(0,0,0,.55)}}
 </style>
 <section class="pagehead">
   <div class="wrap">
