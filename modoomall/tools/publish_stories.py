@@ -66,11 +66,48 @@ def load_ledger():
     return []
 
 
+PAGEHEAD_RE = re.compile(r'<section class="[^"]*pagehead[^"]*">')
+
+
 def split_base():
+    """news.html 을 머리(장식 포함)와 꼬리로 나눈다.
+
+    2026-12-15 사이트에 장식 레이어가 붙으면서 pagehead section 에 sdeco-host
+    클래스가 함께 달렸다. 클래스가 늘어나도 찾도록 정규식으로 잡는다.
+    """
     base = read(BASE_PAGE)
-    head_part, rest = base.split('<section class="pagehead">', 1)
+    m = PAGEHEAD_RE.search(base)
+    if not m:
+        raise SystemExit("news.html 에서 pagehead 자리를 찾지 못했습니다 — 견본 페이지 구조를 확인하세요")
+    head_part = base[:m.start()]
+    rest = base[m.end():]
     tail_part = "</main>" + rest.split("</main>", 1)[1]
     return head_part, tail_part
+
+
+def deco_div(images, cls="sdeco sdeco--sub"):
+    """여백 그림 장식(2026-12-15 템플릿). 순수 장식이라 화면 낭독기·인쇄에서 빠진다."""
+    if not images:
+        return ""
+    rows = []
+    for i, im in enumerate(images):
+        name, side, top, width = im if isinstance(im, (list, tuple)) else (im, "r" if i % 2 == 0 else "l", 129 + i * 90, 155 if i % 2 == 0 else 150)
+        rows.append(
+            '        <img class="sdeco__i sdeco__i--%s" src="assets/deco/%s" alt="" width="200" height="200" '
+            'loading="lazy" decoding="async" style="top:%dpx;width:%dpx">' % (side, name, top, width))
+    return ('  <!-- 하위 페이지 장식 — 이 자리 글 주제에 맞춘 그림. 순수 장식이라 화면 낭독기·인쇄에서는 빠지고, '
+            '누르는 일에도 관여하지 않는다. -->\n  <div class="%s" aria-hidden="true">\n%s\n  </div>\n' % (cls, "\n".join(rows)))
+
+
+def gapse_block(images):
+    """폰에서 페이지 사이 띄어 있는 자리에만 보이는 작은 그림."""
+    if not images:
+        return ""
+    rows = "\n".join(
+        '  <img src="assets/deco/%s" alt="" width="200" height="200" loading="lazy" decoding="async">' % im
+        for im in images)
+    return ('<!-- 폰 — 페이지 사이 띄어 있는 자리에만 작게. 넓은 화면에서는 숨긴다. -->\n'
+            '<div class="gapse" aria-hidden="true">\n%s\n</div>\n' % rows)
 
 
 def build_head(head_part, m):
@@ -116,6 +153,13 @@ def build_head(head_part, m):
 def render_story(m, body):
     head_part, tail_part = split_base()
     head = build_head(head_part, m)
+    deco = m.get("deco") or {}
+    head_img = deco.get("head") or "신문.svg"
+    body_imgs = deco.get("body") or ["쇼핑백.svg", "계단.svg"]
+    gap_imgs = deco.get("gap") or [head_img, body_imgs[0]]
+    head_deco = deco_div([(head_img, "l", 77, 150)])
+    body_deco = deco_div([(body_imgs[0], "r", 129, 155)] +
+                         ([(body_imgs[1], "l", 2050, 150)] if len(body_imgs) > 1 else []))
     cluster = m.get("cluster", "")
     srcs = "".join("<li>%s</li>" % html.escape(s) for s in m["sources"])
     links = CLUSTER_LINKS.get(cluster, DEFAULT_LINKS)
@@ -125,17 +169,17 @@ def render_story(m, body):
         '<a class="btn btn--ghost btn--sm" href="%s">%s</a>' % (href, html.escape(label))
         for label, href in links)
     return f"""{head}
-<section class="pagehead">
-  <div class="wrap">
+<section class="sdeco-host pagehead">
+{head_deco}  <div class="wrap">
     <div class="crumb"><a href="index.html">홈</a><span>/</span><a href="contents.html">모두몰 이야기</a><span>/</span>{html.escape(cluster)}</div>
     <h1>{html.escape(m["h1"])}</h1>
     <p class="pagehead__lead">{html.escape(m["lead"])}</p>
     <p class="small" style="color:var(--muted-2); margin-top:14px">{m["date"]} · {html.escape(cluster)} · 부평역 지소</p>
   </div>
 </section>
-
-<section class="section section--tight">
-  <div class="wrap">
+{gapse_block(gap_imgs)}
+<section class="sdeco-host section section--tight">
+{body_deco}  <div class="wrap">
     <div class="prose">
 {body}
     </div>
@@ -205,15 +249,16 @@ def render_contents(ledger):
 .storycard .small{{display:block; line-height:1.7}}
 .storycard:hover{{border-color:var(--green); box-shadow:0 10px 26px rgba(0,0,0,.55)}}
 </style>
-<section class="pagehead">
-  <div class="wrap">
+<section class="sdeco-host pagehead">
+{deco_div([("신문.svg", "l", 65, 150)])}  <div class="wrap">
     <div class="crumb"><a href="index.html">홈</a><span>/</span>모두몰 이야기</div>
     <h1>모두몰 이야기</h1>
     <p class="pagehead__lead">부평 지하상가를 처음 오셔도 헤매지 않도록, 쓸모 있는 안내를 하나씩 쌓고 있습니다. 하루 다섯 편씩 올립니다.</p>
   </div>
 </section>
-<section class="section section--tight">
-  <div class="wrap">
+{gapse_block(["신문.svg", "계단.svg"])}
+<section class="sdeco-host section section--tight">
+{deco_div([("계단.svg", "r", 93, 155), ("깃발.svg", "l", 890, 150)])}  <div class="wrap">
     {listing}
     <div class="callout callout--coral mt-32">
       이 글들은 인천시설공단·인천교통공사·인천투어·행정안전부 공개 자료와 상인 현장 확인값만 근거로 씁니다. 확인되지 않은 가게 이름·가격·후기는 쓰지 않습니다. 틀린 곳을 발견하시면 지소(010-8448-6201)로 알려 주세요.
@@ -234,7 +279,13 @@ def update_index_block(ledger):
         % (it["slug"], html.escape(it.get("cluster", "")), html.escape(it["h1"]), it["date"][5:])
         for it in latest)
     block = (
-        '<section class="section section--tight" id="stories">\n'
+        '<section class="sdeco-host section section--tight" id="stories">\n'
+        '  <!-- 사계절·동물·소품 장식 — 이 자리의 글 주제에 맞춘 그림. 순수 장식이라\n'
+        '       화면 낭독기·인쇄에서는 빠지고, 누르는 일에도 관여하지 않는다. -->\n'
+        '  <div class="sdeco" aria-hidden="true">\n'
+        '        <img class="sdeco__i sdeco__i--r" src="assets/deco/신문.svg" alt="" width="200" height="200" '
+        'loading="lazy" decoding="async" style="top:70px;width:140px">\n'
+        '  </div>\n\n'
         '  <div class="wrap">\n'
         '    <div class="section-head">\n'
         '      <span class="eyebrow">모두몰 이야기</span>\n'
@@ -246,7 +297,7 @@ def update_index_block(ledger):
         '  </div>\n'
         '</section>' % cards)
     if 'id="stories"' in s:
-        s = re.sub(r'<section class="section section--tight" id="stories">.*?</section>', block, s, flags=re.S)
+        s = re.sub(r'<section class="[^"]*" id="stories">.*?</section>', block, s, flags=re.S)
     else:
         anchor = '<section class="section section--tight adsec">'
         if anchor not in s:
