@@ -18,6 +18,7 @@ data/news.json (발행 대장) · index.html 의 '최신 소식 3편' 자리
   python3 tools/publish_news.py --sync      # 목록·첫화면·사이트맵만 다시 맞춤
 """
 import datetime
+import hashlib
 import html
 import json
 import os
@@ -78,6 +79,60 @@ def load_ledger():
     return []
 
 
+# ---------------------------------------------------------------- 여백 장식
+# 형제님 지시(2026-12-15): "유진 텍스타일 그 홈페이지에도 그거 다 작성해서 다 넣어 줘.
+# 여백 없이." 이어 "누르고 들어간 화면 안에도 그 여백들도 채워 줘야지" → 소식 목록과
+# 글 화면에도 같은 그림을 넣는다. 발행기는 이 화면들을 통째로 다시 만들므로, 장식은
+# 반드시 여기 템플릿에 있어야 다음 발행에도 남는다. 그림은 assets/deco/*.svg(직접 그린 것).
+# 순수 장식 — aria-hidden, pointer-events:none, alt="", 인쇄에서 빠진다.
+DECO_VER = "20261215d"
+
+# (그림 이름, 좌/우, 위쪽 %, 너비 px, 동물이면 True)
+DECO_LIST_HEAD = [("신문", "l", 24, 145), ("카메라", "r", 22, 150)]
+DECO_LIST_BODY = [("겨울-가지", "l", 5, 150), ("참새", "r", 20, 118, True),
+                  ("카메라", "r", 45, 140), ("여름-해바라기", "l", 59, 140),
+                  ("겨울-눈송이2", "l", 81, 115), ("커피잔", "r", 90, 118)]
+DECO_LIST_GAP = ["신문", "카메라"]
+# 첫 화면 「최신 소식」 자리 — 발행기가 이 블록을 통째로 다시 만들므로 여기에 둔다
+DECO_HOME_NEWS = [("신문", "l", 11, 150), ("카메라", "r", 36, 145), ("참새", "l", 65, 110, True),
+                  ("겨울-가지", "r", 72, 112)]
+
+# 글 화면은 슬러그로 골라 글마다 조금씩 다르게 (같은 글은 늘 같은 그림)
+ARTICLE_HEAD_POOL = [
+    [("신문", "l", 22, 145), ("카메라", "r", 18, 150)],
+    [("바늘실", "l", 20, 145), ("콤파스", "r", 24, 150)],
+    [("말풍선", "l", 22, 140), ("휴대폰", "r", 18, 145)],
+    [("커피잔", "l", 20, 140), ("쇼핑백", "r", 22, 145)],
+    [("계단", "l", 22, 145), ("가을-단풍가지", "r", 20, 150)],
+    [("참새", "l", 20, 120, True), ("봄-개나리", "r", 18, 140)],
+]
+ARTICLE_BODY_POOL = [
+    [("여름-해바라기", "l", 10, 140), ("겨울-눈송이2", "r", 32, 118), ("봄-새싹", "l", 68, 125)],
+    [("겨울-가지", "l", 12, 145), ("나비", "r", 36, 110), ("커피잔", "l", 72, 130)],
+    [("가을-낙엽", "l", 9, 135), ("고양이", "r", 28, 135, True), ("여름-꽃", "l", 66, 120)],
+    [("우산", "l", 11, 140), ("참새", "r", 34, 115, True), ("겨울-가지", "l", 70, 125)],
+    [("쇼핑백", "l", 10, 130), ("바늘실", "r", 30, 140), ("봄-개나리", "l", 68, 120)],
+    [("계단", "l", 12, 140), ("말풍선", "r", 32, 130), ("여름-나뭇잎", "l", 72, 120)],
+]
+
+
+def deco(prefix, items, note):
+    """섹션 여는 태그 바로 뒤에 들어갈 장식 묶음 — 본문 980px 바깥 여백에만 놓는다."""
+    rows = "".join(
+        '      <img class="sdeco__i sdeco__i--%s" src="%sassets/deco/%s.svg" alt="" '
+        'width="200" height="200" loading="lazy" decoding="async"%s style="top:%d%%;--w:%dpx">\n'
+        % (side, prefix, name, ' data-warm="1"' if warm else "", top, width)
+        for (name, side, top, width, warm) in [(i + (False,))[:5] if len(i) == 4 else i for i in items]
+    )
+    return ('  <!-- %s -->\n  <div class="sdeco" aria-hidden="true">\n%s  </div>\n' % (note, rows))
+
+
+def gapse(prefix, names):
+    imgs = "".join('<img src="%sassets/deco/%s.svg" alt="" width="44" height="44" '
+                   'loading="lazy" decoding="async">' % (prefix, n) for n in names)
+    return '  <div class="gapse" aria-hidden="true">%s</div>\n' % imgs
+
+
 def head(title, desc, url, prefix, jsonld=None, extra_css="", og_type="website"):
     nav = "".join(
         '<a href="%s%s"%s>%s</a>' % (prefix, href, ' aria-current="page"' if key == "news" else "", label)
@@ -105,7 +160,7 @@ def head(title, desc, url, prefix, jsonld=None, extra_css="", og_type="website")
 <meta name="twitter:title" content="{html.escape(title, quote=True)}">
 <meta name="twitter:description" content="{html.escape(desc, quote=True)}">
 <meta name="theme-color" content="#faf7f2">
-<link rel="stylesheet" href="{prefix}assets/news.css">{extra_css}{ld}
+<link rel="stylesheet" href="{prefix}assets/news.css?v={DECO_VER}">{extra_css}{ld}
 </head>
 <body>
 <header>
@@ -167,10 +222,14 @@ def render_article(m, body, ledger):
         % (x["slug"], html.escape(x["h1"]), x["date"], html.escape(AXES.get(x.get("axis", ""), "")))
         for x in related)
     tags = "".join('<span class="tag">%s</span> ' % html.escape(t) for t in ([axis] + m.get("tags", [])))
+    _k = hashlib.md5(slug.encode("utf-8")).digest()[0]
+    deco_head = deco(prefix, ARTICLE_HEAD_POOL[_k % len(ARTICLE_HEAD_POOL)], "머리말 옆 여백 — 이 글 주제에 맞춘 그림")
+    deco_body = deco(prefix, ARTICLE_BODY_POOL[_k % len(ARTICLE_BODY_POOL)], "본문 좌우 여백 — 글자를 가리지 않는다")
+    gap = gapse(prefix, [i[0] for i in ARTICLE_HEAD_POOL[_k % len(ARTICLE_HEAD_POOL)]])
     return f"""{head(title, m["description"], url, prefix, ld, og_type="article")}
 <main>
-<div class="pagehead">
-  <div class="wrap">
+<div class="pagehead sdeco-host">
+{deco_head}  <div class="wrap">
     <div class="crumb"><a href="../index.html">홈</a><span>/</span><a href="../news.html">소식·이야기</a><span>/</span>{html.escape(axis)}</div>
     <div>{tags}</div>
     <h1>{html.escape(m["h1"])}</h1>
@@ -178,8 +237,8 @@ def render_article(m, body, ledger):
     <p class="lead">{m["lead"]}</p>
   </div>
 </div>
-<section class="section">
-  <div class="wrap">
+{gap}<section class="section sdeco-host">
+{deco_body}  <div class="wrap">
     <div class="prose">
 {body}
     </div>
@@ -253,6 +312,9 @@ def render_list(ledger, page, pages):
         pager.append('<a href="%s">이전 글 더 보기 →</a>' % plink(page + 1))
 
     nav_prefix = pp
+    deco_head = deco(nav_prefix, DECO_LIST_HEAD, "머리말 옆 여백 — 소식 화면")
+    deco_body = deco(nav_prefix, DECO_LIST_BODY, "목록 좌우 여백 — 글·카드를 가리지 않는다")
+    gap = gapse(nav_prefix, DECO_LIST_GAP)
     nav = "".join(
         '<a href="%s%s"%s>%s</a>' % (nav_prefix, href, ' aria-current="page"' if key == "news" else "", label)
         for href, label, key in NAV)
@@ -280,7 +342,7 @@ def render_list(ledger, page, pages):
 <meta property="og:image" content="{SITE}img/yujinbiotex-hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#faf7f2">
-<link rel="stylesheet" href="{nav_prefix}assets/news.css">
+<link rel="stylesheet" href="{nav_prefix}assets/news.css?v={DECO_VER}">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
@@ -291,15 +353,15 @@ def render_list(ledger, page, pages):
   </div>
 </header>
 <main>
-<div class="pagehead">
-  <div class="wrap">
+<div class="pagehead sdeco-host">
+{deco_head}  <div class="wrap">
     <div class="crumb"><a href="{nav_prefix}index.html">홈</a><span>/</span>소식·이야기</div>
     <h1>소식·이야기</h1>
     <p class="lead">원단과 공정, 제품을 고르는 기준, 섬유 업계 동향, 회사가 겪은 일을 매일 다섯 편씩 정리합니다. 확인된 자료만 근거로 쓰고, 아직 받지 못한 시험 결과는 결과로 쓰지 않습니다.</p>
   </div>
 </div>
-<section class="section section--tight">
-  <div class="wrap">
+{gap}  <section class="section section--tight sdeco-host">
+{deco_body}  <div class="wrap">
     {listing}
     <div class="pager">{"".join(pager)}</div>
     <div class="sources" style="margin-top:34px">
@@ -322,9 +384,10 @@ def update_index(ledger):
         '<a href="news/%s.html"><span class="tag">%s</span><b>%s</b><span class="d">%s</span></a>'
         % (it["slug"], html.escape(AXES.get(it.get("axis", ""), "")), html.escape(it["h1"]), it["date"])
         for it in latest)
+    news_deco = deco("", DECO_HOME_NEWS, "최신 소식 — 신문·카메라")
     block = f"""{MARK_START}
-<section id="news">
-  <div class="wrap">
+<section id="news" class="sdeco-host">
+{news_deco}  <div class="wrap">
     <p class="eyebrow">NEWS</p>
     <h2>최신 소식</h2>
     <p class="lead">원단·공정·제품·업계 동향을 매일 다섯 편씩 올립니다.</p>
