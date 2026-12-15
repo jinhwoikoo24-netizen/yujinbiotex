@@ -143,6 +143,37 @@
     nav a{font-size:15px; margin-left:12px;}
   }
 </style>
+<style>
+/* ============================================================
+   2026-12-15 — 여백을 채우는 사계절·동물·소품 그림
+   형제님: "그 홈페이지에도 그거 다 작성해서 다 넣어 줘. 여백 없이."
+   본문 폭 980px 바깥 좌우 여백에만 놓아 글자·사진·단추를 가리지 않는다.
+   순수 장식 — 화면 낭독기·인쇄에서 빠지고 누르는 일에도 관여하지 않는다.
+   ============================================================ */
+.sdeco-host{position:relative}
+.sdeco{position:absolute; inset:0; overflow:hidden; overflow:clip; pointer-events:none; z-index:0}
+.sdeco__i{position:absolute; display:block; height:auto; opacity:.66;
+  pointer-events:none; user-select:none; -webkit-user-drag:none;
+  width:clamp(92px, var(--w, 150px), calc((100vw - 1024px)/2))}
+/* 동물은 조금 더 환하게 + 따뜻한 빛 번짐 */
+.sdeco__i[data-warm]{opacity:.75; filter:drop-shadow(0 0 16px rgba(255,214,170,.18))}
+.sdeco__i--l{right:calc(50% + 500px)}
+.sdeco__i--r{left:calc(50% + 500px)}
+/* 첫 화면은 사진 위에 어두운 막이 깔려 있어 장식을 그 위로 올린다(글자는 더 위) */
+.hero .sdeco{z-index:3}
+.hero .text{z-index:2}
+@media (max-width:1219px){ .sdeco{display:none} }
+@media print{ .sdeco{display:none !important} }
+
+/* 폰 — 섹션 사이 띄어 있는 자리에만 44px로 작게 */
+.gapse{display:none}
+@media (max-width:760px){
+  .gapse{display:flex; align-items:center; justify-content:center; gap:18px;
+    padding:8px 18px 2px; pointer-events:none}
+  .gapse img{display:block; width:44px; height:44px; opacity:.6; pointer-events:none}
+}
+@media print{ .gapse{display:none !important} }
+</style>
 </head>
 <body>
 
@@ -164,6 +195,12 @@
 </header>
 
 <div class="hero">
+    <!-- 첫 화면 왼쪽 어두운 자리 — 강아지·고양이 -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/강아지.svg" alt="" width="200" height="200" loading="lazy" decoding="async" data-warm="1" style="top:8%;--w:152px">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/고양이.svg" alt="" width="200" height="200" loading="lazy" decoding="async" data-warm="1" style="top:72%;--w:148px">
+    </div>
+
   <img src="img/yujinbiotex-hero.jpg?v=20261202a" alt="유진바이오텍스 무봉제 바디슈트와 팬티">
   <div class="text">
     <h1>30년 염색 현장의 기술로 만든,<br>몸을 누르지 않는 건강보정의류</h1>
@@ -171,14 +208,29 @@
   </div>
 </div>
 
-<div class="videoteaser">
+<div class="gapse" aria-hidden="true"><img src="assets/deco/봄-새싹.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/여름-꽃.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></div>
+<div class="videoteaser sdeco-host">
+    <!-- 영상 안내 띠 옆 — 봄 개나리·겨울 눈송이 -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/봄-개나리.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:8px;--w:84px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/겨울-눈송이2.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:10px;--w:74px">
+    </div>
+
   <div class="wrap">
     <p><b>영상으로 보기</b> — 실이 천이 되고, 색이 들고, 봉제선 없이 몸에 붙기까지. 원단과 무봉제 속옷을 이해하는 공개 영상 3편에 해설을 붙였습니다.</p>
     <a class="tag" href="videos.html" style="text-decoration:none">영상·이야기 보기 →</a>
   </div>
 </div>
 
-<section id="about">
+<section id="about" class="sdeco-host">
+    <!-- 인사말 — 새싹·커피잔·겨울 가지로 차분하게 -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/봄-새싹.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:80px;--w:150px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/커피잔.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:300px;--w:140px">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/겨울-가지.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:460px;--w:118px">
+          <img class="sdeco__i sdeco__i--r" src="assets/deco/참새.svg" alt="" width="200" height="200" loading="lazy" decoding="async" data-warm="1" style="top:500px;--w:105px">
+</div>
+
   <div class="wrap greeting">
     <p class="eyebrow">GREETING</p>
     <h2>인사말</h2>
@@ -190,7 +242,16 @@
   </div>
 </section>
 
-<section id="business">
+<div class="gapse" aria-hidden="true"><img src="assets/deco/커피잔.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/참새.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/가을-낙엽.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></div>
+<section id="business" class="sdeco-host">
+    <!-- 사업분야 — 손수레·선물상자·쇼핑백 -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/손수레.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:60px;--w:160px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/선물상자.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:90px;--w:150px">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/쇼핑백.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:420px;--w:135px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/여름-꽃.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:520px;--w:118px">
+    </div>
+
   <div class="wrap">
     <p class="eyebrow">BUSINESS</p>
     <h2>우리가 하는 일</h2>
@@ -224,7 +285,16 @@
   </div>
 </section>
 
-<section id="tech">
+<div class="gapse" aria-hidden="true"><img src="assets/deco/손수레.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/바늘실.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></div>
+<section id="tech" class="sdeco-host">
+    <!-- 기술 — 콤파스·바늘실 -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/콤파스.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:70px;--w:150px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/바늘실.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:80px;--w:150px">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/여름-나뭇잎.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:470px;--w:118px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/겨울-눈송이2.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:500px;--w:118px">
+    </div>
+
   <div class="wrap">
     <p class="eyebrow">TECHNOLOGY</p>
     <h2>기술</h2>
@@ -248,7 +318,17 @@
   </div>
 </section>
 
-<section id="products">
+<div class="gapse" aria-hidden="true"><img src="assets/deco/콤파스.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/여름-나뭇잎.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></div>
+<section id="products" class="sdeco-host">
+    <!-- 제품 — 동물(고양이·강아지)과 쇼핑백, 제품 사진은 건드리지 않는다 -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/고양이.svg" alt="" width="200" height="200" loading="lazy" decoding="async" data-warm="1" style="top:50px;--w:170px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/강아지.svg" alt="" width="200" height="200" loading="lazy" decoding="async" data-warm="1" style="top:70px;--w:165px">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/쇼핑백.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:470px;--w:135px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/바늘실.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:560px;--w:140px">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/여름-해바라기.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:1000px;--w:128px">
+    </div>
+
   <div class="wrap">
     <p class="eyebrow">LINEUP</p>
     <h2>제품</h2>
@@ -279,7 +359,16 @@
   </div>
 </section>
 
-<section id="guest">
+<div class="gapse" aria-hidden="true"><img src="assets/deco/고양이.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/쇼핑백.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></div>
+<section id="guest" class="sdeco-host">
+    <!-- 구매 후기·한마디 — 말풍선·휴대폰 -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/말풍선.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:60px;--w:140px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/휴대폰.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:70px;--w:145px">
+          <img class="sdeco__i sdeco__i--l" src="assets/deco/봄-개나리.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:252px;--w:98px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/참새.svg" alt="" width="200" height="200" loading="lazy" decoding="async" data-warm="1" style="top:256px;--w:104px">
+</div>
+
   <div class="wrap">
     <p class="eyebrow">GUEST BOOK</p>
     <h2>구매 후기와 한마디</h2>
@@ -291,7 +380,16 @@
   </div>
 </section>
 
-<section id="history">
+<div class="gapse" aria-hidden="true"><img src="assets/deco/말풍선.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/계단.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></div>
+<section id="history" class="sdeco-host">
+    <!-- 연혁 — 계단과 나뭇가지(시간의 흐름) -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/계단.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:60px;--w:150px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/가을-단풍가지.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:150px;--w:155px">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/봄-개나리.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:410px;--w:112px">
+          <img class="sdeco__i sdeco__i--r" src="assets/deco/참새.svg" alt="" width="200" height="200" loading="lazy" decoding="async" data-warm="1" style="top:432px;--w:110px">
+</div>
+
   <div class="wrap">
     <p class="eyebrow">HISTORY</p>
     <h2>연혁</h2>
@@ -306,7 +404,15 @@
 </section>
 
 <!-- LATEST_NEWS:START -->
-<section id="news">
+<section id="news" class="sdeco-host">
+    <!-- 최신 소식 — 신문·카메라 -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/신문.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:60px;--w:150px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/카메라.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:200px;--w:145px">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/참새.svg" alt="" width="200" height="200" loading="lazy" decoding="async" data-warm="1" style="top:360px;--w:110px">
+          <img class="sdeco__i sdeco__i--r" src="assets/deco/겨울-가지.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:400px;--w:112px">
+</div>
+
   <div class="wrap">
     <p class="eyebrow">NEWS</p>
     <h2>최신 소식</h2>
@@ -317,7 +423,16 @@
 </section>
 <!-- LATEST_NEWS:END -->
 
-<section id="contact" class="info">
+<div class="gapse" aria-hidden="true"><img src="assets/deco/신문.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/카메라.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/휴대폰.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></div>
+<section id="contact" class="info sdeco-host">
+    <!-- 회사 정보 — 전화기·깃발 -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/전화기.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:70px;--w:155px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/깃발.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:80px;--w:150px">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/커피잔.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:520px;--w:118px">
+          <img class="sdeco__i sdeco__i--r" src="assets/deco/겨울-눈송이2.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:560px;--w:112px">
+</div>
+
   <div class="wrap">
     <p class="eyebrow">CONTACT</p>
     <h2>회사 정보</h2>
@@ -336,7 +451,14 @@
   </div>
 </section>
 
-<footer>
+<div class="gapse" aria-hidden="true"><img src="assets/deco/전화기.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/눈사람.svg" alt="" width="44" height="44" loading="lazy" decoding="async"><img src="assets/deco/겨울-가지.svg" alt="" width="44" height="44" loading="lazy" decoding="async"></div>
+<footer class="sdeco-host">
+    <!-- 맨 아래 — 겨울 가지·눈사람 -->
+    <div class="sdeco" aria-hidden="true">
+      <img class="sdeco__i sdeco__i--l" src="assets/deco/겨울-가지.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:8px;--w:84px">
+      <img class="sdeco__i sdeco__i--r" src="assets/deco/눈사람.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:6px;--w:88px">
+    </div>
+
   <div class="wrap">유진바이오텍스 · 대표 구진회 · 692-17-02862 · 032-511-6201 · <a href="news.html" style="color:var(--sub)">소식·이야기</a> · <a href="videos.html" style="color:var(--sub)">영상·이야기</a></div>
 </footer>
 

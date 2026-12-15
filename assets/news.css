@@ -144,3 +144,34 @@ footer a{color:var(--sub);}
 .latest .tag{margin-bottom:10px;}
 .latest b{display:block; font-size:17px; line-height:1.55; margin-bottom:8px; font-weight:800; color:var(--ink);}
 .latest span.d{font-size:13.5px; color:var(--sub-2);}
+
+
+/* ============================================================
+   2026-12-15 — 여백을 채우는 사계절·동물·소품 그림
+   형제님: "그 홈페이지에도 그거 다 작성해서 다 넣어 줘. 여백 없이."
+   본문 폭 980px 바깥 좌우 여백에만 놓아 글자·사진·단추를 가리지 않는다.
+   순수 장식 — 화면 낭독기·인쇄에서 빠지고 누르는 일에도 관여하지 않는다.
+   ============================================================ */
+.sdeco-host{position:relative}
+.sdeco{position:absolute; inset:0; overflow:hidden; overflow:clip; pointer-events:none; z-index:0}
+.sdeco__i{position:absolute; display:block; height:auto; opacity:.66;
+  pointer-events:none; user-select:none; -webkit-user-drag:none;
+  width:clamp(92px, var(--w, 150px), calc((100vw - 1024px)/2))}
+/* 동물은 조금 더 환하게 + 따뜻한 빛 번짐 */
+.sdeco__i[data-warm]{opacity:.75; filter:drop-shadow(0 0 16px rgba(255,214,170,.18))}
+.sdeco__i--l{right:calc(50% + 500px)}
+.sdeco__i--r{left:calc(50% + 500px)}
+/* 첫 화면은 사진 위에 어두운 막이 깔려 있어 장식을 그 위로 올린다(글자는 더 위) */
+.hero .sdeco{z-index:1}
+.hero .text{z-index:2}
+@media (max-width:1219px){ .sdeco{display:none} }
+@media print{ .sdeco{display:none !important} }
+
+/* 폰 — 섹션 사이 띄어 있는 자리에만 44px로 작게 */
+.gapse{display:none}
+@media (max-width:760px){
+  .gapse{display:flex; align-items:center; justify-content:center; gap:18px;
+    padding:8px 18px 2px; pointer-events:none}
+  .gapse img{display:block; width:44px; height:44px; opacity:.6; pointer-events:none}
+}
+@media print{ .gapse{display:none !important} }
