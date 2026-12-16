@@ -313,4 +313,55 @@
     }
   }
 
+
+  /* ---------- 협찬 업체 정보 ----------
+     전화·주소·대표·사업자번호·사진 경로는 data/sponsors.json 한 곳에 있습니다.
+     그 값을 고치면 이 페이지에 있는 같은 이름표를 단 자리가 모두 바뀝니다.
+     (첫 화면 카드 · 광고·입점의 협찬 목록 · 소개 페이지의 협찬 안내)
+     파일을 못 읽으면 HTML에 적어 둔 「(준비 중)」이 그대로 남습니다. */
+  var SP_FIELDS = document.querySelectorAll('[data-sponsor-field]');
+  if (SP_FIELDS.length) {
+    fetch('data/sponsors.json', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (all) {
+        if (!all) return;
+        SP_FIELDS.forEach(function (el) {
+          var key = el.getAttribute('data-sponsor') || 'ok-interior';
+          var d = all[key];
+          if (!d) return;
+          var f = el.getAttribute('data-sponsor-field');
+          if (f === 'tel') {
+            el.textContent = d.tel ? d.tel : '(준비 중)';
+            if (d.tel) {
+              var t = document.createElement('a');
+              t.href = 'tel:' + d.tel.replace(/[^0-9+]/g, '');
+              t.className = el.className;
+              t.setAttribute('data-sponsor', key);
+              t.setAttribute('data-sponsor-field', 'tel');
+              t.textContent = d.tel;
+              el.parentNode.replaceChild(t, el);
+            }
+          } else if (f === 'address') {
+            el.textContent = d.address ? d.address : '(준비 중)';
+          } else if (f === 'photo') {
+            if (d.photo) {
+              el.src = d.photo;
+              if (d.photoAlt) el.alt = d.photoAlt;
+            }
+          } else if (f === 'photoNote') {
+            if (d.photoIsExample === false) el.style.display = 'none';
+          } else if (f === 'action') {
+            if (d.tel) {
+              var a = document.createElement('a');
+              a.className = 'hp__more';
+              a.href = 'tel:' + d.tel.replace(/[^0-9+]/g, '');
+              a.innerHTML = '전화 걸기 <i aria-hidden="true">→</i>';
+              el.parentNode.replaceChild(a, el);
+            }
+          }
+        });
+      })
+      .catch(function () {});
+  }
+
 })();

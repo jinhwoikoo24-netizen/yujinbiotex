@@ -1306,3 +1306,23 @@ h2{font-weight:900}
     background:linear-gradient(90deg,rgba(160,185,210,0),rgba(160,185,210,.34),rgba(160,185,210,0));
   }
 }
+
+/* ============================================================
+   협찬 업체 자리 — OK 인테리어 (2026-12-16)
+   첫 화면 카드의 사진 칸과 광고·입점의 협찬 목록에만 쓴다.
+   실제 매장 사진을 받으면 data/sponsors.json 의 photo 경로만 바꾸면 된다.
+   ============================================================ */
+.hp__ph--photo{background:#0e151d}
+.hp__ph--photo::after{display:none}
+.hp__ph--photo img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover}
+.hp__phlabel{position:absolute;left:8px;bottom:8px;z-index:2;font-size:.6rem;font-weight:800;letter-spacing:-.01em;color:#10161d;background:rgba(255,255,255,.86);border-radius:999px;padding:2px 7px;line-height:1.35}
+.hp__desc--contact{flex:0 0 auto;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:.85rem;font-weight:700;color:var(--muted)}
+
+/* 광고·입점 — 협찬해 주신 곳 목록 */
+.sponsorlist{margin:14px 0 0;border-top:1px solid rgba(47,224,127,.22);padding-top:14px}
+.sponsorlist h3{margin:0 0 10px;font-size:.95rem;color:#fff;letter-spacing:-.01em}
+.sponsorlist__row{display:block;margin:0 0 10px;font-size:.95rem;line-height:1.7;color:#d5e0ee}
+.sponsorlist__row b{color:#fff}
+.sponsorlist__tag{display:inline-block;margin-left:6px;font-size:.72rem;font-weight:800;color:#0b1a12;background:var(--green);border-radius:999px;padding:2px 9px;vertical-align:2px}
+.sponsorlist__meta{display:block;font-size:.88rem;color:#a9b8cf}
+@media (max-width:640px){ .sponsorlist__row{font-size:.92rem} }
