@@ -30,7 +30,7 @@ DATA = os.path.join(ROOT, "data", "videos.json")
 BASE_PAGE = os.path.join(ROOT, "news.html")          # 머리·꼬리 견본(같은 사이트 양식)
 SITE_BASE = "https://jinhwoikoo24-netizen.github.io/yujinbiotex/modoomall/"
 PAGE_URL = SITE_BASE + "videos.html"
-TODAY = "2026-12-15"
+TODAY = "2026-12-16"
 
 PAGE_TITLE = "영상으로 보는 부평 지하상가 | 부평 지하 상가 모두몰"
 PAGE_DESC = ("부평역 지하상가를 다룬 방송·유튜브 영상과 읽을거리를 한곳에 모았습니다. "
@@ -69,10 +69,72 @@ def oembed(vid):
 
 
 def split_base():
+    """news.html 머리·꼬리 견본. 2026-12-15 장식 개편으로 pagehead 클래스가 늘어도 찾는다."""
     base = read(BASE_PAGE)
-    head_part, rest = base.split('<section class="pagehead">', 1)
+    m = re.search(r'<section class="[^"]*\bpagehead\b[^"]*">', base)
+    if not m:
+        raise SystemExit("news.html 에서 pagehead 자리를 찾지 못했습니다")
+    head_part = base[:m.start()]
+    rest = base[m.end():]
     tail_part = "</main>" + rest.split("</main>", 1)[1]
     return head_part, tail_part
+
+
+# ---- 2026-12-15~16 에 손으로 넣은 것 옮겨 두기 ---------------------------------
+# videos.html 은 발행기가 다시 만든다. 그런데 12-15 저녁 하위 페이지 장식(sdeco·gapse)과
+# 12-16 아침 첫 카드인 「모두몰 부평」 노래 카드는 발행기가 모른다. 발행할 때 사라지지 않도록
+# 발행 전 페이지에서 떼어 새 페이지 같은 자리에 그대로 옮긴다.
+DECO_RE = re.compile(
+    r'[ ]*<!--[^\n]*장식[^\n]*\n(?:[ ]+[^\n]*\n)*?[ ]*<div class="sdeco[^"]*" aria-hidden="true">\n'
+    r'(?:[ ]+[^\n]*\n)*?[ ]*</div>\n')
+GAPSE_RE = re.compile(
+    r'[ ]*<!-- 폰 — [^\n]*\n[ ]*<div class="(gapse[^"]*)" aria-hidden="true">\n'
+    r'(?:[ ]+[^\n]*\n)*?[ ]*</div>\n')
+CARD_RE = re.compile(r'<article class="vcard">\n.*?</article>\n', re.S)
+
+
+def _page_sections(s):
+    """최상위 <section> 덩어리들(이 페이지 section 속에 section 은 없다)."""
+    return list(re.finditer(r'<section class="([^"]*)"([^>]*)>(.*?)</section>\n', s, re.S))
+
+
+def extract_extras(old, videos):
+    """발행 전 videos.html 에서 장식·노래 카드·구조화 데이터를 떼어 온다."""
+    ex = {"hosts": [], "decos": [], "gapse_head": "", "gapse_tail": "",
+          "music_card": "", "extra_ld": []}
+    if not old:
+        return ex
+    secs = _page_sections(old)
+    for m in secs[:5]:
+        d = DECO_RE.search(m.group(3))
+        ex["decos"].append(d.group(0) if d else "")
+        ex["hosts"].append("sdeco-host" in m.group(1).split())
+    for g in GAPSE_RE.finditer(old):
+        if "tail" in g.group(1):
+            ex["gapse_tail"] = g.group(0)
+        elif not ex["gapse_head"]:
+            ex["gapse_head"] = g.group(0)
+    for m in CARD_RE.finditer(old):
+        if 'href="music.html"' in m.group(0):
+            ex["music_card"] = m.group(0)
+            break
+    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', old, re.S)
+    if m:
+        try:
+            ld = json.loads(m.group(1))
+        except ValueError:
+            ld = {}
+        ids = {v["id"] for v in videos}
+        for it in ld.get("mainEntity", {}).get("itemListElement", []):
+            item = it.get("item", {}) if isinstance(it, dict) else {}
+            url = item.get("url", "") or ""
+            if item.get("embedUrl", "").rstrip("/").split("/")[-1] in ids:
+                continue
+            if url.startswith("https://www.youtube.com/watch?v=") and url.rsplit("=", 1)[-1] in ids:
+                continue
+            if item and url.startswith(SITE_BASE):
+                ex["extra_ld"].append(item)
+    return ex
 
 
 def build_head(head_part, title, desc, url, ld):
@@ -154,8 +216,29 @@ def card(v):
 </article>"""
 
 
-def render_page(videos, reading):
+def render_page(videos, reading, extras=None):
     head_part, tail_part = split_base()
+    ex = extras or {}
+    hosts = ex.get("hosts") or []
+    decos = ex.get("decos") or []
+    music = ex.get("music_card", "")
+
+    def host(i):
+        return "sdeco-host " if (i < len(decos) and decos[i]) or (i < len(hosts) and hosts[i]) else ""
+
+    def deco(i):
+        return decos[i] if i < len(decos) else ""
+
+    ld_items = list(ex.get("extra_ld") or [])
+    ld_items += [
+        {"@type": "VideoObject",
+         "name": v["title"],
+         "description": v.get("desc", ""),
+         "thumbnailUrl": "https://i.ytimg.com/vi/%s/hqdefault.jpg" % v["id"],
+         "embedUrl": "https://www.youtube-nocookie.com/embed/%s" % v["id"],
+         "url": "https://www.youtube.com/watch?v=%s" % v["id"],
+         **({"uploadDate": v["iso_date"]} if v.get("iso_date") else {})}
+        for v in videos]
     ld = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -168,25 +251,16 @@ def render_page(videos, reading):
         "publisher": {"@type": "Organization", "name": "소상공인연합회 부평구지회 부평역 지소"},
         "mainEntity": {
             "@type": "ItemList",
-            "numberOfItems": len(videos),
+            "numberOfItems": len(ld_items),
             "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": i + 1,
-                    "item": dict(
-                        {"@type": "VideoObject",
-                         "name": v["title"],
-                         "description": v.get("desc", ""),
-                         "thumbnailUrl": "https://i.ytimg.com/vi/%s/hqdefault.jpg" % v["id"],
-                         "embedUrl": "https://www.youtube-nocookie.com/embed/%s" % v["id"],
-                         "url": "https://www.youtube.com/watch?v=%s" % v["id"],
-                         **({"uploadDate": v["iso_date"]} if v.get("iso_date") else {})})
-                } for i, v in enumerate(videos)
+                {"@type": "ListItem", "position": i + 1, "item": it}
+                for i, it in enumerate(ld_items)
             ],
         },
     }
     head = build_head(head_part, PAGE_TITLE, PAGE_DESC, PAGE_URL, ld)
-    cards = "\n".join(card(v) for v in videos)
+    cards = (music if music else "") + "\n".join(card(v) for v in videos)
+    eyebrow = "영상 %d편" % len(videos) + (" · 노래 영상 1편" if music else "")
     ritems = "".join(
         '<li class="ritem"><a href="%s" target="_blank" rel="noopener" title="새 창에서 열립니다">%s</a>'
         '<span>%s · %s</span></li>'
@@ -194,26 +268,26 @@ def render_page(videos, reading):
         for r in reading)
     return f"""{head}
 <style>{CARD_CSS}</style>
-<section class="pagehead">
-  <div class="wrap">
+<section class="{host(0)}pagehead">
+{deco(0)}  <div class="wrap">
     <div class="crumb"><a href="index.html">홈</a><span>/</span>영상으로 보기</div>
     <h1>{PAGE_H1}</h1>
     <p class="pagehead__lead">{PAGE_LEAD}</p>
   </div>
 </section>
-
-<section class="section section--tight">
-  <div class="wrap">
+{ex.get("gapse_head", "")}
+<section class="{host(1)}section section--tight">
+{deco(1)}  <div class="wrap">
     <div class="prose">
 {INTRO}
     </div>
   </div>
 </section>
 
-<section class="section section--tight" id="list">
-  <div class="wrap">
+<section class="{host(2)}section section--tight" id="list">
+{deco(2)}  <div class="wrap">
     <div class="section-head" style="margin-bottom:22px">
-      <span class="eyebrow">영상 {len(videos)}편</span>
+      <span class="eyebrow">{eyebrow}</span>
       <h2>부평 지하상가가 나온 영상</h2>
       <p>썸네일을 누르면 그 자리에서 재생됩니다. 영상마다 만든 곳과 올린 날짜를 적었습니다.</p>
     </div>
@@ -223,8 +297,8 @@ def render_page(videos, reading):
   </div>
 </section>
 
-<section class="section section--tight">
-  <div class="wrap">
+<section class="{host(3)}section section--tight">
+{deco(3)}  <div class="wrap">
     <h2 style="font-size:1.2rem">영상 보는 방법</h2>
     <ul class="vnote mt-16">
       <li>썸네일을 누르면 그 카드 안에서 유튜브가 열립니다. 유튜브 개인정보 보호 모드(youtube-nocookie)로 틀기 때문에, 누르기 전에는 유튜브에 시청 기록이 남지 않습니다.</li>
@@ -235,8 +309,8 @@ def render_page(videos, reading):
   </div>
 </section>
 
-<section class="section section--tight">
-  <div class="wrap">
+<section class="{host(4)}section section--tight">
+{deco(4)}  <div class="wrap">
     <div class="section-head" style="margin-bottom:22px">
       <span class="eyebrow eyebrow--navy">더 읽어 보기</span>
       <h2>글로 보는 부평 지하상가</h2>
@@ -262,10 +336,10 @@ def render_page(videos, reading):
   </div>
 </section>
 {FACADE_JS}
-{tail_part}"""
+{ex.get("gapse_tail", "")}{tail_part}"""
 
 
-def render_index_band(videos):
+def render_index_band(videos, deco=""):
     picks = videos[:3]
     cards = "".join(
         '<a class="vstrip__card" href="videos.html">'
@@ -291,7 +365,8 @@ def render_index_band(videos):
              "@media (max-width:760px){.vstrip{grid-template-columns:1fr}}"
              "</style>")
     return (style +
-            '<section class="section section--tight" id="videos">\n'
+            '<section class="sdeco-host section section--tight" id="videos">\n' +
+            (deco + '\n' if deco else '') +
             '  <div class="wrap">\n'
             '    <div class="section-head">\n'
             '      <span class="eyebrow">영상으로 보기</span>\n'
@@ -307,10 +382,15 @@ def render_index_band(videos):
 def update_index(videos):
     p = os.path.join(ROOT, "index.html")
     s = read(p)
-    block = render_index_band(videos)
-    if 'id="videos"' in s:
-        s = re.sub(r'(?:<style>[^<]*\.vstrip[^<]*</style>\s*)?<section class="section section--tight" id="videos">.*?</section>',
-                   lambda m: block, s, flags=re.S)
+    old_re = re.compile(r'(?:<style>[^<]*\.vstrip[^<]*</style>\s*)?<section class="[^"]*" id="videos">.*?</section>', re.S)
+    m = old_re.search(s)
+    deco = ""
+    if m:
+        d = DECO_RE.search(m.group(0))
+        deco = d.group(0) if d else ""
+    block = render_index_band(videos, deco)
+    if m:
+        s = s[:m.start()] + block + s[m.end():]
     else:
         anchor = '<section class="section section--tight" id="stories">'
         if anchor not in s:
@@ -399,7 +479,12 @@ def main():
         print("실을 영상이 없어 발행을 멈춥니다.")
         return 1
 
-    write(os.path.join(ROOT, "videos.html"), render_page(kept, data.get("reading", [])))
+    old_page = ""
+    vp = os.path.join(ROOT, "videos.html")
+    if os.path.exists(vp):
+        old_page = read(vp)          # 손으로 넣은 장식·노래 카드를 옮겨 두기 위해 먼저 읽는다
+
+    write(vp, render_page(kept, data.get("reading", []), extract_extras(old_page, kept)))
     update_index(kept)
     changed = update_nav_and_footer()
     update_sitemap()
