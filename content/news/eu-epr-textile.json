@@ -1,0 +1,22 @@
+{
+  "slug": "eu-epr-textile",
+  "h1": "EU 생산자책임재활용(EPR), 섬유로 확대 — 판매 뒤까지 생산자 책임",
+  "title": "EU 생산자책임재활용(EPR), 섬유로 확대 — 2028년 4월 17일까지 제도 마련",
+  "description": "EU가 개정 폐기물기본지침(Directive (EU) 2025/1892)으로 의류·섬유·신발에 생산자책임재활용(EPR)을 도입했습니다. 누가 생산자이고, 무엇을 내고, 언제까지 제도가 서는지 원문 조문과 집행위 설명으로 정리했습니다. 한국에서 온라인으로 EU 소비자에게 파는 경우도 포함됩니다.",
+  "lead": "유럽연합은 2025년 9월 10일 개정 폐기물기본지침(Directive (EU) 2025/1892)을 채택해 의류·섬유·신발에 생산자책임재활용(EPR)을 넣었습니다. 회원국은 2027년 6월 17일까지 국내법을 고치고, 2028년 4월 17일까지 EPR 제도를 세워야 합니다. 제품의 수거·분류·재활용 비용을 생산자가 내는 구조입니다.",
+  "date": "2026-12-17",
+  "axis": "C",
+  "slot": 3,
+  "tags": ["EU", "EPR", "생산자책임재활용", "폐기물기본지침", "규제"],
+  "checked": "2026-12-17",
+  "sources": [
+    {
+      "text": "Directive (EU) 2025/1892 of the European Parliament and of the Council of 10 September 2025 amending Directive 2008/98/EC on waste (OJ L, 2025/1892, 26.9.2025) — 제3조 4b호(생산자 정의, 원거리 계약 포함), 제22a조(EPR 비용·생산자책임기구·온라인 플랫폼·제3국 대리인·2028-04-17 제도 마련), 제22b조(생산자 등록부), 제22c조(생산자책임기구·에코모듈레이션), 제22d조(분류·혼합 생활폐기물 구성 조사), 부속서 IVc(CN 코드), 제2조 1항(2027-06-17 전환) (2026-12-17 확인)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025L1892"
+    },
+    {
+      "text": "European Commission, DG Environment, 「Revised Waste Framework Directive enters into force to boost circularity of textile sector and slash food waste」 (2025-10-16) — 생산자가 시장에 내놓는 제품마다 요금을 내고 수거·재사용·재활용을 지원, 에코모듈레이션, 국내법 전환 20개월·EPR 제도 30개월, 2019년 섬유 폐기물 약 1,260만 톤 중 5분의 1만 분리 수거 (2026-12-17 확인)",
+      "url": "https://environment.ec.europa.eu/news/revised-waste-framework-directive-enters-force-2025-10-16_en"
+    }
+  ]
+}
