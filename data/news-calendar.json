@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 20,
-    "근거 확보": 39,
-    "조사 필요": 46
+    "발행": 25,
+    "근거 확보": 36,
+    "조사 필요": 44
   },
   "items": [
     {
@@ -287,8 +287,9 @@
       "slug": "padding-process",
       "title": "패딩(padding)이란 — 고착액을 원단에 먹이는 방법",
       "angle": "롤러 압력과 픽업률의 관계",
-      "status": "근거 확보",
-      "sources_hint": "소개서 ④ 고착액 패딩, 12-03 고착제 조사"
+      "status": "발행",
+      "sources_hint": "소개서 ④ 고착액 패딩, 12-03 고착제 조사",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/padding-process.html"
     },
     {
       "id": "20261218-2",
@@ -299,8 +300,9 @@
       "slug": "bodysuit-who",
       "title": "바디슈트는 어떤 사람이 입나",
       "angle": "한 벌로 허리부터 허벅지까지",
-      "status": "근거 확보",
-      "sources_hint": "홈페이지 사업분야"
+      "status": "발행",
+      "sources_hint": "홈페이지 사업분야",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/bodysuit-who.html"
     },
     {
       "id": "20261218-3",
@@ -308,11 +310,12 @@
       "slot": 3,
       "axis": "C",
       "axis_label": "섬유·패션·제조 업계 동향",
-      "slug": "korea-textile-export-dec",
-      "title": "12월 섬유 수출입 동향",
-      "angle": "다음 달 발표를 같은 방식으로",
-      "status": "조사 필요",
-      "sources_hint": "산업통상부 월간 발표"
+      "slug": "sihwa-dyeing-complex",
+      "title": "시화 염색산업단지의 지금",
+      "angle": "30년 현장이 본 변화 — 하수도 요금과 백연 저감",
+      "status": "발행",
+      "sources_hint": "안산시·안산시의회·시흥시 자료, 경인일보 (12-18 당겨 발행)",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/sihwa-dyeing-complex.html"
     },
     {
       "id": "20261218-4",
@@ -323,8 +326,9 @@
       "slug": "first-reel",
       "title": "첫 릴스를 올리고 배운 것",
       "angle": "썸네일과 세로 영상",
-      "status": "근거 확보",
-      "sources_hint": "2026-12-09 기록"
+      "status": "발행",
+      "sources_hint": "2026-12-09 기록",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/first-reel.html"
     },
     {
       "id": "20261218-5",
@@ -335,8 +339,9 @@
       "slug": "what-is-polyester",
       "title": "폴리에스터란 어떤 섬유인가",
       "angle": "합성섬유의 성질과 쓰임",
-      "status": "조사 필요",
-      "sources_hint": "섬유 교재"
+      "status": "발행",
+      "sources_hint": "섬유 교재",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/what-is-polyester.html"
     },
     {
       "id": "20261219-1",
@@ -368,11 +373,11 @@
       "slot": 3,
       "axis": "C",
       "axis_label": "섬유·패션·제조 업계 동향",
-      "slug": "sihwa-dyeing-complex",
-      "title": "시화 염색산업단지의 지금",
-      "angle": "30년 현장이 본 변화",
+      "slug": "textile-expo",
+      "title": "올해 섬유 전시회 일정",
+      "angle": "바이어를 만나는 자리",
       "status": "조사 필요",
-      "sources_hint": "반월시화공단·인천 자료"
+      "sources_hint": "Preview in Seoul 등 주최 자료"
     },
     {
       "id": "20261219-4",
@@ -1208,11 +1213,11 @@
       "slot": 3,
       "axis": "C",
       "axis_label": "섬유·패션·제조 업계 동향",
-      "slug": "textile-expo",
-      "title": "올해 섬유 전시회 일정",
-      "angle": "바이어를 만나는 자리",
+      "slug": "korea-textile-export-dec",
+      "title": "12월 섬유 수출입 동향",
+      "angle": "다음 달 발표를 같은 방식으로",
       "status": "조사 필요",
-      "sources_hint": "Preview in Seoul 등 주최 자료"
+      "sources_hint": "산업통상부 월간 발표 (1월 초 발표 뒤 확인)"
     },
     {
       "id": "20270102-4",
