@@ -343,6 +343,10 @@
             }
           } else if (f === 'address') {
             el.textContent = d.address ? d.address : '(준비 중)';
+          } else if (f === 'ceo') {
+            el.textContent = d.ceo ? d.ceo : '—';
+          } else if (f === 'bizNo') {
+            el.textContent = d.bizNo ? d.bizNo : '—';
           } else if (f === 'photo') {
             if (d.photo) {
               el.src = d.photo;
