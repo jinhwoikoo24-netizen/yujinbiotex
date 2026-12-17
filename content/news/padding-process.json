@@ -1,0 +1,39 @@
+{
+  "slug": "padding-process",
+  "h1": "패딩(padding)이란 — 고착액을 원단에 먹이는 방법",
+  "title": "패딩(padding)이란 — 고착액을 원단에 먹이는 방법, 롤러 압력과 픽업률",
+  "description": "패딩은 원단을 고착액 통에 적셔 두 롤 사이로 짜내며 약액을 먹이는 가공입니다. 롤러 압력과 픽업률의 관계, 픽업과 부착량 계산, 유진바이오텍스 공정 ④ 고착액 패딩의 설계 기준(픽업 65%, pH 4.5~5.5)을 정리했습니다.",
+  "lead": "패딩(padding)은 원단을 약액 통에 적신 뒤 두 롤 사이로 짜내며 필요한 양만 남기는 가공입니다. 롤을 세게 조이면 픽업률이 낮아지고, 느슨하게 하면 원단이 약액을 더 머금습니다. 유진바이오텍스 공정에서는 염색과 세척 뒤 네 번째 단계로, 고착액을 원단에 먹이는 자리입니다.",
+  "date": "2026-12-18",
+  "axis": "A",
+  "slot": 1,
+  "tags": [
+    "패딩",
+    "픽업률",
+    "고착액",
+    "공정"
+  ],
+  "checked": "2026-12-18",
+  "sources": [
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) — 공정 흐름 ④ 고착액 패딩, ⑤ 텐터 140~145℃, 고착액 pH 4.5~5.5·픽업 65%는 설계 기준, 성능 수치는 시험기관 성적서 취득 중",
+      "url": ""
+    },
+    {
+      "text": "고착제(실란계 결합보조제) 후보와 구매처 조사(2026-12-03) — 고착은 염액이 아니라 패딩 고착액 단계에서 일어남, 권장 1안은 고착액 1,000 L에 KBE-903 10 kg + 자기가교형 수분산 PU 바인더 67 kg, 초산으로 pH 4.5~5.5, 픽업 65%, 142℃·50초, 실란 단독은 세탁 견뢰가 약함",
+      "url": ""
+    },
+    {
+      "text": "Cotton Incorporated, CottonWorks, 「Chemical Finishing」 (2025-02-24 게시, 2026-12-18 확인) — 수직 패더는 원단을 욕조에 담갔다가 두 압착 롤(맹글) 사이로 올려 일정한 압력으로 짜내 가장 낮은 실용적 wet pickup을 얻음. 원단 조직, 롤의 경도, 압력이 픽업을 결정",
+      "url": "https://cottonworks.com/learning-hub/finishing/chemical-finishing/"
+    },
+    {
+      "text": "CottonWorks, 「Padding」 (Textile Encyclopedia, 2026-12-18 확인) — 패딩은 욕조를 지나 고무 롤 사이로 지나며 과잉 약액을 짜내는 습식 공정, 원단이 얻은 약액의 무게를 wet pick-up이라 함",
+      "url": "https://cottonworks.com/encyclopedia-item/padding"
+    },
+    {
+      "text": "Textile School, 「Textile Finishing: Processes, Types of Finishes, Machines and Calculations」 (2011-06-22, 2026-11-19 갱신, 2026-12-18 확인) — 압착 압력이 wet pick-up을 정함. 부착량은 wet pick-up × 욕액 농도로 계산(예: 픽업 70%, 욕액 75 g/L → 수지 5.25%). 픽업이 낮으면 건조 에너지가 줄어 EU 최적가용기법(BAT)이 저액량 적용을 권함",
+      "url": "https://www.textileschool.com/186/textile-finishing-processes/"
+    }
+  ]
+}

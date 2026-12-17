@@ -1,0 +1,47 @@
+{
+  "slug": "what-is-polyester",
+  "h1": "폴리에스터란 어떤 섬유인가 — 합성섬유의 성질과 쓰임",
+  "title": "폴리에스터란 어떤 섬유인가 — 정의, 성질, 세계 생산의 59%",
+  "description": "폴리에스터의 정의(ISO 2076)와 PET의 성질(밀도, 녹는점, 흡습률), 쓰임, 전 세계 섬유 생산의 59%를 차지하는 현황을 표준·백과사전·학술 자료로 정리했습니다. 유진바이오텍스가 폴리에스터를 125℃에서 염색하는 까닭도 적었습니다.",
+  "lead": "폴리에스터는 에스터 결합으로 이어진 합성 고분자 가운데 섬유로 쓰는 것을 부르는 일반명입니다. 국제표준은 테레프탈산과 다이올의 에스터가 85% 이상인 사슬을 '폴리에스터'라고 정의하며, 가장 흔한 것이 페트병과 같은 PET입니다. 물을 거의 머금지 않아 빨리 마르고 주름이 적어, 2025년 전 세계 섬유 생산의 59%를 차지했습니다.",
+  "date": "2026-12-18",
+  "axis": "E",
+  "slot": 5,
+  "tags": [
+    "폴리에스터",
+    "PET",
+    "합성섬유",
+    "용어"
+  ],
+  "checked": "2026-12-18",
+  "sources": [
+    {
+      "text": "ISO 2076:2021 (제7판) Textiles — Man-made fibres — Generic names, 5.16 polyester (ISO 표준 페이지, 2026-12-18 확인) — 선형 대분자 사슬에 테레프탈산과 다이올의 에스터가 질량 기준 85% 이상 포함된 섬유. PET(폴리에틸렌 테레프탈레이트), PBT, PTT, 약어 PES",
+      "url": "https://www.iso.org/standard/79685.html"
+    },
+    {
+      "text": "Encyclopaedia Britannica, 「Polyester」 (2026-12-09 갱신, 2026-12-18 확인) — 에스터(CO-O) 결합으로 이어진 합성 고분자. 여러 화학 반복 단위가 에스터기로 이어진 합성 고분자의 한 갈래",
+      "url": "https://www.britannica.com/science/polyester"
+    },
+    {
+      "text": "Encyclopaedia Britannica, 「Polyethylene terephthalate」 (2026-12-09 갱신, 2026-12-18 확인) — PET는 에틸렌글라이콜과 테레프탈산의 중합으로 만들어지며, 강하고 주름에 견디고 섬유(영구 프레스 의류·충전재)·병·필름·타이어 코드·안전띠·부직포 등에 쓰이며 재활용 표시는 1번",
+      "url": "https://www.britannica.com/science/polyethylene-terephthalate"
+    },
+    {
+      "text": "CAMEO (Museum of Fine Arts, Boston), 「Polyethylene terephthalate」 (2023-09-23 갱신, 2026-12-18 확인) — 녹는점 250~260℃, 밀도 1.36~1.41 g/㎖, 흡습률 0.4%. 찬 산·약알칼리·표백제·대부분 유기용매에 견디고 강한 알칼리·뜨거운 강산에 열화",
+      "url": "https://cameo.mfa.org/wiki/Polyethylene_terephthalate"
+    },
+    {
+      "text": "Textile Exchange, 「Materials Market Report 2026」 (2026-09-22) — 2025년 전 세계 섬유 생산 139백만 톤, 폴리에스터 82.5백만 톤으로 59%(2024년 77.7백만 톤), 재활용 폴리에스터 9.7백만 톤(대부분 플라스틱병, 97%), 섬유 대 섬유 재활용은 약 1%",
+      "url": "https://textileexchange.org/knowledge-center/reports/materials-market-report-2026/"
+    },
+    {
+      "text": "AATCC Review Vol. 21 No. 1 (2021-01/02), Ian Hardin, 「The Development of the Polyester Fiber」 — 1941년 J. R. Whinfield와 J. T. Dickson이 Calico Printers' Association에서 개발, ICI가 Terylene으로 생산, DuPont이 1951년 Dacron 출시. 초기부터 '연한 색 외에는 염색이 어렵다'는 점이 기록됨",
+      "url": "https://www.aatcc.org/wp-content/uploads/100-year-and-ADR.pdf"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) — 기능성 첨가제 5% + 라이크라 원사 5%, 나머지 90%가 원재료(폴리에스터). 폴리에스터 125℃·30분, pH 4.5~5.5에서 기능성 염액으로 염색하는 설계",
+      "url": ""
+    }
+  ]
+}
