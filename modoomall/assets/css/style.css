@@ -1315,6 +1315,8 @@ h2{font-weight:900}
 .hp__ph--photo{background:#0e151d}
 .hp__ph--photo::after{display:none}
 .hp__ph--photo img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover}
+/* 작업 장면 영상 (2026-12-18) — 사진과 같은 칸에 들어간다. 소리 없이 계속 도는 짧은 영상. */
+.hp__ph--photo video{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;background:#0e151d}
 .hp__phlabel{position:absolute;left:8px;bottom:8px;z-index:2;font-size:.6rem;font-weight:800;letter-spacing:-.01em;color:#10161d;background:rgba(255,255,255,.86);border-radius:999px;padding:2px 7px;line-height:1.35}
 .hp__desc--contact{flex:0 0 auto;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);font-size:.85rem;font-weight:700;color:var(--muted)}
 
