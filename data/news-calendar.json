@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 25,
-    "근거 확보": 36,
-    "조사 필요": 44
+    "발행": 30,
+    "근거 확보": 33,
+    "조사 필요": 42
   },
   "items": [
     {
@@ -352,8 +352,9 @@
       "slug": "fixative-silane",
       "title": "고착제 이야기 — 실란 단독으로는 폴리에스터 세탁을 못 견디는 이유",
       "angle": "수분산 폴리우레탄 병용으로 정리한 과정",
-      "status": "근거 확보",
-      "sources_hint": "12-03 고착제 조사 메모"
+      "status": "발행",
+      "sources_hint": "12-03 고착제 조사 메모",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/fixative-silane.html"
     },
     {
       "id": "20261219-2",
@@ -364,8 +365,9 @@
       "slug": "inner-top-alone",
       "title": "이너탑 한 장으로 입을 때 — 겉옷 안에 입는 법",
       "angle": "라인과 색의 선택",
-      "status": "근거 확보",
-      "sources_hint": "홈페이지 제품 안내"
+      "status": "발행",
+      "sources_hint": "홈페이지 제품 안내",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/inner-top-alone.html"
     },
     {
       "id": "20261219-3",
@@ -376,8 +378,9 @@
       "slug": "textile-expo",
       "title": "올해 섬유 전시회 일정",
       "angle": "바이어를 만나는 자리",
-      "status": "조사 필요",
-      "sources_hint": "Preview in Seoul 등 주최 자료"
+      "status": "발행",
+      "sources_hint": "Preview in Seoul 등 주최 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/textile-expo.html"
     },
     {
       "id": "20261219-4",
@@ -388,8 +391,9 @@
       "slug": "export-brochure",
       "title": "회사·제품 소개서를 영문으로 준비한 일",
       "angle": "바이어에게 무엇을 먼저 보여줄까",
-      "status": "근거 확보",
-      "sources_hint": "2026-12-11 소개서"
+      "status": "발행",
+      "sources_hint": "2026-12-11 소개서",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/export-brochure.html"
     },
     {
       "id": "20261219-5",
@@ -400,8 +404,9 @@
       "slug": "disperse-dye",
       "title": "분산염료란",
       "angle": "폴리에스터에 쓰는 염료",
-      "status": "조사 필요",
-      "sources_hint": "염색 교재"
+      "status": "발행",
+      "sources_hint": "염색 교재",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/disperse-dye.html"
     },
     {
       "id": "20261220-1",
