@@ -173,6 +173,23 @@
   .gapse img{display:block; width:44px; height:44px; opacity:.6; pointer-events:none}
 }
 @media print{ .gapse{display:none !important} }
+
+/* 특허 출원 안내 (기술 칸) */
+.patentbox{margin-top:34px; background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent);
+  border-radius:6px; padding:24px 24px 26px;}
+.patentbox .eyebrow{margin-bottom:6px;}
+.patentbox h3{margin:0 0 10px; font-size:clamp(19px,2vw,22px); line-height:1.5; font-weight:800; color:var(--ink);}
+.patentbox .pnum{display:inline-block; font-size:13.5px; letter-spacing:.04em; color:var(--accent);
+  border:1px solid rgba(46,230,197,.45); background:var(--accent-soft); border-radius:999px; padding:1px 10px; margin-left:8px; vertical-align:middle; font-weight:700; white-space:nowrap;}
+.patentbox p{font-size:16.5px; color:var(--ink-2); margin:0 0 12px;}
+.patentbox .pmeta{font-size:14.5px; color:var(--sub); margin:0 0 18px;}
+.pbtns{display:flex; gap:10px; flex-wrap:wrap;}
+.pbtn{display:inline-block; text-decoration:none; font-size:15.5px; font-weight:700; padding:10px 16px; border-radius:6px;
+  border:1px solid var(--greige); color:var(--ink); background:transparent;}
+.pbtn:hover{border-color:var(--accent); color:var(--accent);}
+.pbtn--main{background:var(--accent); border-color:var(--accent); color:var(--on-accent); font-weight:800;}
+.pbtn--main:hover{background:#6ff3dc; color:var(--on-accent);}
+@media(max-width:640px){ .patentbox{padding:18px 16px 20px;} .patentbox .pnum{display:inline-block; margin:6px 0 0;} }
 </style>
 </head>
 <body>
@@ -184,6 +201,7 @@
       <a href="#about">회사소개</a>
       <a href="#business">사업분야</a>
       <a href="#tech">기술</a>
+      <a href="patent.html">특허</a>
       <a href="news.html">소식</a>
       <a href="videos.html">영상</a>
       <a href="review.html">후기</a>
@@ -314,6 +332,18 @@
       <div class="fact"><strong>88%</strong><span>원적외선 방출률 (FITI 시험)</span></div>
       <div class="fact"><strong>99.9%</strong><span>정균감소율 (FITI 시험)</span></div>
       <div class="fact"><strong>10시간</strong><span>이상 편안한 연속 착용</span></div>
+    </div>
+
+    <div class="patentbox">
+      <p class="eyebrow">PATENT APPLICATION · 2026-12-03</p>
+      <h3>복합 기능성 원단의 연속 염색 가공 방법 <span class="pnum">출원번호 10-2026-0249746</span></h3>
+      <p>은나노·원적외선 세라믹·일라이트·저분자 콜라겐 네 성분을 염료와 함께 염색조에 넣어 섬유 내부까지 침투시키고, 고착·텐터·권취까지 한 라인에서 끊지 않고 잇는 연속 염색 가공 방법을 2026년 12월 3일 특허로 출원했습니다. 염색 뒤 따로 후처리하지 않아도 폭과 장력이 정형된 재단 가능한 롤 원단을 얻는 것이 핵심입니다.</p>
+      <p class="pmeta">상태: 출원(심사청구 전) — 등록 여부는 아직 정해지지 않았습니다.</p>
+      <div class="pbtns">
+        <a class="pbtn pbtn--main" href="patent.html">특허 자세히 보기 →</a>
+        <a class="pbtn" href="assets/patent/patent-10-2026-0249746-ko.pdf" download="patent-10-2026-0249746-ko.pdf">한글 명세서 내려받기 (PDF · 7쪽)</a>
+        <a class="pbtn" href="assets/patent/patent-10-2026-0249746-en.pdf" download="patent-10-2026-0249746-en.pdf">English translation (PDF)</a>
+      </div>
     </div>
   </div>
 </section>
@@ -458,7 +488,7 @@
       <img class="sdeco__i sdeco__i--r" src="assets/deco/눈사람.svg" alt="" width="200" height="200" loading="lazy" decoding="async" style="top:6px;--w:88px">
     </div>
 
-  <div class="wrap">유진바이오텍스 · 대표 구진회 · 692-17-02862 · 032-511-6201 · <a href="news.html" style="color:var(--sub)">소식·이야기</a> · <a href="videos.html" style="color:var(--sub)">영상·이야기</a></div>
+  <div class="wrap">유진바이오텍스 · 대표 구진회 · 692-17-02862 · 032-511-6201 · <a href="news.html" style="color:var(--sub)">소식·이야기</a> · <a href="videos.html" style="color:var(--sub)">영상·이야기</a> · <a href="patent.html" style="color:var(--sub)">특허</a></div>
 </footer>
 
 </body>

@@ -49,6 +49,7 @@ NAV = [
     ("index.html#about", "회사소개", "about"),
     ("index.html#business", "사업분야", "business"),
     ("index.html#tech", "기술", "tech"),
+    ("patent.html", "특허", "patent"),
     ("news.html", "소식", "news"),
     ("videos.html", "영상", "videos"),
     ("index.html#history", "연혁", "history"),
