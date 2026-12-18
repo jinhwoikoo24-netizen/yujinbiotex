@@ -1343,15 +1343,19 @@ h2{font-weight:900}
 .hpgrid img.hpzoomable{cursor:zoom-in; transition:filter .18s ease}
 .hpgrid img.hpzoomable:hover{filter:brightness(1.14)}
 .hpgrid img.hpzoomable:focus-visible{outline:3px solid var(--green); outline-offset:2px}
-.hp__zoomwrap{position:relative; display:block}
+.hp__zoomwrap{position:relative; display:flex; flex-direction:column; min-width:0}
 .hp__zoomhost{position:relative}
 .hp__zoomtag{
   position:absolute; right:10px; bottom:20px; z-index:3;
   display:inline-flex; align-items:center; gap:3px;
-  font-size:.68rem; font-weight:800; letter-spacing:-.01em; line-height:1.4;
+  font-size:.7rem; font-weight:800; letter-spacing:-.01em; line-height:1.4;
   color:#10161d; background:rgba(255,255,255,.9);
-  border-radius:999px; padding:3px 9px; white-space:nowrap;
+  border-radius:999px; padding:3px 10px; white-space:nowrap;
   pointer-events:none; box-shadow:0 2px 8px rgba(0,0,0,.35);
+}
+/* 카드 본문 사진 — 사진 밑 오른쪽에 작게 얹어 사진 내용을 가리지 않는다 */
+.hp__zoomwrap > .hp__zoomtag{
+  position:static; align-self:flex-end; margin:-4px 2px 4px;
 }
 .hp__ph > .hp__zoomtag{right:8px; bottom:8px}
 
