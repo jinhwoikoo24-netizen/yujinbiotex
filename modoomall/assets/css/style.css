@@ -1328,3 +1328,8 @@ h2{font-weight:900}
 .sponsorlist__tag{display:inline-block;margin-left:6px;font-size:.72rem;font-weight:800;color:#0b1a12;background:var(--green);border-radius:999px;padding:2px 9px;vertical-align:2px}
 .sponsorlist__meta{display:block;font-size:.88rem;color:#a9b8cf}
 @media (max-width:640px){ .sponsorlist__row{font-size:.92rem} }
+
+/* 해피스치과 안내 영상 (2026-12-18) — 약도 아래에 들어가는 16:9 영상. 누를 때만 재생하고, 높이는 200px 안쪽으로 묶는다. */
+.hp__video{border-radius:8px;overflow:hidden;margin:2px 0 10px;max-height:200px;width:100%}
+.hp__video .hp__phlabel{position:absolute;top:8px;bottom:auto;left:8px}
+.hp__video-note{flex:0 0 auto;margin:0 0 2px;font-size:.84rem;font-weight:700;color:var(--muted);line-height:1.5}
