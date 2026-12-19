@@ -1,0 +1,51 @@
+{
+  "slug": "pu-binder",
+  "h1": "수분산 폴리우레탄 바인더란 — 물에 띄워 쓰는 접착 성분",
+  "title": "수분산 폴리우레탄 바인더란 — 물에 띄워 쓰는 접착 성분의 성질과 고착 원리",
+  "description": "수분산 폴리우레탄(PUD) 바인더는 폴리우레탄을 물에 녹인 것이 아니라 20~300나노미터 입자로 물에 띄워 놓은 접착 성분입니다. 입자가 마르며 막을 이루는 원리, 자기가교형(1액형)의 뜻, 섬유 고착에 쓰는 이유와 유진바이오텍스 고착액에서의 자리를 정리했습니다.",
+  "lead": "수분산 폴리우레탄(PUD) 바인더는 폴리우레탄 고분자를 물에 녹인 것이 아니라 물속에 아주 작은 입자로 띄워 놓은 접착 성분입니다. 물이 마르면서 입자가 서로 붙어 유연한 막이 되고, 이 막이 섬유 위의 기능성 입자를 붙잡습니다. 유진바이오텍스가 2026년 12월 3일 고착제 조사에서 권장안으로 정리한 '자기가교형 수분산 폴리우레탄 2%'가 어떤 재료인지 설명합니다.",
+  "date": "2026-12-20",
+  "axis": "A",
+  "slot": 1,
+  "tags": [
+    "폴리우레탄",
+    "바인더",
+    "수분산",
+    "고착제"
+  ],
+  "checked": "2026-12-20",
+  "sources": [
+    {
+      "text": "Vijay Mannari, 「Polyurethane dispersions (PUDs): Structure, performance, and selection」, SpecialChem (2026-06-19 갱신, 2026-12-20 확인) — PUD는 물속에 안정화된 폴리우레탄 입자의 콜로이드 분산체, 입자 크기 20~300nm, 물이 증발하면 입자가 붙어 연속된 막을 이룸, 분산체의 점도는 분자량에 크게 좌우되지 않음, DMPA로 친수성 부여",
+      "url": "https://www.specialchem.com/coatings/guide/waterborne-polyurethane-dispersions"
+    },
+    {
+      "text": "Santamaria-Echart 등, 「Advances in Waterborne Polyurethane and Polyurethane-Urea Dispersions and Their Eco-friendly Derivatives: A Review」, Polymers 13(3), 409 (2021-01-27, 2026-12-20 확인) — 내부 유화제(DMPA)가 사슬에 붙어 입자 표면에 친수성 껍질을 만들고 소수성 부분은 중심에 모임, DMPA 최소 함량 2~4wt%, 상온 성막, 유연성·접착력",
+      "url": "https://doi.org/10.3390/polym13030409"
+    },
+    {
+      "text": "De Smet 등, 「Bio-Based Waterborne PU for Durable Textile Coatings」, Polymers 13(23), 4229 (2021-12-02, 2026-12-20 확인) — 시판 수분산 폴리우레탄 입자 크기 50~231nm, 고형분 40~60%, 40μm 막의 파단 신장률 300% 초과로 니트 코팅 가능, 가교제 추가 시 신장률 크게 감소·인장강도와 탄성계수 증가",
+      "url": "https://doi.org/10.3390/polym13234229"
+    },
+    {
+      "text": "Covestro, 「Polyurethanes for Textile Coating」 (2018-05, Order No. COV72988) 및 Impranil 브랜드 안내 (2026-12-20 확인) — 1968년 수분산 폴리우레탄 분산체 Impranil DLN 도입, 섬유 코팅용 수분산 제품 고형분 35~60%·파단 신장률 400%에서 3,000% 초과까지, 공용매 없는 제품, 직접·전사 코팅·침지·인쇄·분사 적용",
+      "url": "https://www.covestro.com/en/brands/impranil"
+    },
+    {
+      "text": "EP 3 808 788 A1 (Google Patents, 2026-12-20 확인) — 자기가교형(self-crosslinking) 수분산 폴리우레탄을 1액형(one-component) 조성이라 부르며, 도포 직전에 촉매나 별도 가교제를 넣지 않아도 된다고 설명",
+      "url": "https://patents.google.com/patent/EP3808788A1/en"
+    },
+    {
+      "text": "유진바이오텍스 고착제(실란계 결합보조제) 후보와 구매처 조사(2026-12-03) — 권장 1안: 고착액 1,000L에 KBE-903 10kg + 자기가교형 수분산 PU 67kg(원단 중량 대비 고형분 약 2%), 초산 pH 4.5~5.5, 픽업 65%, 142℃·50초, 원단 1톤당 약 46만 원(추정, 가교제 0.8% 포함)",
+      "url": ""
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) — 공정 ④ 고착액 패딩(pH 4.5~5.5, 픽업 65%) → ⑤ 텐터 140~145℃ → ⑥ 롤 권취. 성능 수치는 시험기관 성적서 취득 중",
+      "url": ""
+    }
+  ],
+  "related": [
+    "fixative-silane",
+    "padding-process"
+  ]
+}

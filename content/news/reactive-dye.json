@@ -1,0 +1,47 @@
+{
+  "slug": "reactive-dye",
+  "h1": "반응성 염료와 면 — 섬유와 화학 결합으로 붙는 염색",
+  "title": "반응성 염료와 면 — 섬유와 공유 결합으로 붙는 염색, 소금과 알칼리, 가수분해",
+  "description": "반응성 염료는 면 같은 셀룰로스 섬유의 하이드록실기와 공유 결합을 맺는 물에 녹는 염료입니다. 1956년 프로시온에서 시작된 역사, 소금으로 모으고 알칼리로 고정하는 두 단계, 물과의 가수분해 경쟁, 반응기 종류별 차이, 폴리에스터에는 쓰지 않는 이유를 정리했습니다.",
+  "lead": "반응성 염료는 물에 녹는 염료 가운데 하나로, 면 같은 셀룰로스 섬유의 하이드록실기(-OH)와 공유 결합을 맺습니다. 염료가 섬유 위에 얹히는 것이 아니라 섬유에 화학적으로 붙기 때문에 세탁에 강합니다. 다만 알칼리와 물이 함께 있으면 염료가 섬유보다 물과 먼저 반응하는 경쟁이 늘 따라붙습니다. 반응성 염료의 원리와 쓰임을 정리했습니다.",
+  "date": "2026-12-20",
+  "axis": "E",
+  "slot": 5,
+  "tags": [
+    "반응성 염료",
+    "면",
+    "셀룰로스",
+    "염색"
+  ],
+  "checked": "2026-12-20",
+  "sources": [
+    {
+      "text": "Cotton Incorporated, 「Chemistry of Fiber Reactive and Reactive/Disperse Dyes in the Printing Process」, ISP 1015 (2006, 2026-12-20 확인) — 1956년 4월 ICI 프로시온(모노클로로트리아진) 도입, 1957년 CIBA 시바크론·Hoechst 비닐설폰, 반응성 염료는 알칼리(pH 7 초과)에서 시작해 면의 하이드록실기와 반응, 물의 -OH와도 반응해 가수분해, MCT 결합은 산에 약함, VS 결합은 알칼리에 약함",
+      "url": "https://www.cottoninc.com/wp-content/uploads/2017/12/ISP-1015-Chemistry-of-Fiber-Reactive-Reactive-Disperse-Dyes-in-the-Printing-Process.pdf"
+    },
+    {
+      "text": "W. E. Stephen, 「The Early Work on Reactive Dyes for Cellulose」, Chimia 19 (1965-05) — 1950년대 초 ICI에서 2:4-디클로로트리아진기를 가진 염료로 면과의 반응을 연구, 1956년 프로시온 출시",
+      "url": "https://www.chimia.ch/chimia/article/download/1965_261/7493/25851"
+    },
+    {
+      "text": "Arvind Negi, 「Environmental Impact of Textile Materials: Challenges in Fiber–Dye Chemistry and Implication of Microbial Biodegradation」, Polymers 17(7), 871 (2025-03-24, 2026-12-20 확인) — 셀룰로스는 β-1,4 결합으로 이어진 포도당 사슬, 반응성 염료는 트리아진의 염소 자리나 비닐설폰 말단에서 결합, 모노클로로트리아진 고정률 55~70%, 이작용기 70~85%",
+      "url": "https://www.mdpi.com/2073-4360/17/7/871"
+    },
+    {
+      "text": "Wolela AD·Eshete GA, 「Major Development in Cotton Coloration: A Review」, Adv Res Text Eng 7(2), 1076 (2022-10-14, 2026-12-20 확인) — 반응성 염료는 음이온성이라 음전하를 띤 면 섬유와 밀어냄, 전해질(염화나트륨·황산나트륨)을 섬유 1kg당 2kg까지 넣고 알칼리(탄산나트륨·중탄산나트륨·수산화나트륨)로 반응 시작, 고정 효율 보통 50~80%, 20~50%가 폐수로 감, 가수분해된 염료는 세척으로 제거",
+      "url": "https://austinpublishinggroup.com/textile-engineering/fulltext/arte-v7-id1076.php"
+    },
+    {
+      "text": "J. N. Chakraborty, 「Dyeing with reactive dye」, Fundamentals and Practices in Colouration of Textiles (2015) — 디클로로트리아진계는 반응성이 높아 염착법에 적합, 모노클로로트리아진계와 비닐설폰계는 반응성이 낮아 패딩·인쇄에 적합",
+      "url": "https://doi.org/10.1201/b18243-10"
+    },
+    {
+      "text": "NPTEL (Padma Vankar), 「Dyeing applications with reactive dyes」 — 중성에서 염색 시작, 소금(망초·소금)으로 염료를 섬유에 최대한 모은 뒤, 알칼리(소다회)로 고정. 단일 반응성 염료의 고정 75%·가수분해 25% 예시",
+      "url": "https://archive.nptel.ac.in/content/storage2/courses/116104046/31.pdf"
+    }
+  ],
+  "related": [
+    "disperse-dye",
+    "what-is-polyester"
+  ]
+}

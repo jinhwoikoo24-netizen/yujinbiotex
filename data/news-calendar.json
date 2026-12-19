@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 30,
-    "근거 확보": 33,
-    "조사 필요": 42
+    "발행": 35,
+    "근거 확보": 31,
+    "조사 필요": 39
   },
   "items": [
     {
@@ -417,8 +417,9 @@
       "slug": "pu-binder",
       "title": "수분산 폴리우레탄 바인더란 무엇인가",
       "angle": "물에 풀어 쓰는 접착 성분의 성질",
-      "status": "조사 필요",
-      "sources_hint": "제조사 기술자료·교재 확인"
+      "status": "발행",
+      "sources_hint": "제조사 기술자료·교재 확인",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/pu-binder.html"
     },
     {
       "id": "20261220-2",
@@ -429,8 +430,9 @@
       "slug": "size-30s-to-70s",
       "title": "30~70대 체형에 맞춘 사이즈란",
       "angle": "나이에 따라 달라지는 치수",
-      "status": "근거 확보",
-      "sources_hint": "소개서 3장"
+      "status": "발행",
+      "sources_hint": "소개서 3장",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/size-30s-to-70s.html"
     },
     {
       "id": "20261220-3",
@@ -441,8 +443,9 @@
       "slug": "dyeing-labor",
       "title": "국내 염색가공 업계의 사람 문제",
       "angle": "기술 인력이 줄어드는 이야기",
-      "status": "조사 필요",
-      "sources_hint": "업계 보도 확인"
+      "status": "발행",
+      "sources_hint": "업계 보도 확인",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/dyeing-labor.html"
     },
     {
       "id": "20261220-4",
@@ -453,8 +456,9 @@
       "slug": "free-translation",
       "title": "무료번역 신청 — 회사 이름을 바꿔 낸 사연",
       "angle": "업태 요건과 명의",
-      "status": "근거 확보",
-      "sources_hint": "2026-12-11 신청 기록"
+      "status": "발행",
+      "sources_hint": "2026-12-11 신청 기록",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/free-translation.html"
     },
     {
       "id": "20261220-5",
@@ -465,8 +469,9 @@
       "slug": "reactive-dye",
       "title": "반응성 염료와 면",
       "angle": "섬유와 화학로 붙는 염색",
-      "status": "조사 필요",
-      "sources_hint": "염색 교재"
+      "status": "발행",
+      "sources_hint": "염색 교재",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/reactive-dye.html"
     },
     {
       "id": "20261221-1",
