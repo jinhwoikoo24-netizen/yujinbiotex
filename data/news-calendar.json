@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 35,
-    "근거 확보": 31,
-    "조사 필요": 39
+    "발행": 40,
+    "근거 확보": 27,
+    "조사 필요": 38
   },
   "items": [
     {
@@ -482,8 +482,9 @@
       "slug": "lycra-5-percent",
       "title": "라이크라 원사 5%를 편직에 넣는 이유",
       "angle": "보정은 원단의 신축에서 나온다",
-      "status": "근거 확보",
-      "sources_hint": "소개서 3장, 12-03 배합 확정"
+      "status": "발행",
+      "sources_hint": "소개서 3장, 12-03 배합 확정",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/lycra-5-percent.html"
     },
     {
       "id": "20261221-2",
@@ -494,8 +495,9 @@
       "slug": "how-to-measure",
       "title": "속옷 사이즈 재는 법 — 줄자로 세 곳",
       "angle": "허리·엉덩이·가슴 아래",
-      "status": "근거 확보",
-      "sources_hint": "2편 글 참고"
+      "status": "발행",
+      "sources_hint": "2편 글 참고",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/how-to-measure.html"
     },
     {
       "id": "20261221-3",
@@ -506,8 +508,9 @@
       "slug": "functional-material-market",
       "title": "기능성 소재 시장은 어디로 가나",
       "angle": "항균·발열·차광 소재의 흐름",
-      "status": "조사 필요",
-      "sources_hint": "시장 조사 보고서"
+      "status": "발행",
+      "sources_hint": "시장 조사 보고서",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/functional-material-market.html"
     },
     {
       "id": "20261221-4",
@@ -518,8 +521,9 @@
       "slug": "modoo-changup-4",
       "title": "모두의 창업 네 번째 사업계획서",
       "angle": "무엇을 고쳐 쓰나",
-      "status": "근거 확보",
-      "sources_hint": "모두의 창업 토픽"
+      "status": "발행",
+      "sources_hint": "모두의 창업 토픽",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/modoo-changup-4.html"
     },
     {
       "id": "20261221-5",
@@ -530,8 +534,9 @@
       "slug": "liquor-ratio",
       "title": "욕비 1:15~1:20이란",
       "angle": "원단 1kg에 액 15~20L",
-      "status": "근거 확보",
-      "sources_hint": "사내 공정 정리"
+      "status": "발행",
+      "sources_hint": "사내 공정 정리",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/liquor-ratio.html"
     },
     {
       "id": "20261222-1",

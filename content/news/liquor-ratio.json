@@ -1,0 +1,44 @@
+{
+  "slug": "liquor-ratio",
+  "h1": "욕비 1:15~1:20이란 — 원단 1kg에 염액 15~20L라는 뜻",
+  "title": "욕비(liquor ratio) 1:15~1:20이란 — 원단 1kg에 염액 15~20L, 계산과 주의점",
+  "description": "욕비는 염색할 원단의 무게와 염액의 양을 견주는 비율입니다. 1:15~1:20이면 원단 1kg에 염액 15~20L입니다. 욕비가 균염·염착·물과 약제 사용량에 주는 영향과 유진바이오텍스 공정의 설계 기준을 정리했습니다.",
+  "lead": "욕비(浴比, liquor ratio)는 염색조에 넣는 원단의 무게와 염액의 양을 견준 비율입니다. 1:15~1:20은 원단 1kg에 염액 15~20L를 쓴다는 뜻입니다. 욕비가 높으면 염료가 고르게 퍼지기 쉽고, 낮추면 물과 약제를 아끼지만 균일도에 더 신경 써야 합니다. 유진바이오텍스 공정의 설계 기준과 함께 설명합니다.",
+  "date": "2026-12-21",
+  "axis": "E",
+  "slot": 5,
+  "tags": [
+    "욕비",
+    "염색",
+    "기초 용어",
+    "공정"
+  ],
+  "checked": "2026-12-21",
+  "sources": [
+    {
+      "text": "Cotton Incorporated, CottonWorks Textile Encyclopedia 「Liquor Ratio」 (2026-12-21 확인) — 처리 중인 피가공물의 무게에 대한 염액 무게의 비율(예: 10:1)",
+      "url": "https://cottonworks.com/encyclopedia-item/liquor-ratio/"
+    },
+    {
+      "text": "Burkinshaw, S.M. & Salihu, G., 「The role of auxiliaries in the immersion dyeing of textile fibres: Part 1 an overview」, Dyes and Pigments 161, 519~530 (2019) — 욕비 1:8은 섬유 1kg에 염액 8L, 높은 욕비는 염료 이동에 유리하고 낮은 욕비는 염착 속도와 범위를 높임, 면 250kg 반응성 염색에서 1:8과 1:5 비교(물 2,000L→1,250L, 전해질 100kg→62.5kg, 알칼리 40kg→25kg, 전해질·알칼리 37.5% 감소) (2026-12-21 확인)",
+      "url": "https://doi.org/10.1016/j.dyepig.2017.08.016"
+    },
+    {
+      "text": "J.N. Chakraborty, 「Fundamentals and Practices in Colouration of Textiles」 2nd ed. (2015), 1.8 Liquor ratio in dyeing — 친화력이 큰 염료는 낮은 욕비에서 얼룩이 생기기 쉬움, 폴리에스터의 분산염료 염색은 욕비의 영향이 크지 않음, 실험실 소량 염색은 시료가 잠길 만큼 높은 욕비를 씀 (2026-12-21 확인)",
+      "url": "https://doi.org/10.1201/b18243"
+    },
+    {
+      "text": "유진바이오텍스 「2027년도 모두의 창업」 사업계획서 4차 수정본(2026-12-03) 공정 1~2단계 — 욕비 1:15~1:20, 분산염료 2.0~3.0 o.w.f., 네 재료 합계 5%, 분산제·레벨링제 각 1 g/L, 실란계 결합보조제 0.5%, pH 4.5~5.5, 125℃·30분, 2℃/분 승온, 교반 40 rpm",
+      "url": ""
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) 4장 — 염색조 동시 침투(폴리에스터 125℃·30분, pH 4.5~5.5), 성능 수치는 시험기관 성적서 취득 중",
+      "url": ""
+    }
+  ],
+  "related": [
+    "polyester-125c",
+    "ph-45-55",
+    "dyeing-bath-penetration"
+  ]
+}
