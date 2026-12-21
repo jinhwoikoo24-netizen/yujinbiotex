@@ -1,0 +1,52 @@
+{
+  "slug": "after-childbirth",
+  "h1": "출산 뒤 체형 변화와 속옷 — 무엇을 조심할까",
+  "title": "출산 뒤 체형 변화와 속옷 — 몸이 회복되는 시기의 압박과 고르는 기준",
+  "description": "질병관리청 국가건강정보포털과 영국 NHS의 출산 후 안내를 근거로, 산욕기 몸의 변화(자궁·체중·복직근·릴랙신)와 회음부·유방·복부에 압박을 피하라는 권고, 속옷을 고를 때 확인할 다섯 가지, 유진바이오텍스 설계가 닿는 범위를 정리했습니다.",
+  "lead": "출산 뒤 몸은 몇 주에 걸쳐 서서히 회복됩니다. 질병관리청 국가건강정보포털은 분만 직후부터 최소 12주를 ‘제4삼분기’로 보고, 6주 무렵 정기 검진을 권합니다. 회복되는 동안 속옷을 고를 때 조심할 점과, 유진바이오텍스의 설계가 어디까지 닿는지 정리합니다.",
+  "date": "2026-12-22",
+  "axis": "B",
+  "slot": 2,
+  "tags": [
+    "산후",
+    "출산",
+    "속옷",
+    "압박"
+  ],
+  "checked": "2026-12-22",
+  "sources": [
+    {
+      "text": "질병관리청 국가건강정보포털, 「건강한 산후 관리」 (등록 2026-04-30, 업데이트 2026-11-05, 2026-12-22 확인) — 제4삼분기(분만 직후~최소 12주), 자궁(10~12일·6주), 자궁경부 회복 6주 이상·부종 3~4개월, 체중(약 5 kg+4 kg≈10 kg), 복직근 벌어짐, 릴랙신 수개월, 시기별 산후 운동과 복직근 이개 주의, 6주 정기 검진, 병원을 방문해야 하는 경우",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6954"
+    },
+    {
+      "text": "NHS, 「Your body after the birth」 (2026-12-22 확인) — 지지해 주는 수유 브라, 6주 검진 전 탐폰·월경컵 사용 금지(감염 위험), 튼 살과 배·출혈 안내",
+      "url": "https://www.nhs.uk/pregnancy/labour-and-birth/your-body/"
+    },
+    {
+      "text": "Oxford University Hospitals NHS Foundation Trust, 「Your Recovery After Childbirth」 (2026-12-22 확인) 6쪽 — 회음부 상처가 있을 때 면 같은 헐렁하고 통기성 좋은 속옷과 느슨한 바지·치마를 입고, 앉아 있을 때 한 시간마다 자세를 바꿔 회음부에 오래 압력이 가는 것을 피함. 도넛 방석은 권하지 않음",
+      "url": "https://www.ouh.nhs.uk/media/uq3fs4fr/100782recovery.pdf"
+    },
+    {
+      "text": "NHS Birth in Grampian, 「Physical Changes after birth」 (2026-12-22 확인) — 꽉 끼는 수유 브라나 상의를 입지 말 것",
+      "url": "https://www.birthingrampian.scot.nhs.uk/after-the-birth/physical-changes-after-birth/"
+    },
+    {
+      "text": "NHS Kent and Medway Local Maternity System, 「Body changes after birth」 (2026-12-22 확인) — 잘 맞지 않는 브라는 유방 조직을 누르고 유선염 위험을 높일 수 있음",
+      "url": "https://www.kentandmedwaylms.nhs.uk/body-changes-after-birth/"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) 3장 — 주요 착용자 30~70대 여성과 출산·체형 변화·장시간 착석 고객, 봉제선 없는 무봉제, 라이크라 원사 5%의 신축, 색상 네 가지와 사이즈·색상 조정, 성능 수치는 시험기관 성적서 취득 중·인체 효능 주장하지 않음",
+      "url": ""
+    },
+    {
+      "text": "유진바이오텍스 홈페이지 제품 안내(2026-12-22 확인) — 허리 밴드는 허리와 옆구리를 감싸고 지퍼·후크가 없음. 신제품은 인천 부평 사무실에서 1:1 예약 피팅으로 안내",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/index.html"
+    }
+  ],
+  "related": [
+    "bodysuit-who",
+    "seamless-underwear-how-to-choose",
+    "what-is-steel-bone"
+  ]
+}

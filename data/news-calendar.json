@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 40,
-    "근거 확보": 27,
-    "조사 필요": 38
+    "발행": 45,
+    "근거 확보": 25,
+    "조사 필요": 35
   },
   "items": [
     {
@@ -547,8 +547,9 @@
       "slug": "four-materials-dispersion",
       "title": "네 성분이 뭉치지 않게 — 투입 순서와 분산제",
       "angle": "뭉친 입자는 섬유에 못 들어간다",
-      "status": "근거 확보",
-      "sources_hint": "소개서 ‘공정의 열쇠’"
+      "status": "발행",
+      "sources_hint": "소개서 ‘공정의 열쇠’",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/four-materials-dispersion.html"
     },
     {
       "id": "20261222-2",
@@ -559,8 +560,9 @@
       "slug": "after-childbirth",
       "title": "출산 뒤 체형 변화와 속옷 — 무엇을 조심할까",
       "angle": "몸이 회복되는 시기의 압박",
-      "status": "조사 필요",
-      "sources_hint": "의료진 안내 자료 확인, 단정 금지"
+      "status": "발행",
+      "sources_hint": "의료진 안내 자료 확인, 단정 금지",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/after-childbirth.html"
     },
     {
       "id": "20261222-3",
@@ -571,8 +573,9 @@
       "slug": "rpet",
       "title": "리사이클 폴리에스터(rPET) 동향",
       "angle": "재생 원료 사용 요구와 공급",
-      "status": "조사 필요",
-      "sources_hint": "업계 보도"
+      "status": "발행",
+      "sources_hint": "업계 보도",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/rpet.html"
     },
     {
       "id": "20261222-4",
@@ -583,8 +586,9 @@
       "slug": "mentoring",
       "title": "인천대 멘토링에서 들은 말",
       "angle": "사업계획서 검토의 초점",
-      "status": "근거 확보",
-      "sources_hint": "2026-11 멘토링 기록"
+      "status": "발행",
+      "sources_hint": "2026-11 멘토링 기록",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/mentoring.html"
     },
     {
       "id": "20261222-5",
@@ -595,8 +599,9 @@
       "slug": "fastness",
       "title": "염색 견뢰도 — 세탁·마찰·일광",
       "angle": "색이 견디는 정도를 재는 법",
-      "status": "조사 필요",
-      "sources_hint": "KS 표준"
+      "status": "발행",
+      "sources_hint": "KS 표준",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/fastness.html"
     },
     {
       "id": "20261223-1",
