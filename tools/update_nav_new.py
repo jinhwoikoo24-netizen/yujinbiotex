@@ -30,8 +30,10 @@ KST = datetime.timezone(datetime.timedelta(hours=9))
 DATA = os.path.join(ROOT, "data")
 NEWS_DATA = os.path.join(DATA, "news.json")
 VIDEOS_PAGE = os.path.join(ROOT, "videos.html")
-SCRIPT_SRC = "assets/js/nav-new.js"
+SCRIPT_SRC = "assets/js/nav-new.js?v=20261221b"
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+NAV_NEW_SCRIPT_RE = re.compile(
+    r'[ \t]*<script\b[^>]*src="[^"]*assets/js/nav-new\.js[^"]*"[^>]*></script>\n?')
 # 「2026년 12월 21일에 각 영상 페이지를 직접 열어 …」 (영상 추가 작업이 고치는 확인 날짜)
 VIDEO_DATE_RE = re.compile(r"(\d{4})년\s*(\d{1,2})월\s*(\d{1,2})일에\s*각 영상 페이지를")
 
@@ -104,13 +106,12 @@ def process_nav(body, dates):
 
 def process_page(s, dates, prefix):
     s = NAV_RE.sub(lambda m: m.group(1) + process_nav(m.group(2), dates) + m.group(3), s)
-    src = prefix + SCRIPT_SRC
-    if src not in s:
-        tag = '<script src="%s" defer></script>\n' % src
-        if "</body>" in s:
-            s = s.replace("</body>", tag + "</body>", 1)
-        else:
-            s = s + "\n" + tag
+    s = NAV_NEW_SCRIPT_RE.sub("", s)
+    tag = '<script src="%s%s" defer></script>\n' % (prefix, SCRIPT_SRC)
+    if "</body>" in s:
+        s = s.replace("</body>", tag + "</body>", 1)
+    else:
+        s = s + "\n" + tag
     return s
 
 
