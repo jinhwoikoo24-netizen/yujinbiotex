@@ -1,0 +1,44 @@
+{
+  "slug": "process-order",
+  "h1": "정련·표백·염색·가공, 순서의 뜻",
+  "title": "정련·표백·염색·가공, 순서의 뜻 — 염색 전처리부터 가공까지 각 단계가 하는 일",
+  "description": "염색가공은 정련·표백 같은 전처리, 염색, 가공 순으로 이어집니다. CottonWorks와 영국 염색학회(SDC), KOTITI시험연구원 자료를 근거로 각 단계의 뜻과 하는 일, 폴리에스터 편직물에서 표백이 거의 필요 없는 이유, 유진바이오텍스 여섯 단계 공정과의 차이를 정리했습니다.",
+  "lead": "염색 전에는 불순물을 씻는 정련을 하고, 밝은 색이 필요하면 표백을 합니다. 그다음 염색을 하고, 마지막에 수지·텐터 같은 가공으로 형태와 성질을 마무리합니다. 폴리에스터는 정련이 필요한 대신 표백은 거의 필요 없고, 편직물은 풀을 먹이지 않아 호발 단계가 없습니다.",
+  "date": "2026-12-23",
+  "axis": "E",
+  "slot": 5,
+  "tags": [
+    "정련",
+    "표백",
+    "염색가공",
+    "전처리"
+  ],
+  "checked": "2026-12-23",
+  "sources": [
+    {
+      "text": "Cotton Incorporated CottonWorks, 「Dyeing Preparation」(2025-02-24) — 어떤 소재든 준비의 첫 단계는 정련(scouring)으로 불순물을 제거하고 흡수성을 높임. 표백(bleaching)은 밝은 색에 필요한 균일한 흰 바탕을 만들며 가장 흔한 약은 과산화수소. 머서화(mercerizing)는 면에 진한 가성소다를 처리해 단면을 둥글게 바꾸고 염료를 더 잘 받게 함. 마지막은 세척·중화",
+      "url": "https://cottonworks.com/learning-hub/dyeing/dyeing-preparation/"
+    },
+    {
+      "text": "Cotton Incorporated, 「Textile Dyeing」 책자 2.2~2.6 — 소모(singeing)는 표면 잔털을 불꽃에 지져 없앰. 호발(desizing)은 제직 때 경사에 먹인 풀을 제거하며 편직물에는 쓰지 않음(편직에는 풀을 먹이지 않으므로). 정련(scouring)은 편직물·직물 모두에 쓰고 세제와 알칼리로 불순물 제거, 준비 공정에서 가장 중요한 단계. 표백은 천연 색소 제거, 머서화는 면에 쓰는 선택 단계",
+      "url": "https://cottonworks.com/wp-content/uploads/2018/01/Dyeing_Booklet.pdf"
+    },
+    {
+      "text": "Society of Dyers and Colourists (SDC), Chris Hawkyard, 「Dyeing of Polyester Fibres」 2.2 — 폴리에스터 전처리는 풀·가공제·기름때를 표면에서 제거하는 일. 원단은 비이온 계면활성제 1 g/L, 탄산소다 2 g/L, 금속 봉쇄제 1 g/L 욕에서 정련. 편직물은 약 95℃에서 장력을 풀어 정련하면 벌키성이 살아남. 2.2.2 — 100% 폴리에스터는 표백이 거의 필요 없고, 더 흰색이 필요하면 형광증백제를 씀. 염색은 산성 욕에서 함",
+      "url": "https://sdc.org.uk/wp-content/uploads/2026/01/Chris-Hawkyard_SyntheticFibreDyeing.pdf"
+    },
+    {
+      "text": "KOTITI시험연구원 기술정보 「염색가공(1)」 — 염색가공의 구성: 전처리(소모 singeing·호발 desizing·정련 scouring·표백 bleaching·머서화 mercerization), 염색(침염 dyeing·날염 printing·소우핑 soaping), 가공(수지가공 resin finishing·방축가공 shrink resistant·기모 raising·텐터링 tentering). 편성포 염색가공 순서 예: 생지검사 → 준비 → 정련표백 → 머서화 → 염색 → 후처리 → 탈수 → 확포 → 건조 → 수지가공 → 끝마무리가공 → 검사 → 정리 → 포장",
+      "url": "https://www.kotiti-global.com/ko/newninfo/rtextile.do?articleNo=234683"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) 4장 및 4차 사업계획서(2026-12-02 작성, 12-03 수정) 2.5절 — 공정 흐름 여섯 단계: ① 기능성 염액 제조 → ② 염색조 동시 침투(폴리에스터 125℃·30분, pH 4.5~5.5) → ③ 세척·건조(60℃·10분 → 상온·5분 → 탈수 → 110℃·15분) → ④ 고착액 패딩(픽업 65±5%, 망글 압력 3.5~4.0 kg/cm²) → ⑤ 텐터(140~145℃·45~60초, 오버피드 +3~5%) → ⑥ 냉각·롤 권취. 정련·표백 단계는 공정표에 따로 적혀 있지 않음",
+      "url": ""
+    }
+  ],
+  "related": [
+    "disperse-dye",
+    "padding-process",
+    "tenter-three-jobs"
+  ]
+}

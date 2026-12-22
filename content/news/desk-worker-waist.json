@@ -1,0 +1,48 @@
+{
+  "slug": "desk-worker-waist",
+  "h1": "오래 앉아 일하는 사람의 허리와 속옷",
+  "title": "오래 앉아 일하는 사람의 허리와 속옷 — 앉을 때 접히는 자리와 허리 밴드",
+  "description": "질병관리청 국가건강정보포털과 미국 NIOSH의 안내를 근거로, 앉았을 때 허리 곡선이 달라지는 이유, 허리선에 살이 접히며 밴드가 겹치는 자리, 30분~1시간마다 일어나기 같은 공식 안내, 속옷을 앉아서 확인할 다섯 가지를 정리했습니다.",
+  "lead": "앉으면 상체가 엉덩이관절에서 꺾여 허리선에 살이 접히고, 그 자리에 속옷 허리 밴드가 겹칩니다. 질병관리청은 앉을 때 엉덩이를 의자에 붙이고 고관절을 95도 정도로 유지하며 허리의 앞쪽 곡선을 지키라고 안내합니다. NIOSH는 30분~1시간마다 일어나 자세를 바꾸고, 허리 뒤를 받쳐 주는 의자와 밴드를 고르라고 권합니다.",
+  "date": "2026-12-23",
+  "axis": "B",
+  "slot": 2,
+  "tags": [
+    "허리",
+    "앉은 자세",
+    "허리 밴드",
+    "생활 습관"
+  ],
+  "checked": "2026-12-23",
+  "sources": [
+    {
+      "text": "질병관리청 국가건강정보포털 「요통」(등록 2020-04-30, 업데이트 2026-09-21) — 요통은 흔한 증상으로 10명 중 7명이 일생에 한 번 경험, 20세 이상 성인 요통 경험 15.4%·만성 요통 5.7%, 50세 이상 22.8%가 3개월 중 1달 이상 경험. 물건을 들거나 앉고 서는 등 허리를 쓰는 상황에서 올바른 자세와 요령을 유지하는 일이 치료와 예방에 중요. 저림·근력 저하·배뇨장애 등 동반 시 진찰 필요",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3796"
+    },
+    {
+      "text": "질병관리청 국가건강정보포털 「추간판탈출증(디스크)」(등록 2020-04-16, 업데이트 2026-11-24) — 앉을 때는 엉덩이를 의자에 붙이고 고관절은 95도 정도를 유지하며 적절한 요추 전만을 유지. 장시간 앉아 머리와 목을 앞으로 내미는 습관, 구부정한 자세로 무거운 물건 들기 등이 위험 요인",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=3348"
+    },
+    {
+      "text": "CDC NIOSH 「Working from Home: How to Optimize Your Work Environment and Stay Healthy」(2020-11-20) — 발을 바닥에 붙이고 엉덩이와 무릎은 90도 또는 그보다 약간 크게, 앉은 자세는 허리뼈의 안쪽 곡선(전만)을 받쳐 주어야 하며 평평한 등받이 의자는 받쳐 주지 못함. 자세를 주기적으로 바꾸고 서서 일하는 시간을 섞기. 한 시간마다 5분 휴식을 더했을 때 근골격계 불편과 눈의 피로가 유의하게 줄었다는 NIOSH 연구",
+      "url": "https://www.cdc.gov/niosh/bulletin/2020/working-from-home.html"
+    },
+    {
+      "text": "CDC NIOSH 「Workplace Solutions: Using Total Worker Health Concepts to Reduce the Health Risks from Sedentary Work」(2017-131) — 장시간 앉기는 허리·어깨 통증 등과 연관. 업무 중 ‘30분마다(또는 필요할 때) 서거나 움직이라’고 권함",
+      "url": "https://www.cdc.gov/niosh/docs/wp-solutions/2017-131/pdfs/2017-131.pdf"
+    },
+    {
+      "text": "유진바이오텍스 홈페이지 제품 안내 — 허리 밴드: 허리와 옆구리를 부드럽게 감싸는 밴드형, 지퍼와 후크가 없어 앉고 눕는 자세에서도 걸리지 않음. 1:1 예약 피팅룸: 부평 매장에서 직접 입어 보고 사이즈를 정하며 시간을 예약제로 운영",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/index.html"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) 3장 — 제품 라인: 무압박 바디슈트(몸통 전체를 부드럽게 감싸는 기본 라인), 하이웨이스트 거들(복부와 허리를 정돈하는 타입), 허리 밴드(허리 부분만 따로 보정하는 밴드형). 주요 착용자는 30~70대 여성으로 출산·체형 변화·장시간 착석 고객을 포함. 압력 수치·사이즈 표는 자료에 없음",
+      "url": ""
+    }
+  ],
+  "related": [
+    "waistband-vs-girdle",
+    "why-take-off",
+    "how-to-measure"
+  ]
+}

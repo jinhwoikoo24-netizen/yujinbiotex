@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 45,
-    "근거 확보": 25,
-    "조사 필요": 35
+    "발행": 50,
+    "근거 확보": 23,
+    "조사 필요": 32
   },
   "items": [
     {
@@ -612,8 +612,9 @@
       "slug": "collagen-50c",
       "title": "콜라겐을 50℃ 이하에서 넣는 이유",
       "angle": "저분자 콜라겐의 열 취약성",
-      "status": "근거 확보",
-      "sources_hint": "소개서, 4차 사업계획서"
+      "status": "발행",
+      "sources_hint": "소개서, 4차 사업계획서",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/collagen-50c.html"
     },
     {
       "id": "20261223-2",
@@ -624,8 +625,9 @@
       "slug": "desk-worker-waist",
       "title": "오래 앉아 일하는 사람의 허리와 속옷",
       "angle": "앉은 자세에서 접히는 자리",
-      "status": "조사 필요",
-      "sources_hint": "일반 안내 자료"
+      "status": "발행",
+      "sources_hint": "일반 안내 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/desk-worker-waist.html"
     },
     {
       "id": "20261223-3",
@@ -636,8 +638,9 @@
       "slug": "dyeing-water",
       "title": "친환경 염색 — 물을 얼마나 쓰나",
       "angle": "욕비와 폐수 부담",
-      "status": "조사 필요",
-      "sources_hint": "환경부·업계 자료"
+      "status": "발행",
+      "sources_hint": "환경부·업계 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/dyeing-water.html"
     },
     {
       "id": "20261223-4",
@@ -648,8 +651,9 @@
       "slug": "batch-confirmed",
       "title": "배합을 확정한 날 — 2026년 12월 3일",
       "angle": "네 성분 비율을 정한 기준",
-      "status": "근거 확보",
-      "sources_hint": "12-03 배합 확정"
+      "status": "발행",
+      "sources_hint": "12-03 배합 확정",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/batch-confirmed.html"
     },
     {
       "id": "20261223-5",
@@ -660,8 +664,9 @@
       "slug": "process-order",
       "title": "정련·표백·염색·가공, 순서의 뜻",
       "angle": "각 단계가 하는 일",
-      "status": "조사 필요",
-      "sources_hint": "염색 교재"
+      "status": "발행",
+      "sources_hint": "염색 교재",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/process-order.html"
     },
     {
       "id": "20261224-1",
