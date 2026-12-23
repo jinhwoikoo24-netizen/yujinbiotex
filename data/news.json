@@ -1914,5 +1914,255 @@
       }
     ],
     "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/process-order.html"
+  },
+  {
+    "slug": "carbon-disclosure",
+    "h1": "탄소중립과 섬유 — 배출량 공시, 공급망까지 계산하는 요구",
+    "title": "탄소중립과 섬유 배출량 공시 — Scope 3 공급망까지 계산하는 요구",
+    "description": "EU 지속가능성 보고지침(CSRD)과 ESRS E1-6은 Scope 1·2·3 배출량을 톤 단위로 공시하게 하고, Scope 3는 15개 범주 중 중요한 범주를 따로 밝히게 합니다. 한국은 2028년(FY27) 코스피 상장사부터 시작하고 Scope 3는 3년 유예, 섬유 업종 가이드라인은 2028년까지 예정입니다. 섬유 기업에 닿는 지점을 정리했습니다.",
+    "lead": "온실가스 배출량 공시는 이제 직접 배출(Scope 1)·전력(Scope 2)만으로 끝나지 않습니다. EU는 가치사슬 전체의 간접 배출(Scope 3)을 범주별로 밝히게 하고, 한국도 2028년 상장사 공시를 시작으로 Scope 3를 3년 유예해 뒤따르게 합니다. 공급망에 있는 섬유 기업에는 고객사가 먼저 원단의 탄소 데이터를 묻습니다.",
+    "date": "2026-12-24",
+    "axis": "C",
+    "slot": 3,
+    "tags": [
+      "탄소공시",
+      "Scope 3",
+      "CSRD",
+      "ESRS",
+      "섬유"
+    ],
+    "chars": 1635,
+    "sources": [
+      {
+        "text": "금융위원회, 「『지속가능성 공시』, ’28년(FY27) 연결자산총액 10조원 이상 코스피 상장사부터 시작합니다 — 지속가능성(ESG) 공시 제도화 방안(최종안)」 보도자료 (2026-07-08) — 2028년(FY27) 10조 원 이상·2029년 5조 원 이상·2030년 2조 원 이상 확대 검토, 사업보고서 법정공시, Scope 3 3년 유예(2031년~), 중소기업기본법상 소기업·비고탄소 업종 면제, 수출 15개 업종 Scope 3 가이드라인 2028년까지(섬유는 예정 8개 업종), LCI 1,000개 구축",
+        "url": "https://fsc.go.kr/no010101/87280"
+      },
+      {
+        "text": "Commission Delegated Regulation (EU) 2023/2772 (ESRS) — ESRS E1-6 제44항(Scope 1·2·3 총배출량을 tCO₂e로 공시), 제46항(GHG Protocol Corporate Value Chain Scope 3 Standard 2011의 15개 범주로 훑기, 1차 자료로 계산한 비율 공시, 중요한 범주 매년·전체 목록 최소 3년마다 갱신), 제51항(중요 Scope 3 범주별 배출량) (2026-12-24 확인)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2772"
+      },
+      {
+        "text": "EFRAG Knowledge Hub Q&A (2024-06-30) — ESRS E1 제44(c)항의 Scope 3 공시에는 경과규정(ESRS 1 제133항)을 적용할 수 없고, 직원 750명 이하 기업만 첫해 Scope 3·총배출량 생략 가능",
+        "url": "https://knowledgehub.efrag.org/eng/qa-table/494"
+      },
+      {
+        "text": "European Commission, 「Corporate sustainability reporting」 (2026-12-22 갱신, 2026-12-24 확인) — CSRD 첫 적용 FY2024, ‘스톱더클락’ 지침(2025-04-14 정치적 합의)으로 2·3차 대상 연기, 단순화 옴니버스(2025-02-26 제안, 2025-12-09 정치적 합의, 2026-07-03 위임법 채택)",
+        "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en"
+      },
+      {
+        "text": "Commission Delegated Regulation (EU) 2025/1416 (2025-07-11) — 일부 기업의 공시 의무 적용일 연기, 직원 750명 이하 기업의 첫해 Scope 3·총배출량 생략",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1416"
+      },
+      {
+        "text": "GHG Protocol, 「산정 및 보고 표준 — 기업 가치사슬(Scope 3)」 한국어 번역 (2026-11) — 제조기업 전체 온실가스 배출의 70% 이상이 Scope 3, CSRD 적용 기업 공급망의 한국 기업이 고객사로부터 배출 데이터를 요구받음, 15개 범주, Levi Strauss 배분 사례",
+        "url": "https://ghgprotocol.org/sites/default/files/2026-11/GHGProtocol-Scope3-Standard-Korean-Translation.pdf"
+      },
+      {
+        "text": "산업통상부, 「탄소 감축 투자 섬유기업에 최대 1억원 전환자금 지원!」 (2026-02-25) — ‘섬유 소재 공정 저탄소화 기반조성사업’, 중소·중견기업 70%·대기업 50%, 최대 1억 원, 제품별 탄소배출량을 요구하는 EU 디지털 제품 여권(DPP) 대응으로 전력량계·유량계 등 계측 설비까지 지원",
+        "url": "https://www.motir.go.kr/kor/article/ATCL8764a1224/155119090/view"
+      },
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11)·4차 사업계획서·2026-12-03 확정 배합 — 원재료(폴리에스터) 90%, 라이크라 원사 5%, 기능성 첨가제 5%, 염색조 125℃·30분·pH 4.5~5.5. 제품 전과정 온실가스 배출량(PCF) 산정·인증 기록과 공정별 에너지 사용량 실측값은 없음",
+        "url": ""
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/carbon-disclosure.html"
+  },
+  {
+    "slug": "far-infrared-ceramic",
+    "h1": "원적외선 세라믹 — 원단에 넣는 세라믹 분말과 방사율이라는 말",
+    "title": "원적외선 세라믹이란 — 원단에 넣는 세라믹 분말과 방사율의 뜻",
+    "description": "원적외선 세라믹은 산화알루미늄·산화규소 같은 무기 산화물 분말입니다. 방사율의 뜻과 시험 조건(온도·파장대), 일반 원단의 방사율 0.75~0.84, 세라믹을 넣었을 때의 변화, 유진바이오텍스 설계 목표 0.87~0.89가 아직 시험 전인 목표치라는 점을 정리했습니다.",
+    "lead": "원적외선 세라믹은 산화알루미늄(Al₂O₃)·산화규소(SiO₂) 같은 무기 산화물을 가루로 만든 원료입니다. 방사율은 같은 온도의 검은 물체(흑체)와 견준 복사 비율로 0~1 사이 값이며, 온도와 파장대를 함께 적어야 뜻이 통합니다. 유진바이오텍스의 0.87~0.89는 아직 측정 전인 설계 목표입니다.",
+    "date": "2026-12-24",
+    "axis": "A",
+    "slot": 1,
+    "tags": [
+      "원적외선",
+      "세라믹",
+      "방사율",
+      "기능성 원단"
+    ],
+    "chars": 1701,
+    "sources": [
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) 4장 — 원적외선 세라믹 원단 대비 1%, ‘체온을 머금어 따뜻한 느낌’은 소재 특성 설명, 원단 물성 수치는 시험기관 성적서 취득 중·인체 효능 주장하지 않음",
+        "url": ""
+      },
+      {
+        "text": "유진바이오텍스 「2027년도 모두의 창업」 사업계획서 4차 수정본(2026-12-02 작성, 12-03 수정) 2장 — 원적외선 방사율 0.87~0.89(목표), 파장 8~12㎛, 입도(D50) [확인 필요], 2027년 1~2월 시험가공 5종에서 방사율 확인, 0.87 미달 시 기능성 성분 7%까지 허용",
+        "url": ""
+      },
+      {
+        "text": "2026-12-02 원적외선·은나노·콜라겐 공급업체 조사 — 원적외선 후보 (주)소포스(대구 달성) BIOS SFIR 무색·무취 용액, 2026-12-03 배합 확정 원적외선 세라믹 1%",
+        "url": ""
+      },
+      {
+        "text": "GB/T 30127-2013, Textiles — Testing and evaluation for far infrared radiation properties (2013-12-17 발행, 2014-12-01 시행) — 3.1 원적외선 방사율의 정의(같은 온도에서 표준 흑체판과 시료의 법선 방향 원적외선 세기 비), 7.1.1 시험판 34℃, 6.2.1 내의 세탁 30회 이상 권고, 1 범위에 의료효과 평가는 다루지 않음 (2026-12-24 확인)",
+        "url": "https://www.chinesestandard.net/PDF-EN/GBT30127-2013EN-P06P-H5002H-476933.pdf"
+      },
+      {
+        "text": "一般財団法人カケンテストセンター, 「赤外線放射特性（家庭用遠赤外線血行促進用衣 自主基準）」 — 시료 표면 40℃ 또는 50℃, FTIR로 5~20㎛ 전방사율 측정, 가공품이 미가공품보다 5% 이상 높아야 함(ISO 19618:2017 준용) (2026-12-24 확인)",
+        "url": "https://www.kaken.or.jp/test/search/detail/219"
+      },
+      {
+        "text": "ISO 19618:2025, Fine ceramics — Measurement method for normal spectral emissivity using blackbody reference with an FTIR spectrometer — 1.67~25㎛, 약 350~1,100K의 정밀 세라믹 대상 (2026-12-24 확인)",
+        "url": "https://www.iso.org/standard/86489.html"
+      },
+      {
+        "text": "İ. Yüce 등, 「Titanium and Silicon Dioxide-Coated Fabrics for Management and Tuning of Infrared Radiation」, Sensors 22(10):3918 (2022-05-22) — 8~14㎛에서 미가공 원단 방사율 면 0.80·양모 0.75·면/폴리에스터 50:50 0.84·레이온 0.84·아크릴 0.76, 아크릴의 TiO₂ 코팅 0.86·SiO₂ 코팅 0.85, 인체 최대 방사 파장 약 9.3㎛",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9143692/"
+      },
+      {
+        "text": "M. A. Pooley 등, 「Engineered emissivity of textile fabrics by the inclusion of ceramic particles」, Optics Express 24(10):10556 (2016-05-05) — 7.5~14㎛에서 폴리에스터 섬유에 세라믹 미립자를 넣어 원단 방사율을 조절할 수 있음을 보고",
+        "url": "https://opg.optica.org/oe/fulltext.cfm?uri=oe-24-10-10556&id=341075"
+      },
+      {
+        "text": "Y. Xiong 등, 「Properties and Applications of High Emissivity Composite Films Based on Far-Infrared Ceramic Powder」, Materials 10(12):1370 (2017-11-29) — 세라믹 가루가 산화알루미늄·산화티타늄·산화규소가 많은 원적외선 활성 재료, 5~14㎛·25℃에서 복합 필름 방사율 0.5→0.8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5744305/"
+      },
+      {
+        "text": "박효숙 등, 「생체활성에너지 방사 소재의 근육피로도 개선 특성에 관한 연구」, Textile Coloration and Finishing 26(3):181~186 (2014) — 37℃·5~20㎛에서 방사율 미가공 0.840→가공 0.895, 20회 세탁 0.896·50회 세탁 0.894 (측정값만 인용, 효능 주장은 인용하지 않음)",
+        "url": "https://journal.kci.go.kr/ksdf/archive/articlePdf?artiId=ART001911908"
+      },
+      {
+        "text": "KR101524728B1 — 산화규소 13~30%·산화철 60~85%·산화마그네슘 1~5%·산화알루미늄 1~5% 세라믹 복합체, 350℃ 복사율 0.844~0.903 예시",
+        "url": "https://patents.google.com/patent/KR101524728B1/en"
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/far-infrared-ceramic.html"
+  },
+  {
+    "slug": "fixative-research",
+    "h1": "고착제를 조사한 날 — 2026년 12월 3일 저녁 7분",
+    "title": "고착제를 조사한 날 — 2026년 12월 3일, 실란과 폴리우레탄 병용까지 7분",
+    "description": "2026년 12월 3일 18시 3분 대표가 ‘고착제 제품을 정리해 달라’고 맡기자 같은 날 18시 10분 조사 보고가 올라왔습니다. 그날 정리한 세 가지 질문과 후보 다섯, 남긴 ‘확인 필요’ 목록, 그 뒤의 결정을 시간표로 정리했습니다.",
+    "lead": "2026년 12월 3일 오후 6시 3분, 대표가 통화에서 “고착제 프로덕트는 없지. 그러니까 본인이 그거를 좀 잘 해서 정리해 줘야 될 것 같아”라고 말했습니다. 보고는 같은 날 오후 6시 10분에 올라왔습니다. 그날 저녁 정리한 후보와 판단 기준, 아직 답을 받지 못한 질문을 기록으로 남깁니다.",
+    "date": "2026-12-24",
+    "axis": "D",
+    "slot": 4,
+    "tags": [
+      "고착제",
+      "실란",
+      "기록",
+      "2026-12-03"
+    ],
+    "chars": 1348,
+    "sources": [
+      {
+        "text": "2026-12-03 18:03:03 통화 기록 — “고착제 프로덕트는 없지. 그러니까 본인이 그거를 좀 잘 해서 정리해 줘야 될 것 같아.” 같은 날 18:10:02 조사 보고 완료(후보 5개 비교·병용 1안·구매처·질문 목록). 18:11~18:15 PDF를 구글 드라이브 ‘시제품 원단’ 폴더와 채팅에 올리고 미팅 1쪽 요약에 고착제 질문 3가지 추가",
+        "url": ""
+      },
+      {
+        "text": "유진바이오텍스 「고착제(실란계 결합보조제) 후보와 구매처 조사」 (2026-12-03, PDF·MD) — 10개 절 구성: 결론 3줄, 염액·패딩 투입 단계, 실란 후보 5개 비교표(KBE-903·Dynasylan HYDROSIL 1151·XIAMETER OFS-6011·KBM-403·에스엠텍 2종), 비닐계 제외, 바인더·가교제 조합표, 1안 처방(고착액 1,000 L에 KBE-903 10 kg + 자기가교형 수분산 PU 67 kg, 초산 pH 4.5~5.5, 픽업 65%, 142℃·50초), 원가 추정(1안 약 46만 원·2안 약 68만 원·3안 약 24만 원/원단 1톤), 미팅 질문, 확인 필요 8항목, 명세서 표현",
+        "url": ""
+      },
+      {
+        "text": "2026-12-03 배합 확정 기록(17:53~17:57 통화) — 일라이트 2.5%·콜라겐 1%·원적외선 1%·은나노 0.5% + 라이크라 원사 5%, 나머지 90% 원재료. 같은 날 고착제는 130℃ 염액이 아니라 고착액(패딩) 단계 투입으로 정리",
+        "url": ""
+      },
+      {
+        "text": "2026-12-11 깨우기 알림 기록 — ‘실란계 고착제 제품 선정’을 채팅으로 물었으나 답 없음. 2026-12-16 알림 기록 — 신한염직 미팅 날짜를 물었으나 답 없음",
+        "url": ""
+      },
+      {
+        "text": "이후 발행 글 — 「고착제 이야기 — 실란 단독으로는 폴리에스터 세탁을 못 견디는 이유」(2026-12-19), 「수분산 폴리우레탄 바인더란 무엇인가」(2026-12-20), 「배합을 확정한 날 — 2026년 12월 3일」(2026-12-23)",
+        "url": ""
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/fixative-research.html"
+  },
+  {
+    "slug": "tenter-vs-steamer",
+    "h1": "텐터와 스티머의 차이 — 건열로 펴는 것과 증기로 익히는 것",
+    "title": "텐터와 스티머 차이 — 건열로 펴는 것과 증기로 익히는 것, 열을 옮기는 매체가 다르다",
+    "description": "텐터(스텐터)는 뜨거운 공기로 폭을 잡으며 말리고 열고정하는 설비이고, 스티머(증열기)는 증기로 염료를 섬유 안에 고정하는 설비입니다. 열을 옮기는 매체, 원단을 잡는 법, 온도 범위, 쓰임의 차이를 CottonWorks·SDC·KOTITI 자료로 정리했습니다.",
+    "lead": "텐터와 스티머는 둘 다 원단에 열을 가하지만 하는 일이 다릅니다. 텐터는 양쪽 가장자리를 핀이나 클립으로 잡고 뜨거운 공기로 펴며 말리고 열고정합니다. 스티머는 원단을 장력 없이 증기 속에 넣어 염료를 섬유 안으로 고정합니다. 열을 나르는 매체가 공기인지 증기인지, 원단을 잡는지가 둘을 가릅니다.",
+    "date": "2026-12-24",
+    "axis": "E",
+    "slot": 5,
+    "tags": [
+      "텐터",
+      "스티머",
+      "증열",
+      "염색가공",
+      "용어"
+    ],
+    "chars": 1552,
+    "sources": [
+      {
+        "text": "Cotton Incorporated CottonWorks, 「Mechanical Finishing」 (2025-02-24, 2026-12-24 확인) — 텐터 프레임은 홈메이드 건조에 가장 흔한 방식, 폭 제어, 양쪽 가장자리(selvage)를 레일 위의 핀 또는 클립으로 잡음, 오버피드, 위아래 노즐에서 고속 열풍, 열가소성 섬유의 열고정, 건조는 낮은 온도·큐어는 높은 온도, 루프 건조기와의 차이",
+        "url": "https://cottonworks.com/learning-hub/finishing/mechanical-finishing/"
+      },
+      {
+        "text": "Cotton Incorporated CottonWorks, 「Printing Process」 (2025-02-24, 2026-12-24 확인) — 날염 뒤 건조와 고착(fixation)의 구분. 염료 고착은 보통 약 100℃의 대기압 스티머, 반응성 염료는 알칼리, 황화염료는 환원제가 필요. 안료와 폴리에스터·나일론의 분산염료는 높은 온도만 필요하며, 안료 바인더는 큐어 오븐이나 텐터 프레임 오븐의 건열로 150~163℃, 분산염료는 건열 또는 과열증기로 고착",
+        "url": "https://cottonworks.com/learning-hub/printing/printing-process/"
+      },
+      {
+        "text": "Society of Dyers and Colourists, ASDC Textile Printing 7.2.4 Drying and Fixing (2018, 2026-12-24 확인) — 안료 인쇄물은 텐터에 물린 채 약 160℃까지 열풍 건조, 염료 인쇄물은 고착에 열과 수분이 필요해 포화증기를 씀. 포화증기는 표면을 데우고 염료를 용액 상태로 유지하며 호료와 섬유를 팽윤시킴. 포화증기 102~105℃로 충분한 경우가 많고, 과열증기 150~180℃는 면의 반응성 염료(요소 존재) 등에 사용하며 일부 분산염료에도 씀",
+        "url": "https://sdc.org.uk/wp-content/uploads/2022/04/7.2.4-Drying-1.pdf"
+      },
+      {
+        "text": "KOTITI시험연구원 기술정보 「새로운 날염기술」 — 포화증기는 대기압 100℃·상대습도 100%로 날염호와 섬유를 팽윤시켜 염료 확산을 돕고, 과열증기는 상대습도 100% 이하의 건조 장치여서 물방울·반점 문제를 줄임. 나일론·아크릴·양모에는 포화증기, 폴리에스터에는 과열증기를 쓰는 경우",
+        "url": "http://www.kotiti-global.com/ko/newninfo/rtextile.do?articleNo=234457"
+      },
+      {
+        "text": "KOTITI시험연구원 기술정보 「신합섬 및 복합소재 염색가공 Ⅰ. 기초편(8)」 — 날염 고착은 염료에 따라 건열법(baking)·약품 고착·스티밍법, 보통 스티밍법. 폴리에스터·트리아세테이트 날염은 고온고압 스팀(120~130℃, 스타 스티머), 연속 과열증기(HT steam)를 많이 쓰고, 폴리에스터 분산염료 날염은 포화증기 고온고압보다 과열증기 발색이 떨어져 농염제가 필요",
+        "url": "http://www.kotiti-global.com/ko/newninfo/rtextile.do?articleNo=234569"
+      },
+      {
+        "text": "UNIDO, 「Energy Conservation in Textile Mills」 — 염료 고착용 재래식 스티머는 공기가 없는 분위기에서 100℃·상대습도 100%로 처리, 루프 스티머는 대기압 과열증기 또는 보통 증기를 냄, 증열 시간 1~8분, 스티머에서 증기의 역할은 열이 아니라 공정 중심",
+        "url": "https://downloads.unido.org/ot/47/89/4789812/10001-15000_10251.pdf"
+      },
+      {
+        "text": "Woolwise, 「Dry finishing」(Australian Wool Education Trust·University of New England) — 스텐터는 양쪽 가장자리를 핀으로 잡거나 클립으로 물려 미리 정한 폭(보통 젖은 폭보다 조금 넓게)을 유지하며 건조. 스팀 프레이밍은 비슷한 핀 프레임에서 대기압 증기로 처리한 뒤 건조·냉각",
+        "url": "https://www.woolwise.com/wp-content/uploads/2017/05/06.2-Wool-Finishing-Dry-Finishing-Presentation.pdf"
+      },
+      {
+        "text": "국가법령정보센터, 자금지원 세부내역 [별표 1] 설비 목록 — 50 히트셋팅기(Tenter): 열풍을 공급해 원단의 주름을 방지하고 직물의 형태·색상을 고정하는 장치. 51 무장력 연속 스티머(증열기): 날염된 원단에 증기를 공급해 장력을 가하지 않고 연속적으로 염료를 고착시키는 장치",
+        "url": ""
+      },
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) 4장 — 공정 ④ 고착액 패딩 → ⑤ 텐터 140~145℃·45~60초, 오버피드 +3~5% → ⑥ 냉각·롤 권취. 날염이 아닌 침염(염색조 125℃·30분)이며 스티머 단계는 없음",
+        "url": ""
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/tenter-vs-steamer.html"
+  },
+  {
+    "slug": "winter-layers",
+    "h1": "겨울철 속옷 — 보온과 압박 사이, 겹쳐 입을 때 확인할 것",
+    "title": "겨울철 속옷 고르기 — 보온과 압박 사이, 겹쳐 입을 때 확인할 것",
+    "description": "겨울에는 레깅스·기모 바지까지 겹쳐 입으며 허리와 배에 압박이 겹칩니다. 유진바이오텍스 제품 라인(바디슈트·거들·허리 밴드·이너탑·브래지어·팬티)이 어디를 감싸는지, 부위별 75·100데니어와 라이크라 5%, 겹쳐 입을 때 확인할 순서, 아직 측정하지 못한 두께·보온성 수치를 정리했습니다.",
+    "lead": "겨울에는 속옷 위에 레깅스나 기모 바지를 겹쳐 입으면서 허리선에 압박이 겹칩니다. 유진바이오텍스 라인은 부위마다 감싸는 범위가 다르고, 팬티·컵은 75데니어, 거들·날개는 100데니어 실로 짭니다. 겹쳐 입을 때 어디를 확인해야 하는지와, 아직 숫자로 확인되지 않은 부분을 정리했습니다.",
+    "date": "2026-12-24",
+    "axis": "B",
+    "slot": 2,
+    "tags": [
+      "겨울",
+      "속옷",
+      "겹쳐 입기",
+      "허리 밴드"
+    ],
+    "chars": 1278,
+    "sources": [
+      {
+        "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) 3장 — 제품 라인(무압박 바디슈트, 브래지어·팬티, 하이웨이스트 거들, 이너탑, 허리 밴드), 팬티·컵 75데니어·거들·날개 100데니어, 라이크라 원사 5%, 색상 네 가지(연한 핑크·진한 핑크·브라운·블랙), 주요 착용자 30~70대 여성, 사이즈·색상 조정",
+        "url": ""
+      },
+      {
+        "text": "유진바이오텍스 회사·제품 소개서 4장 — 원적외선 세라믹 ‘체온을 머금어 따뜻한 느낌’은 소재 특성 설명이고, 원단 물성 수치(원적외선 방사율·항균성·세탁 후 기능 유지·인장 강도·신축 회복률)는 시험기관 성적서 취득 중, 인체 효능은 주장하지 않음. 두께(mm)·열저항(CLO)·압력 측정값은 자료에 없음",
+        "url": ""
+      },
+      {
+        "text": "유진바이오텍스 홈페이지 제품 안내(2026-12-24 확인) — 허리 밴드는 허리와 옆구리를 부드럽게 감싸는 밴드형으로 지퍼·후크가 없음. 신제품은 인천 부평 사무실에서 1:1 예약 피팅으로 안내",
+        "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/index.html"
+      },
+      {
+        "text": "2026-12-03 배합 확정 기록 — 첨가제 5%(일라이트 2.5%·콜라겐 1%·원적외선 세라믹 1%·은나노 0.5%) + 라이크라 원사 5%, 나머지 90% 원재료",
+        "url": ""
+      }
+    ],
+    "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/winter-layers.html"
   }
 ]

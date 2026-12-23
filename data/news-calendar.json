@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 50,
-    "근거 확보": 23,
-    "조사 필요": 32
+    "발행": 55,
+    "근거 확보": 21,
+    "조사 필요": 29
   },
   "items": [
     {
@@ -677,8 +677,9 @@
       "slug": "far-infrared-ceramic",
       "title": "원적외선 세라믹 — 원단에 넣는 세라믹 분말이란",
       "angle": "방사율이라는 말의 뜻",
-      "status": "조사 필요",
-      "sources_hint": "공급사·시험기관 자료 확인"
+      "status": "발행",
+      "sources_hint": "공급사·시험기관 자료 확인",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/far-infrared-ceramic.html"
     },
     {
       "id": "20261224-2",
@@ -689,8 +690,9 @@
       "slug": "winter-layers",
       "title": "겨울철 속옷 — 보온과 압박 사이",
       "angle": "겹쳐 입을 때의 두께",
-      "status": "근거 확보",
-      "sources_hint": "제품 구성"
+      "status": "발행",
+      "sources_hint": "제품 구성",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/winter-layers.html"
     },
     {
       "id": "20261224-3",
@@ -701,8 +703,9 @@
       "slug": "carbon-disclosure",
       "title": "탄소중립과 섬유 — 배출량 공시",
       "angle": "공급망까지 계산하는 요구",
-      "status": "조사 필요",
-      "sources_hint": "환경부·EU 자료"
+      "status": "발행",
+      "sources_hint": "환경부·EU 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/carbon-disclosure.html"
     },
     {
       "id": "20261224-4",
@@ -713,8 +716,9 @@
       "slug": "fixative-research",
       "title": "고착제를 조사한 날",
       "angle": "실란과 폴리우레탄 병용",
-      "status": "근거 확보",
-      "sources_hint": "12-03 조사 메모"
+      "status": "발행",
+      "sources_hint": "12-03 조사 메모",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/fixative-research.html"
     },
     {
       "id": "20261224-5",
@@ -725,8 +729,9 @@
       "slug": "tenter-vs-steamer",
       "title": "텐터와 스티머의 차이",
       "angle": "건열로 펴는 것과 증기로 익히는 것",
-      "status": "조사 필요",
-      "sources_hint": "설비 자료"
+      "status": "발행",
+      "sources_hint": "설비 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/tenter-vs-steamer.html"
     },
     {
       "id": "20261225-1",

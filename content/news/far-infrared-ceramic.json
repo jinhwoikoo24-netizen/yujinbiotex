@@ -1,0 +1,68 @@
+{
+  "slug": "far-infrared-ceramic",
+  "h1": "원적외선 세라믹 — 원단에 넣는 세라믹 분말과 방사율이라는 말",
+  "title": "원적외선 세라믹이란 — 원단에 넣는 세라믹 분말과 방사율의 뜻",
+  "description": "원적외선 세라믹은 산화알루미늄·산화규소 같은 무기 산화물 분말입니다. 방사율의 뜻과 시험 조건(온도·파장대), 일반 원단의 방사율 0.75~0.84, 세라믹을 넣었을 때의 변화, 유진바이오텍스 설계 목표 0.87~0.89가 아직 시험 전인 목표치라는 점을 정리했습니다.",
+  "lead": "원적외선 세라믹은 산화알루미늄(Al₂O₃)·산화규소(SiO₂) 같은 무기 산화물을 가루로 만든 원료입니다. 방사율은 같은 온도의 검은 물체(흑체)와 견준 복사 비율로 0~1 사이 값이며, 온도와 파장대를 함께 적어야 뜻이 통합니다. 유진바이오텍스의 0.87~0.89는 아직 측정 전인 설계 목표입니다.",
+  "date": "2026-12-24",
+  "axis": "A",
+  "slot": 1,
+  "tags": [
+    "원적외선",
+    "세라믹",
+    "방사율",
+    "기능성 원단"
+  ],
+  "checked": "2026-12-24",
+  "sources": [
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11 작성) 4장 — 원적외선 세라믹 원단 대비 1%, ‘체온을 머금어 따뜻한 느낌’은 소재 특성 설명, 원단 물성 수치는 시험기관 성적서 취득 중·인체 효능 주장하지 않음",
+      "url": ""
+    },
+    {
+      "text": "유진바이오텍스 「2027년도 모두의 창업」 사업계획서 4차 수정본(2026-12-02 작성, 12-03 수정) 2장 — 원적외선 방사율 0.87~0.89(목표), 파장 8~12㎛, 입도(D50) [확인 필요], 2027년 1~2월 시험가공 5종에서 방사율 확인, 0.87 미달 시 기능성 성분 7%까지 허용",
+      "url": ""
+    },
+    {
+      "text": "2026-12-02 원적외선·은나노·콜라겐 공급업체 조사 — 원적외선 후보 (주)소포스(대구 달성) BIOS SFIR 무색·무취 용액, 2026-12-03 배합 확정 원적외선 세라믹 1%",
+      "url": ""
+    },
+    {
+      "text": "GB/T 30127-2013, Textiles — Testing and evaluation for far infrared radiation properties (2013-12-17 발행, 2014-12-01 시행) — 3.1 원적외선 방사율의 정의(같은 온도에서 표준 흑체판과 시료의 법선 방향 원적외선 세기 비), 7.1.1 시험판 34℃, 6.2.1 내의 세탁 30회 이상 권고, 1 범위에 의료효과 평가는 다루지 않음 (2026-12-24 확인)",
+      "url": "https://www.chinesestandard.net/PDF-EN/GBT30127-2013EN-P06P-H5002H-476933.pdf"
+    },
+    {
+      "text": "一般財団法人カケンテストセンター, 「赤外線放射特性（家庭用遠赤外線血行促進用衣 自主基準）」 — 시료 표면 40℃ 또는 50℃, FTIR로 5~20㎛ 전방사율 측정, 가공품이 미가공품보다 5% 이상 높아야 함(ISO 19618:2017 준용) (2026-12-24 확인)",
+      "url": "https://www.kaken.or.jp/test/search/detail/219"
+    },
+    {
+      "text": "ISO 19618:2025, Fine ceramics — Measurement method for normal spectral emissivity using blackbody reference with an FTIR spectrometer — 1.67~25㎛, 약 350~1,100K의 정밀 세라믹 대상 (2026-12-24 확인)",
+      "url": "https://www.iso.org/standard/86489.html"
+    },
+    {
+      "text": "İ. Yüce 등, 「Titanium and Silicon Dioxide-Coated Fabrics for Management and Tuning of Infrared Radiation」, Sensors 22(10):3918 (2022-05-22) — 8~14㎛에서 미가공 원단 방사율 면 0.80·양모 0.75·면/폴리에스터 50:50 0.84·레이온 0.84·아크릴 0.76, 아크릴의 TiO₂ 코팅 0.86·SiO₂ 코팅 0.85, 인체 최대 방사 파장 약 9.3㎛",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9143692/"
+    },
+    {
+      "text": "M. A. Pooley 등, 「Engineered emissivity of textile fabrics by the inclusion of ceramic particles」, Optics Express 24(10):10556 (2016-05-05) — 7.5~14㎛에서 폴리에스터 섬유에 세라믹 미립자를 넣어 원단 방사율을 조절할 수 있음을 보고",
+      "url": "https://opg.optica.org/oe/fulltext.cfm?uri=oe-24-10-10556&id=341075"
+    },
+    {
+      "text": "Y. Xiong 등, 「Properties and Applications of High Emissivity Composite Films Based on Far-Infrared Ceramic Powder」, Materials 10(12):1370 (2017-11-29) — 세라믹 가루가 산화알루미늄·산화티타늄·산화규소가 많은 원적외선 활성 재료, 5~14㎛·25℃에서 복합 필름 방사율 0.5→0.8",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5744305/"
+    },
+    {
+      "text": "박효숙 등, 「생체활성에너지 방사 소재의 근육피로도 개선 특성에 관한 연구」, Textile Coloration and Finishing 26(3):181~186 (2014) — 37℃·5~20㎛에서 방사율 미가공 0.840→가공 0.895, 20회 세탁 0.896·50회 세탁 0.894 (측정값만 인용, 효능 주장은 인용하지 않음)",
+      "url": "https://journal.kci.go.kr/ksdf/archive/articlePdf?artiId=ART001911908"
+    },
+    {
+      "text": "KR101524728B1 — 산화규소 13~30%·산화철 60~85%·산화마그네슘 1~5%·산화알루미늄 1~5% 세라믹 복합체, 350℃ 복사율 0.844~0.903 예시",
+      "url": "https://patents.google.com/patent/KR101524728B1/en"
+    }
+  ],
+  "related": [
+    "collagen-50c",
+    "four-materials-dispersion",
+    "lycra-5-percent"
+  ]
+}

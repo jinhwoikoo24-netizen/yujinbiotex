@@ -1,0 +1,57 @@
+{
+  "slug": "carbon-disclosure",
+  "h1": "탄소중립과 섬유 — 배출량 공시, 공급망까지 계산하는 요구",
+  "title": "탄소중립과 섬유 배출량 공시 — Scope 3 공급망까지 계산하는 요구",
+  "description": "EU 지속가능성 보고지침(CSRD)과 ESRS E1-6은 Scope 1·2·3 배출량을 톤 단위로 공시하게 하고, Scope 3는 15개 범주 중 중요한 범주를 따로 밝히게 합니다. 한국은 2028년(FY27) 코스피 상장사부터 시작하고 Scope 3는 3년 유예, 섬유 업종 가이드라인은 2028년까지 예정입니다. 섬유 기업에 닿는 지점을 정리했습니다.",
+  "lead": "온실가스 배출량 공시는 이제 직접 배출(Scope 1)·전력(Scope 2)만으로 끝나지 않습니다. EU는 가치사슬 전체의 간접 배출(Scope 3)을 범주별로 밝히게 하고, 한국도 2028년 상장사 공시를 시작으로 Scope 3를 3년 유예해 뒤따르게 합니다. 공급망에 있는 섬유 기업에는 고객사가 먼저 원단의 탄소 데이터를 묻습니다.",
+  "date": "2026-12-24",
+  "axis": "C",
+  "slot": 3,
+  "tags": [
+    "탄소공시",
+    "Scope 3",
+    "CSRD",
+    "ESRS",
+    "섬유"
+  ],
+  "checked": "2026-12-24",
+  "sources": [
+    {
+      "text": "금융위원회, 「『지속가능성 공시』, ’28년(FY27) 연결자산총액 10조원 이상 코스피 상장사부터 시작합니다 — 지속가능성(ESG) 공시 제도화 방안(최종안)」 보도자료 (2026-07-08) — 2028년(FY27) 10조 원 이상·2029년 5조 원 이상·2030년 2조 원 이상 확대 검토, 사업보고서 법정공시, Scope 3 3년 유예(2031년~), 중소기업기본법상 소기업·비고탄소 업종 면제, 수출 15개 업종 Scope 3 가이드라인 2028년까지(섬유는 예정 8개 업종), LCI 1,000개 구축",
+      "url": "https://fsc.go.kr/no010101/87280"
+    },
+    {
+      "text": "Commission Delegated Regulation (EU) 2023/2772 (ESRS) — ESRS E1-6 제44항(Scope 1·2·3 총배출량을 tCO₂e로 공시), 제46항(GHG Protocol Corporate Value Chain Scope 3 Standard 2011의 15개 범주로 훑기, 1차 자료로 계산한 비율 공시, 중요한 범주 매년·전체 목록 최소 3년마다 갱신), 제51항(중요 Scope 3 범주별 배출량) (2026-12-24 확인)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2772"
+    },
+    {
+      "text": "EFRAG Knowledge Hub Q&A (2024-06-30) — ESRS E1 제44(c)항의 Scope 3 공시에는 경과규정(ESRS 1 제133항)을 적용할 수 없고, 직원 750명 이하 기업만 첫해 Scope 3·총배출량 생략 가능",
+      "url": "https://knowledgehub.efrag.org/eng/qa-table/494"
+    },
+    {
+      "text": "European Commission, 「Corporate sustainability reporting」 (2026-12-22 갱신, 2026-12-24 확인) — CSRD 첫 적용 FY2024, ‘스톱더클락’ 지침(2025-04-14 정치적 합의)으로 2·3차 대상 연기, 단순화 옴니버스(2025-02-26 제안, 2025-12-09 정치적 합의, 2026-07-03 위임법 채택)",
+      "url": "https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en"
+    },
+    {
+      "text": "Commission Delegated Regulation (EU) 2025/1416 (2025-07-11) — 일부 기업의 공시 의무 적용일 연기, 직원 750명 이하 기업의 첫해 Scope 3·총배출량 생략",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1416"
+    },
+    {
+      "text": "GHG Protocol, 「산정 및 보고 표준 — 기업 가치사슬(Scope 3)」 한국어 번역 (2026-11) — 제조기업 전체 온실가스 배출의 70% 이상이 Scope 3, CSRD 적용 기업 공급망의 한국 기업이 고객사로부터 배출 데이터를 요구받음, 15개 범주, Levi Strauss 배분 사례",
+      "url": "https://ghgprotocol.org/sites/default/files/2026-11/GHGProtocol-Scope3-Standard-Korean-Translation.pdf"
+    },
+    {
+      "text": "산업통상부, 「탄소 감축 투자 섬유기업에 최대 1억원 전환자금 지원!」 (2026-02-25) — ‘섬유 소재 공정 저탄소화 기반조성사업’, 중소·중견기업 70%·대기업 50%, 최대 1억 원, 제품별 탄소배출량을 요구하는 EU 디지털 제품 여권(DPP) 대응으로 전력량계·유량계 등 계측 설비까지 지원",
+      "url": "https://www.motir.go.kr/kor/article/ATCL8764a1224/155119090/view"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11)·4차 사업계획서·2026-12-03 확정 배합 — 원재료(폴리에스터) 90%, 라이크라 원사 5%, 기능성 첨가제 5%, 염색조 125℃·30분·pH 4.5~5.5. 제품 전과정 온실가스 배출량(PCF) 산정·인증 기록과 공정별 에너지 사용량 실측값은 없음",
+      "url": ""
+    }
+  ],
+  "related": [
+    "rpet",
+    "eu-dpp",
+    "dyeing-water"
+  ]
+}
