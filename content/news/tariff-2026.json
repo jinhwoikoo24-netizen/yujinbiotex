@@ -1,0 +1,47 @@
+{
+  "slug": "tariff-2026",
+  "h1": "미국 통상 변화와 섬유 수출 — 관세가 원단 가격에 닿는 지점",
+  "title": "2026년 미국 관세와 한국 섬유 — Section 301 12.5%, 과잉생산 15% 제안, 소액면세 폐지까지",
+  "description": "2026년 미국은 IEEPA 상호관세를 거뒀고, 7월 24일부터 한국산에 Section 301 강제노동 관세를 적용해 기본 관세율과 합쳐 최소 12.5%가 되게 했습니다. 11월 25일에는 과잉생산 301조로 최대 15%를 제안했습니다. 관세가 원단 단가에 붙는 계산과 확인 사항을 정리했습니다.",
+  "lead": "미국 관세가 2026년 한 해 여러 번 바뀌었습니다. 지금 한국산 제품에는 기본 관세율(MFN)과 합쳐 최소 12.5%가 되도록 Section 301 관세가 붙고, 11월에는 과잉생산을 이유로 최대 15%를 더하자는 제안이 나왔습니다. 관세는 어디에 붙고, 원단 값에는 어떻게 계산되는지 정리했습니다.",
+  "date": "2026-12-25",
+  "axis": "C",
+  "slot": 3,
+  "tags": ["미국 관세", "Section 301", "섬유 수출", "원가", "통상"],
+  "checked": "2026-12-25",
+  "sources": [
+    {
+      "text": "Congressional Research Service, 「U.S.-South Korea Bilateral Trade Relations」 IF10733 (2026-09-17) — KORUS FTA 2012-03 발효, 2025-11 전략적 무역·투자 합의(상호관세 25→15%, 대미 투자 3,500억 달러), 2026-02-20 대법원 판결로 행정명령 14257 관세 철회 및 무역법 제122조 10% 한시(7월 만료), 2026-07-23 강제노동 Section 301 12.5% 부과, 과잉생산 Section 301 조사 (2026-12-25 확인)",
+      "url": "https://www.congress.gov/crs-product/IF10733"
+    },
+    {
+      "text": "USTR 「Fact Sheet: USTR Section 301 Action in Response to the Failure of 60 Economies to Ban Imports Produced with Forced Labor」(2026-07-23) — 60개국에 10% 또는 12.5%, Section 232 대상 물품·정보 제공물·기부품·동반 수하물 등 예외, 방글라데시·캄보디아·인도네시아·말레이시아 섬유·의류 TRQ (2026-12-25 확인)",
+      "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/july/fact-sheet-ustr-section-301-action-response-failure-60-economies-ban-imports-produced-forced-labor"
+    },
+    {
+      "text": "USTR 「Notice of action」 (2026-07-23 Federal Register notice) — 한국에 12.5% net of MFN: MFN 관세율이 12.5% 미만이면 합계가 12.5%가 되게 Section 301 관세 부과, MFN이 12.5% 이상이면 Section 301 관세 0. 2026-07-24 00:01(미국 동부시간) 이후 통관분 적용, 7월 28일까지 적재·운송 중 물품 예외 (2026-12-25 확인)",
+      "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/FLIP%20301%20Investigation%20Final%20Action%20FRN%207-23-26%20FINAL.pdf"
+    },
+    {
+      "text": "USTR 「USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors」(2026-11-25) — 한국 등 14개국, 한국은 MFN·기존 Section 301 관세를 제외한 기준 최대 15%, 품목 예외, 의견·공청회 참석 신청 2027-01-05까지 (2026-12-25 확인)",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+    },
+    {
+      "text": "산업통상부 보도자료 「산업부, 美 301조 과잉생산 관세 대응 민관합동 TF 회의 개최」(2026-12-01) — USTR 11-25 발표(16개 경제권, 한국 15%·일본 15%·EU 15%·중국 20% 제안), 12-01 TF에 한국섬유산업연합회 참석, 서면의견 2027-01-05·공청회 1-25 (2026-12-25 확인)",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172474/view"
+    },
+    {
+      "text": "산업통상부 보도자료 「통상교섭본부장, 美 USTR 대표와 관세합의 이행 등 한·미 통상현안 논의」(2026-12-22) — 12-21 박정성 통상교섭본부장과 제이미슨 그리어 USTR 대표 면담, 한미 관세합의에 따른 관세수준 유지 강조, 한·미 JFS 이행 점검 (2026-12-25 확인)",
+      "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172573/view"
+    },
+    {
+      "text": "U.S. Customs and Border Protection, 「How is Customs Value Determined?」(2026-12-23 갱신) — 거래가격(price paid or payable)에 포장비·판매 수수료·assist·로열티·후속 판매 수익을 가산, 국제 운임·보험료는 일반적으로 불포함, 관세가격×세율로 관세 산정 (2026-12-25 확인)",
+      "url": "https://www.cbp.gov/trade/basic-import-export/customs-value"
+    },
+    {
+      "text": "Executive Order 14324 「Suspending Duty-Free De Minimis Treatment for All Countries」(2025-07-30, 2025-08-29 발효) 및 CBP CSMS #66065494(2025-08-28), CBP 「E-Commerce FAQs」(2026-11-06) — 800달러 이하 면세 중단, 모든 국가·모든 운송 방식, 정식·간이 수입신고, 모든 관세·세금 부과 (2026-12-25 확인)",
+      "url": "https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs"
+    }
+  ],
+  "related": ["textile-export-2026-11", "eu-epr-textile", "rpet"]
+}

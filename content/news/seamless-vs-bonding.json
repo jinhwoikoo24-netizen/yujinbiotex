@@ -1,0 +1,51 @@
+{
+  "slug": "seamless-vs-bonding",
+  "h1": "무봉제와 접착 본딩 — 실로 잇지 않고 붙이는 방식",
+  "title": "무봉제와 본딩의 차이 — 환편 무봉제·완전편직·접착 본딩, 열·압력·시간의 원리",
+  "description": "무봉제는 원통으로 짜서 옆선을 만들지 않는 편직 방식이고, 접착 본딩은 재단한 원단 가장자리를 접착소재로 붙이는 마감 방식입니다. ISO 4916 봉제선 정의, ASTM D2724 접착강도 시험, ISO 9092 부직포 본딩까지 구분해 정리했습니다.",
+  "lead": "‘무봉제’는 바느질이 없다는 말이고, ‘본딩’은 접착으로 붙인다는 말입니다. 둘은 같은 말이 아니고, 본딩은 이음새를 붙이는 마감, 부직포를 결합하는 공정, 기능성 입자를 원단에 고정하는 가공에도 각각 쓰입니다. 세 가지를 나눠 정리했습니다.",
+  "date": "2026-12-25",
+  "axis": "E",
+  "slot": 5,
+  "tags": ["무봉제", "본딩", "접착", "봉제", "용어"],
+  "checked": "2026-12-25",
+  "sources": [
+    {
+      "text": "ISO 4916:1991 Textiles — Seam types — Classification and terminology (2022년 재확인) — 봉제선(seam) 정의: 하나 또는 여러 겹의 소재에 일련의 바늘땀 또는 바늘땀 유형을 적용한 것, ISO 4915(바늘땀 유형)와 함께 읽음 (2026-12-25 확인)",
+      "url": "https://www.iso.org/standard/10934.html"
+    },
+    {
+      "text": "ISO 9092:2019 Nonwovens — Vocabulary (2026-04-10 폐지, ISO 9092:2026으로 대체) 3.1.1·3.1.5 — 부직포 정의(직조·편직·제지가 아닌 물리적·화학적 수단으로 구조적 강도를 준 섬유 집합체), ‘물리적·화학적 수단’은 얽힘의 마찰력 또는 접착제 유무와 관계없는 접착력을 내는 본딩 기술; ISO 9092:2026(2026-04 발간, 제4판) (2026-12-25 확인)",
+      "url": "https://www.iso.org/standard/90537.html"
+    },
+    {
+      "text": "ASTM D2724-19(2025)e1 Standard Test Method for Bond Strength of Bonded, Fused, and Laminated Apparel Fabrics (2025-11-17 개정, 현행) — 드라이클리닝·세탁 전후 접착·퓨징·라미네이트 의류 원단의 접착강도 시험, 상업 출하 합격시험 (2026-12-25 확인)",
+      "url": "https://store.astm.org/standards/d2724"
+    },
+    {
+      "text": "Simona Jevšnik, Savvas Vasiliadis, Senem Kurson Bahadir, Dragana Grujić, Zoran Stjepanovič, 「Applying Heat for Joining Textile Materials」, IntechOpen (2016-09-21) — 열 접합의 온도·압력·시간·냉각 4변수, 퓨징·열풍/쐐기 웰딩·다리미 구분, 히터 판 온도가 계면 온도보다 20~30℃ 높음, 계면 온도는 가열 시간·원단 두께·열전도율·열가소성 접착제 종류에 의존 (2026-12-25 확인)",
+      "url": "https://www.intechopen.com/chapters/51572"
+    },
+    {
+      "text": "Kathryn Brownbridge, 「Seamless Knitting and Its Application」, CRC Press (2015-11-19) — 원형 편직 심리스(산토니 1988)는 몸통·소매를 봉제 없이 짜도 부품을 이어 붙여야 해 ‘seamless’라 부르기 어렵다고 지적, 평면 완전편직(Shima Seiki WHOLEGARMENT 1995 ITMA, Stoll Knit and Wear) (2026-12-25 확인)",
+      "url": "https://doi.org/10.1201/b19359-10"
+    },
+    {
+      "text": "SHIMA SEIKI 「WHOLEGARMENT Business」 — 한 번에 3차원 한 장으로 편직, “일부 디자인은 부분 봉제가 필요할 수 있다”고 안내 (2026-12-25 확인)",
+      "url": "https://www.shimaseiki.com/wholegarment/business/"
+    },
+    {
+      "text": "Apparel Resources, 「Stitchless Fabric Joining – Bonding with the Best」 (2014-12-03) — 본딩은 두 겹 사이에 접착제를 넣는 방식(면 100%에도 가능), 웰딩은 초음파 등으로 열가소성 섬유를 녹이는 방식(열가소성 성분 필요) (2026-12-25 확인)",
+      "url": "https://apparelresources.com/technology-news/manufacturing-tech/stitchless-fabric-joining-bonding-best/"
+    },
+    {
+      "text": "특허 KR101382623B1 「속옷 제조방법」(2013-04-24) — 재단 → 시접 약 5㎜ 접기 → 가접 → 초음파 가열·융착·절단 → 보강재 테이프 접착 순서 (2026-12-25 확인)",
+      "url": "https://patents.google.com/patent/KR101382623B1/ko"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) — 무봉제 라인, 라이크라 원사 5%, 75·100데니어; 홈페이지 제품·기술 안내의 ‘3D 입체 봉제’ 문구(2026-12-15 확인); 2026-12-17 환편·횡편 소식(시제품 편직 기계·지름 미정); 2026-12-18·19 소식(고착 패딩은 입자를 원단에 고정하는 공정)",
+      "url": ""
+    }
+  ],
+  "related": ["seamless-underwear-how-to-choose", "circular-vs-flat", "padding-process"]
+}

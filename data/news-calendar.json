@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 55,
-    "근거 확보": 21,
-    "조사 필요": 29
+    "발행": 60,
+    "근거 확보": 20,
+    "조사 필요": 25
   },
   "items": [
     {
@@ -742,8 +742,9 @@
       "slug": "silver-nano-safety",
       "title": "은나노 입자 — 크기와 안전성 논의를 어떻게 볼 것인가",
       "angle": "항균 표시와 안전성 규제",
-      "status": "조사 필요",
-      "sources_hint": "환경부·식약처 자료 확인"
+      "status": "발행",
+      "sources_hint": "환경부·식약처 자료 확인",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/silver-nano-safety.html"
     },
     {
       "id": "20261225-2",
@@ -754,8 +755,9 @@
       "slug": "summer-sweat",
       "title": "여름철 땀과 기능성 원단",
       "angle": "흡습·건조 표시의 뜻",
-      "status": "조사 필요",
-      "sources_hint": "섬유 기능 표시 자료"
+      "status": "발행",
+      "sources_hint": "섬유 기능 표시 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/summer-sweat.html"
     },
     {
       "id": "20261225-3",
@@ -766,8 +768,9 @@
       "slug": "tariff-2026",
       "title": "미국 통상 변화와 섬유 수출",
       "angle": "관세가 원단 가격에 닿는 지점",
-      "status": "조사 필요",
-      "sources_hint": "산업통상부 보도"
+      "status": "발행",
+      "sources_hint": "산업통상부 보도",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/tariff-2026.html"
     },
     {
       "id": "20261225-4",
@@ -778,8 +781,9 @@
       "slug": "prototype-suppliers",
       "title": "시제품 편직·염색 업체를 만나다",
       "angle": "아영하이텍스·신한염직 상담",
-      "status": "근거 확보",
-      "sources_hint": "시제품 제작 토픽"
+      "status": "발행",
+      "sources_hint": "시제품 제작 토픽",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/prototype-suppliers.html"
     },
     {
       "id": "20261225-5",
@@ -790,8 +794,9 @@
       "slug": "seamless-vs-bonding",
       "title": "무봉제와 접착 본딩",
       "angle": "실로 잇지 않고 붙이는 방식",
-      "status": "조사 필요",
-      "sources_hint": "제작 자료"
+      "status": "발행",
+      "sources_hint": "제작 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/seamless-vs-bonding.html"
     },
     {
       "id": "20261226-1",
