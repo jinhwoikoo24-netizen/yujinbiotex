@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 60,
-    "근거 확보": 20,
-    "조사 필요": 25
+    "발행": 65,
+    "근거 확보": 19,
+    "조사 필요": 21
   },
   "items": [
     {
@@ -807,8 +807,9 @@
       "slug": "illite-mineral",
       "title": "일라이트 — 어떤 광물이고 왜 원단에 넣나",
       "angle": "영동 일라이트 산지와 성질",
-      "status": "조사 필요",
-      "sources_hint": "지질자원연구원·영동 자료"
+      "status": "발행",
+      "sources_hint": "지질자원연구원·영동 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/illite-mineral.html"
     },
     {
       "id": "20261226-2",
@@ -819,8 +820,9 @@
       "slug": "care-label",
       "title": "속옷 세탁 표시 읽는 법",
       "angle": "표시 기호와 혼용률",
-      "status": "조사 필요",
-      "sources_hint": "KS K 0021 확인"
+      "status": "발행",
+      "sources_hint": "KS K 0021 확인",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/care-label.html"
     },
     {
       "id": "20261226-3",
@@ -831,8 +833,9 @@
       "slug": "k-fashion-export",
       "title": "K-패션 수출의 지금",
       "angle": "의류 브랜드의 해외 진출",
-      "status": "조사 필요",
-      "sources_hint": "한국섬유산업연합회 자료"
+      "status": "발행",
+      "sources_hint": "한국섬유산업연합회 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/k-fashion-export.html"
     },
     {
       "id": "20261226-4",
@@ -843,8 +846,9 @@
       "slug": "nano-suppliers",
       "title": "나노입자 공급처를 찾아본 일",
       "angle": "원적외선·콜라겐·은나노 업체",
-      "status": "근거 확보",
-      "sources_hint": "2026-12-02 조사"
+      "status": "발행",
+      "sources_hint": "2026-12-02 조사",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/nano-suppliers.html"
     },
     {
       "id": "20261226-5",
@@ -855,8 +859,9 @@
       "slug": "spandex-names",
       "title": "스판덱스·라이크라·엘라스탄",
       "angle": "같은 섬유의 세 이름",
-      "status": "조사 필요",
-      "sources_hint": "섬유 교재"
+      "status": "발행",
+      "sources_hint": "섬유 교재",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/spandex-names.html"
     },
     {
       "id": "20261227-1",
