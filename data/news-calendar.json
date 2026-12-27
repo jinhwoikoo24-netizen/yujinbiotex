@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 70,
-    "근거 확보": 17,
-    "조사 필요": 18
+    "발행": 75,
+    "근거 확보": 15,
+    "조사 필요": 15
   },
   "items": [
     {
@@ -937,8 +937,9 @@
       "slug": "scouring-bleaching",
       "title": "염색 전처 — 정련·표백을 건너뛰면 생기는 일",
       "angle": "기름과 풀을 빼야 염료가 든다",
-      "status": "조사 필요",
-      "sources_hint": "염색 교재"
+      "status": "발행",
+      "sources_hint": "염색 교재",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/scouring-bleaching.html"
     },
     {
       "id": "20261228-2",
@@ -949,8 +950,9 @@
       "slug": "first-fitting-questions",
       "title": "처음 피팅할 때 물어볼 것",
       "angle": "예약 피팅에서 확인하는 항목",
-      "status": "근거 확보",
-      "sources_hint": "홈페이지 피팅룸 안내"
+      "status": "발행",
+      "sources_hint": "홈페이지 피팅룸 안내",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/first-fitting-questions.html"
     },
     {
       "id": "20261228-3",
@@ -961,8 +963,9 @@
       "slug": "china-vietnam",
       "title": "중국·베트남 생산 이슈",
       "angle": "원단·봉제의 해외 이전",
-      "status": "조사 필요",
-      "sources_hint": "업계 보도"
+      "status": "발행",
+      "sources_hint": "업계 보도",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/china-vietnam.html"
     },
     {
       "id": "20261228-4",
@@ -973,8 +976,9 @@
       "slug": "business-registration",
       "title": "사업자등록 — 2026년 7월 1일",
       "angle": "업태와 종목, 첫걸음",
-      "status": "근거 확보",
-      "sources_hint": "사업자등록증"
+      "status": "발행",
+      "sources_hint": "사업자등록증",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/business-registration.html"
     },
     {
       "id": "20261228-5",
@@ -985,8 +989,9 @@
       "slug": "reading-test-report",
       "title": "시험성적서 읽는 법",
       "angle": "시험항목·조건·결과 보는 순서",
-      "status": "조사 필요",
-      "sources_hint": "시험기관 안내"
+      "status": "발행",
+      "sources_hint": "시험기관 안내",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/reading-test-report.html"
     },
     {
       "id": "20261229-1",

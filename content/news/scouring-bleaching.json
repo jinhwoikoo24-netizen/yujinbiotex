@@ -1,0 +1,57 @@
+{
+  "slug": "scouring-bleaching",
+  "h1": "염색 전처 — 정련·표백을 건너뛰면 생기는 일",
+  "title": "염색 전처 정련·표백을 건너뛰면 생기는 일 — 기름과 과산화수소가 남길 때",
+  "description": "정련은 염색 전 편직기름·방사유제·풀을 씻어 내고, 표백은 천연 색소를 없애 흰 바탕을 고르게 합니다. 이 두 전처리를 건너뛰거나 미흡하게 하면 염료가 고르게 스며들지 못해 얼룩·줄무늬·불균염이 생기고, 남은 과산화수소·알칼리는 발색과 견뢰도를 해칩니다. CottonWorks, 영국 염색학회(SDC), 남아프리카 CSIR(SAWTRI) 자료로 정리했습니다.",
+  "lead": "정련을 건너뛰면 편직기름과 방사유제가 남아 염료가 스며들 자리를 막고, 얼룩·줄무늬·불균염이 생깁니다. 표백을 건너뛰거나 과산화수소를 충분히 씻어 내지 않으면 흰 바탕이 고르지 않거나 염료가 분해되어 색이 옅어집니다. 12월 23일 글에서 다룬 순서와 달리, 이 글은 건너뛰었을 때 벌어지는 일만 모았습니다(확인일 2026-12-28).",
+  "date": "2026-12-28",
+  "axis": "A",
+  "slot": 1,
+  "tags": [
+    "정련",
+    "표백",
+    "전처리",
+    "불균염",
+    "편직기름"
+  ],
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "text": "Cotton Incorporated CottonWorks, 「Dyeing Preparation」(2025-02-24) — 나중에 나타나는 문제의 상당수는 준비 부족까지 거슬러 올라감. 정련은 섬유·실·원단·의류 모두의 첫 단계로 불순물을 제거하고 흡수성을 높임. 표백은 균일한 흰 바탕을 만들어 밝은 색·연한 색을 가능하게 하며 가장 흔한 약은 과산화수소. 마지막 단계는 남은 약품을 씻고 중화하는 일로 섬유의 최종 pH는 중성, 표백했다면 과산화수소 제거. pH·총 알칼리·흡수성·바륨가·백도지수 표준 시험으로 정기 측정·기록 권장 (2026-12-28 확인)",
+      "url": "https://cottonworks.com/learning-hub/dyeing/dyeing-preparation/"
+    },
+    {
+      "text": "Society of Dyers and Colourists (SDC), Chris Hawkyard, 「Dyeing of Polyester Fibres」 2.2.1 — 유연제·권취유 같은 약품은 비이온 계면활성제 마이셀에 붙잡아 제거하지 않으면 나중에 침전해 원단에 얼룩을 만듦. 원단 상태 폴리에스터의 정련 욕은 비이온 계면활성제 1 g/L, 탄산소다 2 g/L, 금속 봉쇄제 1 g/L가 일반적. 텍스처드·극세 필라멘트 편직물은 95℃에 가깝게, 무장력 개폭 수세에서 이완. 2.2.2 — 100% 폴리에스터는 표백이 거의 필요 없고 더 흰 색은 형광증백제 사용. 2.2.3 — 알칼리 감량 처리를 하면 알칼리를 충분히 씻고 산으로 중화해야 하며 폴리에스터는 보통 산성 욕에서 염색. 2.2.4 — 염색 전 열고정은 작은 온도 차이로도 폭 가장자리와 가운데 색 차가 크게 생김. 2.9 — 정련하지 않은 텍스처드 사 라벨은 덥고 습한 보관 중 짙은 와인색·남색이 심하게 빠진 사례, 보관 전 정련 필수 (2026-12-28 확인)",
+      "url": "https://sdc.org.uk/wp-content/uploads/2026/01/Chris-Hawkyard_SyntheticFibreDyeing.pdf"
+    },
+    {
+      "text": "M.P. Cawood, 남아프리카 양모·섬유연구소(SAWTRI, CSIR), 「A Review of the Physical Properties of Textured Polyester Yarns and Fabrics and Their Relationship」(WOL46) — 편직 전용 윤활유(coning oil)는 2~6% 붙으며, 윤활유의 양과 정련으로 얼마나 잘 제거됐는지가 염색의 균일성을 결정적으로 좌우함. 정련은 편직기름이 섬유에 열고정되지 않도록 없애는 일이 주목적. 정련 전에 열처리한 원단은 마찰·물·세탁 견뢰도가 나빠졌다는 보고를 인용 (2026-12-28 확인)",
+      "url": "https://researchspace.csir.co.za/server/api/core/bitstreams/3872f9ec-50b9-4da8-9df3-f42e68e93716/content"
+    },
+    {
+      "text": "Ashok Athalye, Fibre2Fashion 「Bleach Clean-up in Textile Production」(2014-06) — 과산화수소 표백 뒤에도 처음 양의 10~15%가 남음. 남은 표백제를 없애지 않으면 염색성 저하, 배치 간 색 재현성 저하, 불균염이 생기며 직접·반응성 염료가 특히 민감. 장기 보관 중 누래짐을 막기 위해 중화·세척이 필요. 세척·촉매 분해·환원 중화·효소(catalase) 처리가 쓰임 (2026-12-28 확인)",
+      "url": "https://www.fibre2fashion.com/industry-article/7349/bleach-clean-up"
+    },
+    {
+      "text": "W. Adina Fenta, Adane Haile, G. Nalankilli, 「Removal of Residual Hydrogen Peroxide in Cotton Bleaching using Catalase Enzyme」(2017) — 남은 과산화수소가 반응성 염료의 발색단을 산화시켜 색조 변화와 불균염, 옅거나 흰 얼룩을 만듦. 염색 전 남은 알칼리와 과산화수소 제거가 필요 (2026-12-28 확인)",
+      "url": "https://doi.org/10.65000/svkxv579"
+    },
+    {
+      "text": "New Cloth Market, Fibre2Fashion 「Bleaching of Cotton Textile Material」(2013-09-16) — 과산화수소 표백의 대표적 문제: 모트 제거 부족, 낮은 백도, 고르지 않은 백도, 저항 자국(resist mark), 산화셀룰로오스. 과산화수소 표백 최적 pH는 10.2~10.7. 효과 확인 시험은 백도·흡수성·인장강도 (2026-12-28 확인)",
+      "url": "https://www.fibre2fashion.com/industry-article/7071/problems-in-bleaching-for-cotton-textile-material"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) 4장 및 4차 사업계획서 2.5절 — 공정 흐름 여섯 단계: 기능성 염액 제조 → 염색조 동시 침투(폴리에스터 125℃·30분, pH 4.5~5.5) → 세척·건조 → 고착액 패딩(픽업 65±5%) → 텐터(140~145℃·45~60초, 오버피드 +3~5%) → 냉각·롤 권취. 정련·표백 단계는 공정표에 따로 적혀 있지 않음. 라이크라 원사 5%(2026-12-03 확정 배합) (2026-12-28 확인)",
+      "url": ""
+    },
+    {
+      "text": "유진바이오텍스 소식 「정련·표백·염색·가공, 순서의 뜻」(2026-12-23) — 정련·표백의 정의와 염색가공 전체 순서를 다룬 글. 이 글은 건너뛰었을 때 생기는 일만 다룸",
+      "url": ""
+    }
+  ],
+  "related": [
+    "process-order",
+    "wash-durability-test",
+    "far-infrared-ceramic"
+  ]
+}
