@@ -1,0 +1,57 @@
+{
+  "slug": "after-dyeing-wash",
+  "h1": "염색 뒤 세척이 중요한 이유 — 표면에 남은 분산염료와 환원 세정",
+  "title": "염색 뒤 세척이 중요한 이유 — 폴리에스터 표면에 남은 분산염료와 환원 세정",
+  "description": "폴리에스터 염색 뒤에는 섬유 안으로 다 들어가지 못한 분산염료가 표면에 남습니다. 그대로 두면 세탁·마찰·땀에 색이 묻어 나와 견뢰도가 떨어지고, 열처리 때 안쪽 염료가 다시 표면으로 올라올 수 있습니다. 연구 자료와 염색 교재로 환원 세정의 원리와 조건을 정리하고, 유진바이오텍스 공정의 ③ 세척·건조 단계에서 아직 확인되지 않은 것을 적었습니다.",
+  "lead": "폴리에스터 염색이 끝나도 분산염료 전부가 섬유 안에 들어가지는 않습니다. 표면에 남은 염료는 그대로 두면 세탁·마찰·땀에 묻어 나고, 뒤에 열을 받으면 안쪽 염료가 다시 표면으로 올라와 견뢰도를 떨어뜨립니다. 이 글은 염색 뒤 세척이 하는 일(환원 세정)과 조건, 그리고 유진바이오텍스의 ③ 세척·건조 단계에서 아직 확인되지 않은 것을 정리했습니다(확인일 2026-12-29).",
+  "date": "2026-12-29",
+  "axis": "A",
+  "slot": 1,
+  "tags": [
+    "세척",
+    "환원 세정",
+    "분산염료",
+    "미고착 염료",
+    "견뢰도"
+  ],
+  "checked": "2026-12-29",
+  "sources": [
+    {
+      "text": "Zahid Sarwar, Amna Siddique, Farooq Rauf 외, 「Evaluating Sustainable Alternatives to Conventional Reduction Clearing in Polyester Dyeing」, ACS Omega 10(39):45181–45190 (2025-09-26) — 분산염료는 고온·고압에서도 일부가 섬유 표면에 뭉쳐 붙어 세탁 견뢰도를 떨어뜨림. 환원 세정은 알칼리(가성소다)와 하이드로설파이트로 표면 염료를 분해해 없앰. 실험 조건은 5% owf 하이드로설파이트 90℃·20분 → 70℃ 온수 10분 → 냉수 5분. 환원 세정 전 세탁 견뢰도 2~3급 → 후 4~4.5급, K/S 12.07 → 9.48 (2026-12-29 확인)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12509023/"
+    },
+    {
+      "text": "Anwar ul Aleem, Robert M. Christie, 「The clearing of dyed polyester. Part 1. A comparison of traditional reduction clearing with treatments using organic reducing agents」, Coloration Technology 132(4):280–296 (2016-04-20) — 알칼리 조건의 소듐디티오나이트 수용액을 승온에서 처리해 표면의 분산염료·불순물 침전을 제거하는 일반적 후처리; 효과는 염료에 따라 다름 (2026-12-29 확인)",
+      "url": "https://doi.org/10.1111/cote.12217"
+    },
+    {
+      "text": "최경연·한삼숙·이문철(부산대학교), 「극세 폴리에스테르 스웨드의 환원세정과 열이행의 영향」, Textile Coloration and Finishing 21(6) (2009-12-27) — 120℃·130℃ 염색, 3 또는 5 g/L 환원세정액으로 80℃·20분 처리. 환원 세정으로 표면 미고착 염료를 제거하면 염색 견뢰도가 향상되고, 180℃·60분 열고정 뒤의 열이행도 줄어듦 (2026-12-29 확인)",
+      "url": "https://doi.org/10.5764/TCF.2009.21.6.012"
+    },
+    {
+      "text": "Zara Standring, Lisa Macintyre, Gigi Jiang 외, 「Impact of Chemicals and Processing Treatments on Thermo-Mechanical Recycling of Polyester Textiles」, Molecules 30(13):2758 (2025-06-26) — 올리고머(<1,000 g/mol)는 중합 부산물로 환형 삼량체를 포함하며 염색·방사에 부정적. 환원 세정은 잔류 염료와 올리고머·오염물 제거에 효과가 있으나 PET의 알칼리 가수분해로 품질을 낮출 수 있음 (2026-12-29 확인)",
+      "url": "https://doi.org/10.3390/molecules30132758"
+    },
+    {
+      "text": "Simin Sun, Liujun Pei, Qinggai Zhang 외, 「Characterization and removal of surface oligomers on polyester yarns dyed in decamethylcyclopentasiloxane waterless dyeing system」, Journal of Environmental Chemical Engineering (2025-04-09) — 염색 중 폴리에스터 내부의 올리고머가 표면으로 이동해 얼룩·염색 불량을 만듦. 표면 올리고머의 95% 이상이 환형 삼량체 (2026-12-29 확인)",
+      "url": "https://doi.org/10.1016/j.jece.2025.116419"
+    },
+    {
+      "text": "Society of Dyers and Colourists (SDC), Chris Hawkyard, 「Dyeing of Polyester Fibres」 2.10 (Thermofixation) — 패드-열고정 뒤 셀룰로스 부분에 남은 분산염료는 좋은 습윤 견뢰도를 위해 제거해야 하며, 표준 절차에서 환원 세정과 소핑(after-soaping)으로 없앰 (2026-12-29 확인)",
+      "url": "https://sdc.org.uk/wp-content/uploads/2026/01/Chris-Hawkyard_SyntheticFibreDyeing.pdf"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) 4장 및 4차 사업계획서 — 공정 여섯 단계: 기능성 염액 제조 → 염색조 동시 침투(폴리에스터 125℃·30분, pH 4.5~5.5) → 세척·건조 → 고착액 패딩 → 텐터(140~145℃·45~60초) → 롤 권취. 세척 온도·시간·약품·건조 조건은 적혀 있지 않음. 12-03 확정 배합은 라이크라 원사 5%. 염색 견뢰도 성적서는 아직 없음 (2026-12-29 확인)",
+      "url": ""
+    },
+    {
+      "text": "유진바이오텍스 소식 「정련·표백·염색·가공, 순서의 뜻」(2026-12-23)·「염색 견뢰도」(2026-12-22)·「염색 전처 — 정련·표백을 건너뛰면 생기는 일」(2026-12-28) — 앞선 글. 이 글은 염색 뒤 세척만 다룸",
+      "url": ""
+    }
+  ],
+  "related": [
+    "scouring-bleaching",
+    "fastness",
+    "process-order"
+  ]
+}

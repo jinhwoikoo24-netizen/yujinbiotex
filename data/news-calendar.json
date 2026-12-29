@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 75,
-    "근거 확보": 15,
-    "조사 필요": 15
+    "발행": 80,
+    "근거 확보": 12,
+    "조사 필요": 13
   },
   "items": [
     {
@@ -1002,8 +1002,9 @@
       "slug": "after-dyeing-wash",
       "title": "염색 뒤 세척이 중요한 이유",
       "angle": "남은 염액과 약제를 씻어내는 단계",
-      "status": "근거 확보",
-      "sources_hint": "소개서 ③ 세척·건조"
+      "status": "발행",
+      "sources_hint": "소개서 ③ 세척·건조",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/after-dyeing-wash.html"
     },
     {
       "id": "20261229-2",
@@ -1014,8 +1015,9 @@
       "slug": "four-colors",
       "title": "색 네 가지 — 연핑크·진핑크·브라운·블랙",
       "angle": "속옷 색을 고르는 기준",
-      "status": "근거 확보",
-      "sources_hint": "소개서 3장"
+      "status": "발행",
+      "sources_hint": "소개서 3장",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/four-colors.html"
     },
     {
       "id": "20261229-3",
@@ -1026,8 +1028,9 @@
       "slug": "polyester-price",
       "title": "폴리에스터 원료 가격",
       "angle": "원료값이 원단값에 미치는 영향",
-      "status": "조사 필요",
-      "sources_hint": "석유화학 가격 자료"
+      "status": "발행",
+      "sources_hint": "석유화학 가격 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/polyester-price.html"
     },
     {
       "id": "20261229-4",
@@ -1035,11 +1038,12 @@
       "slot": 4,
       "axis": "D",
       "axis_label": "회사·창업 기록",
-      "slug": "company-name",
-      "title": "회사 이름 유진바이오텍스",
-      "angle": "이름에 담은 뜻",
-      "status": "근거 확보",
-      "sources_hint": "대표 확인 필요"
+      "slug": "image-notice",
+      "title": "홈페이지 이미지가 실제 제품 사진이 아니라고 밝힌 이유",
+      "angle": "오해를 남기지 않으려고",
+      "status": "발행",
+      "sources_hint": "홈페이지 하단 안내 (12-29로 당겨 발행, 원래 01-02)",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/image-notice.html"
     },
     {
       "id": "20261229-5",
@@ -1050,8 +1054,9 @@
       "slug": "origin-label",
       "title": "원산지 표시와 혼용률",
       "angle": "옷 안쪽 라벨의 의무 표시",
-      "status": "조사 필요",
-      "sources_hint": "법령 확인"
+      "status": "발행",
+      "sources_hint": "법령 확인",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/origin-label.html"
     },
     {
       "id": "20261230-1",
@@ -1275,11 +1280,11 @@
       "slot": 4,
       "axis": "D",
       "axis_label": "회사·창업 기록",
-      "slug": "image-notice",
-      "title": "홈페이지 이미지가 실제 제품 사진이 아니라고 밝힌 이유",
-      "angle": "오해를 남기지 않으려고",
+      "slug": "company-name",
+      "title": "회사 이름 유진바이오텍스",
+      "angle": "이름에 담은 뜻",
       "status": "근거 확보",
-      "sources_hint": "홈페이지 하단 안내"
+      "sources_hint": "대표 확인 필요 (12-29에서 01-02로 미룸)"
     },
     {
       "id": "20270102-5",
