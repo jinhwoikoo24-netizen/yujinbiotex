@@ -1,0 +1,69 @@
+{
+  "slug": "rolls-up",
+  "h1": "속옷이 말려 올라가는 이유 — 치수·원단·밴드, 세 갈래로 나눠 보기",
+  "title": "속옷이 말려 올라가는 이유 — 치수·원단·밴드 마감 세 갈래와 확인 순서",
+  "description": "속옷이 올라온다는 말에는 밴드가 미끄러지는 것, 가장자리가 접히는 것, 원단이 비틀리는 것이 섞여 있습니다. KS K 9404:2025 치수, ASTM D2594·ISO 16322-3·AATCC TM179 시험, 편직물의 말림, 밴드와 케이싱 제작 지침을 확인해 원인을 세 갈래로 나눠 정리했습니다.",
+  "lead": "속옷이 자꾸 말려 올라간다고 할 때 그 안에는 밴드가 내려가는 것, 가장자리가 접히는 것, 원단이 옆으로 비틀리는 것이라는 서로 다른 현상이 섞여 있습니다. 원인은 대개 치수, 원단의 신축과 회복, 밴드와 마감 세 갈래에 있습니다. 각 갈래를 무엇으로 확인하는지 정리했습니다(확인일 2026-12-30).",
+  "date": "2026-12-30",
+  "axis": "B",
+  "slot": 2,
+  "tags": [
+    "착용 상식",
+    "밴드",
+    "치수",
+    "편직물 말림",
+    "비틀림"
+  ],
+  "checked": "2026-12-30",
+  "sources": [
+    {
+      "text": "KS K 9404 \"파운데이션 의류 치수\"(제정 2004-12-22, 최종개정 2025-09-17, 고시 제2025-0279) — 적용범위: 브래지어, 거들 및 바디수트의 치수에 대하여 규정. 담당 국가기술표준원 바이오화학서비스표준과, 개발협력기관 KATRI시험연구원. 인용표준 KS A ISO 8559 (2026-12-30 확인)",
+      "url": "https://standard.go.kr/KSCI/standardIntro/getStandardSearchView.do?ksNo=KSK9404"
+    },
+    {
+      "text": "AATCC TM179-2025 \"Test Method for Skew Change in Fabrics After Home Laundering\" — skew 정의: filling yarns or knitted courses are angularly displaced from a line perpendicular to the edge or side of the fabric (ASTM D123 인용). 원형 편직물은 관 형태(속옷 등)로 시험. 2023년판 원문에서 확인 (2026-12-30 확인)",
+      "url": "https://store.accuristech.com/standards/aatcc-tm179-2025?product_id=3057889"
+    },
+    {
+      "text": "ISO 16322-3:2021 \"Textiles — Determination of spirality after laundering — Part 3: Woven and knitted garments\" — 세탁 뒤 옷의 비틀림(spirality·torque)을 재는 절차. 제조 직후가 아니라 세탁 뒤를 잰다는 점, 원형 편직기 원단은 웨일 배열이 처음부터 수직이 아닐 수 있다는 주기 포함. 2026-12-07 재확인(현행), 제2판 2021-04 (2026-12-30 확인)",
+      "url": "https://www.iso.org/standard/78782.html"
+    },
+    {
+      "text": "Cotton Incorporated, CottonWorks \"Knit Basics\"(2025-02-24) — 위편은 폭 방향으로 코를 만들며, 위편물은 폭 방향 신축이 크고 가장자리가 말리며 양 끝에서 풀린다. \"Single & Double Knits\"(2025-03-02) — 저지의 폭 방향 신축은 길이 방향의 약 두 배, 폭 방향으로 자르면 말리고 풀린다 (2026-12-30 확인)",
+      "url": "https://cottonworks.com/learning-hub/knitting/knit-basics/"
+    },
+    {
+      "text": "Hossein Hasani, Saeed Ajeli, Parvaneh Kheirkhah, Azam Pasandidehpour, \"An Investigation into the Effect of Fabric Structure and Yarn Twist Direction on the Curling Behavior of Single Jersey Weft Knitted Fabrics\", Journal of Fashion Technology & Textile Engineering 2:1 (2014, DOI 10.4172/2329-9568.1000107) — 단면 저지의 말림은 코 형성 때 남은 응력과 실의 꼬임에서 옴. Z 꼬임 실 원단의 말림 면적이 S 꼬임보다 큼. 턱 코가 있는 조직은 말림이 줄어듦 (2026-12-30 확인)",
+      "url": "https://people.iut.ac.ir/sites/default/files/users/importer/page_files/an_investigation_into_the_effect_of_fabric_structure_and_yarn_twist_direction_on_the_curling_behavior_of_single_jersey_weft_knitted_fabrics.pdf"
+    },
+    {
+      "text": "ASTM D2594/D2594M-21 \"Standard Test Method for Stretch Properties of Knitted Fabrics Having Low Power\"(2026-12-03 최신 확인) — 낮은 힘에서 잘 늘어나고 잘 회복하는 편직물의 늘어남(stretch)과 늘어난 뒤 남는 변형(growth)을 각각 잼. 성형 의류는 오래 앉아 있는 동안의 지속 응력으로도 변형이 생김. 지지·보정용 원단에는 D3107·D4964·D6614가 더 적합하다고 명시 (2026-12-30 확인)",
+      "url": "https://store.astm.org/d2594_d2594m-21.html"
+    },
+    {
+      "text": "Robin C. Mack-Haynes, New Mexico State University Cooperative Extension Service, \"Waistbands Made Easy\"(Guide C-234) — 허리 밴드 표준: 주름·군더더기 없이 평평하고 폭이 일정, 결 방향 재단과 심지 보강, 시접·겹침 일정. 고무줄 케이싱은 따로 만들거나 옷에 붙여 만들며, 케이싱에 고무줄을 넣어 보고 길이를 정함 (2026-12-30 확인)",
+      "url": "https://pubs.nmsu.edu/_c/C234/"
+    },
+    {
+      "text": "Sewing & Craft Alliance, \"Easy Waistband Casings\"(Guideline 12.150) — 케이싱은 고무줄보다 약 1/4인치 넓게 만들어 고무줄이 쉽게 지나가되 쉽게 비틀리지 않게 한다. 고무줄 끝은 1/2인치 겹쳐 박음 (2026-12-30 확인)",
+      "url": "https://www.sewing.org/files/guidelines/12_150_easy_waistband_casings.pdf"
+    },
+    {
+      "text": "한국소비자원 \"스포츠 브라 7개 제품 비교정보 제공\"(2024-09-05, 정책브리핑) — 7개 브랜드 7종 시험. 신장회복률은 제품별 차이, 지지력이 우수한 제품은 어깨 압력이 강하거나 입고 벗기 불편하다는 응답. 신체 치수 근거 추천 치수를 안내한 제품은 선택 편의성이 높고, 그런 정보가 없는 제품은 고르기 어려웠음. 일부 제품은 물견뢰도가 권장 기준 미만 (2026-12-30 확인)",
+      "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156649191"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) 및 홈페이지 — 무봉제 라인, 75·100데니어, 라이크라 5%, 네 가지 색, 30~70대, 사이즈·색상 구성은 바이어 요청에 따라 조정. 호칭표·실측 치수·밴드 폭·장력·회복 시험 자료는 없음. 연혁 2027(예정) 시제품 20벌 착용 테스트 (2026-12-30 확인)",
+      "url": ""
+    },
+    {
+      "text": "유진바이오텍스 소식 \"처음 피팅할 때 물어볼 것\"(2026-12-28)·\"속옷 색 네 가지를 고르는 기준\"(2026-12-29) — 앞선 글. 이 글은 말려 올라오는 원인만 다룸",
+      "url": ""
+    }
+  ],
+  "related": [
+    "first-fitting-questions",
+    "how-to-measure",
+    "waistband-vs-girdle"
+  ]
+}

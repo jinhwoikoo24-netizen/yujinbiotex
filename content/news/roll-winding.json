@@ -1,0 +1,55 @@
+{
+  "slug": "roll-winding",
+  "h1": "롤 권취 — 마지막 단계에서 생기는 주름과 틀어짐",
+  "title": "롤 권취 — 공정의 마지막 단계에서 생기는 주름·자국과 층 밀림, 이물 관리",
+  "description": "롤 권취는 텐터를 지난 원단을 야드 단위로 감는 마지막 단계입니다. 권취 장력과 접촉 롤러, 픽업률이 주름·자국·진원도에 영향을 주고, 층이 밀리면 롤 가장자리가 튀어나오는 텔레스코핑이 생깁니다. 권취 연구와 표준을 확인해 정리하고, 유진바이오텍스 소개서에 적힌 것과 아직 없는 것을 나눴습니다.",
+  "lead": "롤 권취는 텐터를 지난 원단을 야드 단위로 감아 두는 공정의 마지막 단계입니다. 감는 힘이 고르지 않으면 눌린 주름과 자국이 남고, 층이 밀리면 롤 가장자리가 튀어나오는 텔레스코핑이 생깁니다. 권취에서 무엇이 문제가 되는지, 유진바이오텍스 소개서에서 확인된 것과 아닌 것을 정리했습니다(확인일 2026-12-30).",
+  "date": "2026-12-30",
+  "axis": "A",
+  "slot": 1,
+  "tags": ["롤 권취", "권취 장력", "텔레스코핑", "원단 검사", "사점법"],
+  "checked": "2026-12-30",
+  "sources": [
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) 4장 — 공정 흐름 ① 기능성 염액 제조 → ② 염색조 동시 침투(125℃·30분, pH 4.5~5.5) → ③ 세척·건조 → ④ 고착액 패딩 → ⑤ 텐터(140~145℃·45~60초) → ⑥ 롤 권취. \"고착·정형·권취를 끊지 않고 잇는 연속 공정\". 공급 형태는 완제품과 기능성 원단 롤(B2B). 권취 장력·속도·롤 길이·심지 규격·검사 기준은 기재 없음 (2026-12-30 확인)",
+      "url": ""
+    },
+    {
+      "text": "Zihong Ma, Mingliang Wang, Jiahao Hu, Xiaoli Yue, Huimin Chen, 「Numerical simulation of fabric cold pad-batch winding and quality assessment of fabric in roll」, Journal of The Textile Institute (2024-08-05) — 냉압롤 배치염색 권취의 3D 유한요소 모델. 팔로잉 롤러는 접선 방향 주름과 축 방향 줄무늬를 억제하지만 이음 자국을 늘리고 진원도를 낮춤. 픽업률을 높이면 주름·줄무늬·압축 변형은 줄지만 내부 반지름 방향 응력이 높아짐. 테이퍼 장력에서 원뿔형 계수 α를 높이거나 지수 i를 낮추면 권취 품질이 좋아짐 (2026-12-30 확인)",
+      "url": "https://doi.org/10.1080/00405000.2024.2388953"
+    },
+    {
+      "text": "Dehui Wu, Chen Chen, Yang Xiumiao, Xuesong Li, Yimin Huang, 「Optimization of taper winding tension in roll-to-roll web systems」, Textile Research Journal (2014-06-20) — 중앙 권취 롤의 품질과 성능은 권취 장력과 관련이 있으며, 장력 분포에 따른 잔류 응력을 분석해 테이퍼 장력 곡선을 정함 (2026-12-30 확인)",
+      "url": "https://doi.org/10.1177/0040517514538697"
+    },
+    {
+      "text": "Tengteng Xia, Yong Li, Jian Li, Lei Li, Xiaochuan Chen, 「Stress distribution of the nonwoven fabric package during winding」, Textile Research Journal (2022-12-01) — 감는 동안 내부 응력이 고르지 않으면 패키지에 주름과 좌굴이 생기기 쉬움. 상수 장력·상수 토크·테이퍼 장력 세 방식을 비교 (2026-12-30 확인)",
+      "url": "https://doi.org/10.1177/00405175221142246"
+    },
+    {
+      "text": "David R. Roisum, 「Reading a roll」(1997-06-01) — 권취 결점은 롤의 수명 단계마다 다르게 생김. 크레이프 주름과 터짐은 감는 몇 초 안에, 평평해진 자리 같은 원형 이탈은 취급·보관 첫 1분 안에, 블로킹·심지 파손·텔레스코핑은 풀 때 드러남. 롤은 감기 전·감는 중·감은 뒤 모두 살펴야 함 (2026-12-30 확인)",
+      "url": "https://hdl.handle.net/20.500.14446/321739"
+    },
+    {
+      "text": "David R. Roisum, 「Taxonomy of web and winding defects」(2019) — 텔레스코핑은 롤 가장자리가 매끄럽게 밀려 나가는 결점. 가장 흔한 경우는 심지에 걸린 토크로 층 사이가 길이 방향으로 먼저 미끄러진 뒤 폭 방향으로 밀리는 것. 저탄성 소재(고무·나일론·PE·PP)에서는 감긴 장력이 심지를 짓누를 수 있음. 감는 동안과 푸는 동안의 결점을 나눠 설명 (2026-12-30 확인)",
+      "url": "https://doi.org/10.15763/11244/320259"
+    },
+    {
+      "text": "ISO 8499:2003 「Knitted fabrics — Description of defects — Vocabulary」 — 편직물 검사에서 흔히 보는 결점을 설명하는 용어. 결점은 편직물의 기대 성능을 낮추거나 완제품의 눈에 띄는 자리에 있으면 구매자가 보고 거절할 수 있는 흠. 2025년 재확인, 현행 (2026-12-30 확인)",
+      "url": "https://www.iso.org/standard/37071.html"
+    },
+    {
+      "text": "ASTM D5430-26 「Standard Test Methods for Visually Inspecting and Grading Fabrics」(2026-03-23 최신판) — 천을 눈으로 검사해 등급을 매기는 시험법. 점수 부여 방식(option)이 여러 가지이며 같은 롤·필이라도 쓰는 방식에 따라 점수가 크게 달라질 수 있어, 이견이 있을 때는 같은 방식을 써야 함. 널리 쓰이는 사점법(4점법)은 결점 길이에 따라 1~4점을 매겨 100제곱야드당 점수로 환산 (2026-12-30 확인)",
+      "url": "https://store.astm.org/standards/d5430"
+    },
+    {
+      "text": "유진바이오텍스 소식 「원단은 왜 야드로 세고, 무게는 왜 제곱미터로 재나」(2026-12-14) — 1야드 0.9144m, 폭·평량·로트 등 단위를 다룬 앞선 글. 이 글은 권취 단계의 불량과 관리만 다룸 (2026-12-30 확인)",
+      "url": ""
+    }
+  ],
+  "related": [
+    "tenter-three-jobs",
+    "fabric-units-yard-weight",
+    "tenter-vs-steamer"
+  ]
+}
