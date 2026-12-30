@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 80,
-    "근거 확보": 12,
-    "조사 필요": 13
+    "발행": 85,
+    "근거 확보": 10,
+    "조사 필요": 10
   },
   "items": [
     {
@@ -1067,8 +1067,9 @@
       "slug": "roll-winding",
       "title": "롤 권취 — 마지막 단계에서 생기는 불량",
       "angle": "야드 단위로 감는 이유와 이물 관리",
-      "status": "근거 확보",
-      "sources_hint": "소개서 ⑥, 단위 글"
+      "status": "발행",
+      "sources_hint": "소개서 ⑥, 단위 글",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/roll-winding.html"
     },
     {
       "id": "20261230-2",
@@ -1079,8 +1080,9 @@
       "slug": "rolls-up",
       "title": "속옷이 말려 올라가는 이유",
       "angle": "치수·원단·봉제의 세 가지 원인",
-      "status": "조사 필요",
-      "sources_hint": "속옷 제작 자료"
+      "status": "발행",
+      "sources_hint": "속옷 제작 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/rolls-up.html"
     },
     {
       "id": "20261230-3",
@@ -1091,8 +1093,9 @@
       "slug": "exchange-rate",
       "title": "환율과 수출 단가",
       "angle": "환율이 바이어 견적에 닿는 방식",
-      "status": "조사 필요",
-      "sources_hint": "한국은행·산업통상부"
+      "status": "발행",
+      "sources_hint": "한국은행·산업통상부",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/exchange-rate.html"
     },
     {
       "id": "20261230-4",
@@ -1103,8 +1106,9 @@
       "slug": "fitting-room-plan",
       "title": "부평 1:1 피팅룸 계획",
       "angle": "예약제로 운영하는 이유",
-      "status": "근거 확보",
-      "sources_hint": "홈페이지 제품 안내"
+      "status": "발행",
+      "sources_hint": "홈페이지 제품 안내",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/fitting-room-plan.html"
     },
     {
       "id": "20261230-5",
@@ -1115,8 +1119,9 @@
       "slug": "ks-mark",
       "title": "KS 표시와 품질표시",
       "angle": "인증 표시가 말해 주는 것",
-      "status": "조사 필요",
-      "sources_hint": "국가기술표준원"
+      "status": "발행",
+      "sources_hint": "국가기술표준원",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/ks-mark.html"
     },
     {
       "id": "20261231-1",
