@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 85,
+    "발행": 88,
     "근거 확보": 10,
-    "조사 필요": 10
+    "조사 필요": 7
   },
   "items": [
     {
@@ -1132,8 +1132,9 @@
       "slug": "lot-color-difference",
       "title": "로트 간 색차를 줄이는 법",
       "angle": "같은 처방, 다른 색이 나오는 까닭",
-      "status": "조사 필요",
-      "sources_hint": "염색 현장 자료"
+      "status": "발행",
+      "sources_hint": "염색 현장 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/lot-color-difference.html"
     },
     {
       "id": "20261231-2",
@@ -1144,8 +1145,9 @@
       "slug": "strap-digging",
       "title": "어깨 끈이 파고들 때",
       "angle": "끈 폭과 하중 분산",
-      "status": "조사 필요",
-      "sources_hint": "속옷 제작 자료"
+      "status": "발행",
+      "sources_hint": "속옷 제작 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/strap-digging.html"
     },
     {
       "id": "20261231-3",
@@ -1156,8 +1158,9 @@
       "slug": "semas-support",
       "title": "소상공인 제조업 지원사업",
       "angle": "올해 남은 공고",
-      "status": "조사 필요",
-      "sources_hint": "소상공인시장진흥공단"
+      "status": "발행",
+      "sources_hint": "소상공인시장진흥공단",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/semas-support.html"
     },
     {
       "id": "20261231-4",

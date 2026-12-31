@@ -1,0 +1,59 @@
+{
+  "slug": "lot-color-difference",
+  "h1": "로트 간 색차 — 같은 처방인데 색이 달라지는 까닭과 줄이는 법",
+  "title": "로트 간 색차를 줄이는 법 — 같은 처방에서 색이 달라지는 원인과 ΔE 관리",
+  "description": "염색은 처방이 같아도 로트마다 색이 조금씩 다르게 나옵니다. 염료의 힘과 수분, 원단 로트, 물과 염욕 조건, 실험실에서 양산으로 옮기는 차이, 마무리와 측색 환경이 원인입니다. ISO 105-J03의 ΔE와 회색 스케일, 폴리에스터 연구를 확인해 원인과 재는 법을 정리하고 유진바이오텍스의 조건과 남은 기록을 나눴습니다.",
+  "lead": "같은 처방으로 염색해도 로트마다 색은 조금씩 다르게 나옵니다. 문제는 차이가 있는지가 아니라, 승인한 색에서 얼마나 벗어났고 그것을 숫자로 재고 있는지입니다. 색차가 생기는 다섯 갈래와 ΔE로 재는 방법, 유진바이오텍스에서 아직 기록되지 않은 것을 정리했습니다(확인일 2026-12-31).",
+  "date": "2026-12-31",
+  "axis": "A",
+  "slot": 1,
+  "tags": ["로트 색차", "색차", "염색 재현성", "분광측색", "ΔE", "로트 관리"],
+  "checked": "2026-12-31",
+  "sources": [
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) — 공정 조건 125℃·30분, pH 4.5~5.5, 욕비 1:15~1:20, 기능성 성분 4종(일라이트·콜라겐·원적외선 세라믹·은나노) 염색조 동시 투입, 라이크라 원사 5%, 텐터 140~145℃. 로트별 색차 측정값·승인 색견본·허용 색차 기준·염료 입고 로트 관리 기록은 기재 없음. 시험 성적서 0건 (2026-12-31 확인)",
+      "url": ""
+    },
+    {
+      "text": "Cotton Incorporated, CottonWorks 「Dyeing Basics」(2025-02-24) — 색의 지각은 물체·광원(조명)·관찰자(사람 또는 분광측색기)의 세 가지에 달려 있음. 공급자와 고객이 다른 곳에서 같은 표준색을 맞추려 해도 조명이 다르면 같은 것을 보고 있지 않을 수 있어 규격화된 광원을 써야 함. 색은 야드마다, 필마다, 로트마다, 실험실에서 양산까지 일관되어야 함 (2026-12-31 확인)",
+      "url": "https://cottonworks.com/learning-hub/dyeing/dyeing-basics/"
+    },
+    {
+      "text": "Cotton Incorporated, ISP-1014 「Lab-to-Plant Correlation in Jet Dyeing」 — 염색 로트의 색 변동을 만드는 요인: 실험실용수(생산과 같은 물을 써야 함), 원단(생산 로트에서 취해야 함), 원사·섬유 변수(합성섬유는 섬유 변종·마무리제·윤활유·merge number·광택·단면·섬도), 방적 방식 차이(링·OE·에어젯), 전처 품질(불순물 제거·백도·형광증백제 유무·잔류 알칼리·형태 안정성·균일성), 원단 무게와 함수율, 저울 계량 오차, 시료를 뜨겁고 완전히 마른 상태로 보지 말 것, 측색 방법, 마무리(화학·기계적 가공)가 색을 크게 바꿀 수 있음. 전처가 잘 된 원단도 폭·길이 방향 염착 편차로 색차가 생길 수 있음. 실험실 처방에서 10~15%를 빼고 양산에 넣던 전통적 관행도 적음 (2026-12-31 확인)",
+      "url": "https://www.cottoninc.com/wp-content/uploads/2017/12/ISP-1014-Lab-to-Plant-Correlation-in-Jet-Dyeing.pdf"
+    },
+    {
+      "text": "James Park, 「Dyeing laboratory developments」, Review of Progress in Coloration 34 (2004) 86– — 재현성의 세 영역(실험실 안, 실험실→양산, 양산 로트 간). 실험실→양산 재현이 나쁜 이유 여섯 가지: 계량과 측정(허용 오차 1% 이내, 염료 수분 함량 변화, 용액·분산액 보관 기간), 적용 변수(용수, 원단, 염료·약품 공급원, 욕비·pH·승온·냉각 시간-온도, 후처리), 염료 선택(공급사 표준화, 유사품 대체는 재현성 저하), 원단 품질과 전처(\"잘 준비된 것이 염색의 절반\", 전처가 잘된 원단도 폭·길이 방향 단기 염착 편차로 ΔEcmc 1.2 이상·염착 강도 ±15% 변동 가능), 실험실 염색기 운전, 색 평가(표준 시료와 시험 시료의 상태·형태를 같게, 측정 전 22℃·65% RH에서 16시간 컨디셔닝). 목표 색차 ΔEcmc 0.5 이하 (2026-12-31 확인)",
+      "url": "https://sdc.org.uk/wp-content/uploads/2022/06/2004RP086.pdf"
+    },
+    {
+      "text": "ISO 105-J03:2009 「Textiles — Tests for colour fastness — Part J03: Calculation of colour differences」 (2025년 재확인, 현행) — 같은 소재 두 시료를 같은 조건에서 측정해 총 색차 ΔEcmc(l:c)를 계산하는 방법. 허용치는 색의 종류가 아니라 용도에 필요한 근접 정도에 따라 정함. 밝기·채도·색상 세 성분의 차이를 분리하고, 권장 조명/관찰자 조합은 D65/10°, l은 보통 2.0, c는 1.0 (2026-12-31 확인)",
+      "url": "https://www.iso.org/standard/51385.html"
+    },
+    {
+      "text": "ISO/CIE 11664-6:2022 「Colorimetry — Part 6: CIEDE2000 colour-difference formula」 (제2판 2022-08) — CIELAB L*a*b* 좌표를 입력으로 색차를 계산하는 CIEDE2000 공식 (2026-12-31 확인)",
+      "url": "https://www.iso.org/standard/82662.html"
+    },
+    {
+      "text": "ISO 105-A02:1993 「Textiles — Tests for colour fastness — Part A02: Grey scale for assessing change in colour」 (제4판, 2025년 재확인) — 변화 정도를 등급으로 판정하는 회색 스케일. 기본 5단계(등급 5·4·3·2·1), 반단계 4개를 더한 9단계. D65·10° 관찰자 기준, 조도 600 lx 이상, 약 45° 입사, 중성 회색 바탕(Munsell N5 근처), 등급 5는 차이가 보이지 않을 때만 (2026-12-31 확인)",
+      "url": "https://www.iso.org/standard/3785.html"
+    },
+    {
+      "text": "P. B. Chen, C. W. M. Yuen, K. W. Yeung, C. K. Yeung, 「Determination of colour sensitivity of dye mixtures for disperse dyes」, Journal of the Society of Dyers and Colourists (1999-10-01, DOI 10.1111/j.1478-4408.1999.tb00292.x) — 염료 혼합 처방의 색 민감도를 염료 농도뿐 아니라 염색 변수(온도, 시간, 욕비) 변화까지 포함해 CMC(2:1) 식으로 계산. 폴리에스터에 분산염료로 실험해 검증 (2026-12-31 확인)",
+      "url": "https://doi.org/10.1111/j.1478-4408.1999.tb00292.x"
+    },
+    {
+      "text": "Sehrish Naveed, Farhana Naeem, 「Optimizing process parameters to improve lab-to-bulk consistency in polyester thread dyeing」, Pigment & Resin Technology (2026-04-25, DOI 10.1108/PRT-10-2025-0118) — 폴리에스터 스레드 분산염료 염색에서 실험실-양산 일치를 위한 실험. 양산 염색 시간 30~45분 조정, 욕비 1:20~1:50에서 노랑 1:30·네이비 1:40·갈색 1:50이 최적, CMC ΔE 1 미만 달성, 재처리 15~20% 감소, 견뢰도 4급 이상 유지. 저자들이 든 각 실험의 조건이며 유진바이오텍스의 조건이 아님 (2026-12-31 확인)",
+      "url": "https://doi.org/10.1108/prt-10-2025-0118"
+    },
+    {
+      "text": "유진바이오텍스 소식 「왜 125℃인가」(2026-12-15)·「염액의 pH 4.5~5.5」(2026-12-16)·「욕비 1:15~1:20이란」(2026-12-21)·「염색 뒤 세척이 중요한 이유」(2026-12-29) — 앞선 글. 이 글은 로트 간 색차의 원인과 측정·관리만 다룸 (2026-12-31 확인)",
+      "url": ""
+    }
+  ],
+  "related": [
+    "polyester-125c",
+    "ph-45-55",
+    "liquor-ratio"
+  ]
+}
