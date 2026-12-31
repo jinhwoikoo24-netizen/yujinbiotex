@@ -1,0 +1,63 @@
+{
+  "slug": "polyester-vs-cotton",
+  "h1": "폴리에스터와 면 — 염색과 기능성 가공이 다른 까닭",
+  "title": "폴리에스터와 면의 염색·가공 차이 — 서로 다른 염료, 다른 온도, 다른 마무리",
+  "description": "면은 셀룰로스의 하이드록실기와 반응하는 반응성 염료로, 폴리에스터는 고온에서 섬유 속으로 들어가는 분산염료로 염색합니다. 온도와 pH, 혼방의 염색 순서, 열고정과 머서화, 수지 가공의 큐어 온도까지 두 섬유의 염색·가공 조건을 Cotton Incorporated 자료와 유진바이오텍스 소개서로 정리했습니다(확인일 2027-01-01).",
+  "lead": "면과 폴리에스터는 같은 염료로 염색되지 않습니다. 면은 알칼리와 40~60℃ 안팎에서 반응성 염료로, 폴리에스터는 산성 염욕과 130℃ 안팎의 고온에서 분산염료로 염색합니다. 조건이 갈리는 까닭과 혼방의 염색 순서, 기능성 가공에서 갈리는 지점을 정리했습니다(확인일 2027-01-01).",
+  "date": "2027-01-01",
+  "axis": "A",
+  "slot": 1,
+  "tags": ["폴리에스터", "면", "염색 온도", "반응성 염료", "분산염료", "열고정", "머서화"],
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "text": "Cotton Incorporated, CottonWorks 「Textile Dyeing」 (2018) — 1.1 염료는 섬유 특이적이어서 면에 쓰는 염료는 폴리에스터에 들지 않음. 안료(pigment)는 섬유와 친화력이 없어 바인더로 붙이며 같은 바인더가 면과 폴리에스터에 함께 쓰일 수 있음. 2.1 준비 공정에 머서화(면만)·열고정(합성섬유만). 4.4 직접염료는 160~180℉, 분산염료는 265~275℉(약 129~135℃) 고온 또는 캐리어로 끓는점까지(212℉) 올림. 반응성 염료는 콜드형이 낮은 온도에서 염색되고 콜드 패드배치(상온 4~24시간)에 쓰이며 핫형은 높은 온도가 필요. 4.5 면·폴리에스터 혼방은 보통 폴리에스터를 먼저 염색하고 면을 나중에 염색 — 폴리에스터 염색 조건이 이미 염색된 면을 상하게 할 수 있고, 면 염색 조건은 염색된 폴리에스터에 거의 영향을 주지 않기 때문 (2027-01-01 확인)",
+      "url": "https://cottonworks.com/wp-content/uploads/2018/01/Dyeing_Booklet.pdf"
+    },
+    {
+      "text": "Cotton Incorporated, 「Textile Fibers」 (2013) — 3.3.2 면의 표준 함수율 7~8.5%(머서화 면 10.3%), 95~100% 상대습도에서 24~27%. 면은 열고정할 수 없음(cannot be heatset). 245℃에서 그을리고, 150℃ 이상 건열에 오래 노출되면 서서히 분해. 2.2.2 폴리에스터는 대부분 불활성이고 친유성(oil-loving) (2027-01-01 확인)",
+      "url": "https://cottonworks.com/wp-content/uploads/2017/11/Fibers_Booklet_edited.pdf"
+    },
+    {
+      "text": "Cotton Incorporated, Technical Bulletin TRI-3001 「Chemical Finishing Cotton and Natural Blend Fabrics」 (2001) — 가공 전 면은 깨끗하고 균일하게 흡수성이 있어야 하며 pH 5.5~7.0, 총 알칼리도 0.05% 이하. 건조·큐어는 보통 텐터에서 한 번에 하며 큐어 온도는 보통 350~390℉(177~199℃), 시간은 수지·원단 무게·열전달 효율에 따라 정함 (2027-01-01 확인)",
+      "url": "https://www.cottoninc.com/wp-content/uploads/2017/12/TRI-3001-Chemical-Finishing-Cotton-and-Natural-Blend-Fabrics.pdf"
+    },
+    {
+      "text": "Cotton Incorporated, CottonWorks 「Dyeing Basics」 (2025-02-24) — 반응성 염료는 셀룰로스 섬유와 공유 결합을 맺어 세탁 견뢰도가 좋고, 물과의 가수분해를 조절해야 함. 직접염료·배트염료·황 염료는 면에 쓰임. 안료는 물에 전혀 녹지 않고 섬유에 친화력이 없어 바인더와 함께 써야 하며, 바인더가 너무 많으면 촉감을 해침 (2027-01-01 확인)",
+      "url": "https://cottonworks.com/learning-hub/dyeing/dyeing-basics/"
+    },
+    {
+      "text": "Cotton Incorporated, ISP 1015 「Chemistry of Fiber Reactive and Reactive/Disperse Dyes in the Printing Process」 (2006) — 표 I: pH가 7.0 미만이면 반응이 거의 일어나지 않고 7.0 초과면 반응이 시작됨. 온도 범위 0~100℃(32~212℉)로, 알칼리가 있으면 낮은 온도에서도 반응하나 온도가 높을수록 빨라짐 (2027-01-01 확인)",
+      "url": "https://www.cottoninc.com/wp-content/uploads/2017/12/ISP-1015-Chemistry-of-Fiber-Reactive-Reactive-Disperse-Dyes-in-the-Printing-Process.pdf"
+    },
+    {
+      "text": "NPTEL (Padma Vankar), 「Dyeing applications with reactive dyes」 — 반응성 염료는 중성에서 염색을 시작해 소금(망초·소금)으로 염료를 섬유에 최대한 모은 뒤 알칼리(소다회)로 고정. 단일 반응성 염료의 고정 75%·가수분해 25% 예시 (2027-01-01 확인)",
+      "url": "https://archive.nptel.ac.in/content/storage2/courses/116104046/31.pdf"
+    },
+    {
+      "text": "CAMEO Chemicals (Museum of Fine Arts, Boston), 「Polyester fiber」 (2026-11-17 갱신) — 폴리에스터 함수율 0.1~0.4%, 밀도 1.23~1.38 g/㎖, 녹는점 238~290℃ (2027-01-01 확인)",
+      "url": "https://cameo.mfa.org/wiki/Polyester_fiber"
+    },
+    {
+      "text": "Cotton Incorporated, CottonWorks 「A World of Ideas Vol. 2」 — 반응성 염료 기술 사례에서 염욕 온도가 염료에 따라 40℃(Bezaktiv GO), 50℃(Cadira), 60℃ 안팎의 세정(Avitera SE)으로 낮아진 것을 소개. 염료 종류에 따라 반응성 염색 온도가 다름 (2027-01-01 확인)",
+      "url": "https://cottonworks.com/wp-content/uploads/2018/04/A_World_of_Ideas_Vol_2_final.pdf"
+    },
+    {
+      "text": "Society of Dyers and Colourists (SDC), 「Dyeing of Polyester Fibres」 2.3·2.4 — 폴리에스터는 거의 예외 없이 분산염료로 염색. 염욕 pH는 4~4.5(아세트산), 알칼리에서 일부 염료가 불안정하며 고온에서 아조 염료가 분해될 수 있음 (2027-01-01 확인)",
+      "url": "https://sdc.org.uk/wp-content/uploads/2026/01/syntheticfibredyeing_PESdyes.pdf"
+    },
+    {
+      "text": "SDC, 「Basic Principles of Textile Coloration」 제15장 Disperse dyes — 분산염료는 비이온성으로 상온에서 물에 거의 녹지 않고 고온에서 제한적으로 녹음. 염색 뒤 남은 염료는 환원 세정 등으로 제거 (2027-01-01 확인)",
+      "url": "https://sdc.org.uk/wp-content/uploads/2026/01/Basic-Principles-of-Textile-Coloration_DisperseDyes.pdf"
+    },
+    {
+      "text": "유진바이오텍스 회사·제품 소개서(2026-12-11) — 폴리에스터 125℃·30분, pH 4.5~5.5에서 기능성 성분 4종을 함께 넣은 염액으로 염색, 고착액 패딩, 텐터 140~145℃, 롤 권취. 라이크라 원사 5%, 콜라겐 50℃ 이하 투입. 성능 수치는 시험기관 성적서 취득 중이며 인체 효능은 주장하지 않음 (2027-01-01 확인)",
+      "url": ""
+    },
+    {
+      "text": "유진바이오텍스 「2027년도 모두의 창업」 사업계획서 4차 수정본(2026-12-03) — 라이크라는 180℃ 이상에서 탄성 구조가 상하며, 텐터 온도를 140~145℃로 낮춘 이유. 앞선 글 「폴리에스터 염색 온도 125℃」(2026-12-15)·「염액의 pH 4.5~5.5」(2026-12-16)·「반응성 염료와 면」(2026-12-20)·「분산염료란」(2026-12-19)·「염색 전처 정련·표백」(2026-12-28) (2027-01-01 확인)",
+      "url": ""
+    }
+  ],
+  "related": ["reactive-dye", "disperse-dye", "polyester-125c"]
+}

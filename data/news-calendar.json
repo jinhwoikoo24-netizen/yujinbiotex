@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 88,
+    "발행": 91,
     "근거 확보": 10,
-    "조사 필요": 7
+    "조사 필요": 4
   },
   "items": [
     {
@@ -1195,8 +1195,9 @@
       "slug": "polyester-vs-cotton",
       "title": "폴리에스터와 면 — 기능성 가공이 다른 점",
       "angle": "섬유마다 염료와 온도가 다르다",
-      "status": "조사 필요",
-      "sources_hint": "섬유 교재"
+      "status": "발행",
+      "sources_hint": "섬유 교재",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/polyester-vs-cotton.html"
     },
     {
       "id": "20270101-2",
@@ -1207,8 +1208,9 @@
       "slug": "underwear-lifespan",
       "title": "속옷 수명 — 언제 바꿔야 하나",
       "angle": "탄성 회복이 떨어지는 시점",
-      "status": "조사 필요",
-      "sources_hint": "섬유·세탁 자료"
+      "status": "발행",
+      "sources_hint": "섬유·세탁 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/underwear-lifespan.html"
     },
     {
       "id": "20270101-3",
@@ -1219,8 +1221,9 @@
       "slug": "incheon-textile-support",
       "title": "인천·부평의 섬유 지원",
       "angle": "지역 지원사업 정리",
-      "status": "조사 필요",
-      "sources_hint": "인천시·부평구 공고"
+      "status": "발행",
+      "sources_hint": "인천시·부평구 공고",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/incheon-textile-support.html"
     },
     {
       "id": "20270101-4",
