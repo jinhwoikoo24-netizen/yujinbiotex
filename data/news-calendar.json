@@ -1,6 +1,6 @@
 {
   "site": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "rule": "하루 5편. 같은 날 5편은 서로 다른 축(A~E)에서 하나씩 고른다. status 가 '발행'이면 이미 올라간 글이니 다시 쓰지 않는다. '근거 확보'는 사내 자료·기억으로 쓸 수 있다. '조사 필요'는 실제 출처를 확인한 뒤에만 쓴다. 확인하지 못하면 그 편은 쓰지 않고 같은 날 다른 축의 근거 확보 항목으로 바꾸거나, 확인된 내용만으로 새 주제를 잡는다. 확인되지 않은 수치·인증·후기는 쓰지 않는다.",
   "axes": {
     "A": "기능성 원단·가공 기술",
@@ -13,9 +13,9 @@
     "days": 21,
     "per_day": 5,
     "total": 105,
-    "발행": 91,
-    "근거 확보": 10,
-    "조사 필요": 4
+    "발행": 94,
+    "근거 확보": 9,
+    "조사 필요": 2
   },
   "items": [
     {
@@ -1258,8 +1258,9 @@
       "slug": "circular-knitting",
       "title": "무봉제 원단은 어떻게 짜나 — 환편기 기초",
       "angle": "원통으로 짜면 옆선이 없다",
-      "status": "조사 필요",
-      "sources_hint": "편직 교재·설비 자료"
+      "status": "발행",
+      "sources_hint": "편직 교재·설비 자료",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/circular-knitting.html"
     },
     {
       "id": "20270102-2",
@@ -1270,8 +1271,9 @@
       "slug": "as-a-gift",
       "title": "선물로 속옷을 고를 때",
       "angle": "사이즈를 모를 때의 방법",
-      "status": "근거 확보",
-      "sources_hint": "피팅 안내"
+      "status": "발행",
+      "sources_hint": "피팅 안내",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/as-a-gift.html"
     },
     {
       "id": "20270102-3",
@@ -1282,8 +1284,9 @@
       "slug": "korea-textile-export-dec",
       "title": "12월 섬유 수출입 동향",
       "angle": "다음 달 발표를 같은 방식으로",
-      "status": "조사 필요",
-      "sources_hint": "산업통상부 월간 발표 (1월 초 발표 뒤 확인)"
+      "status": "발행",
+      "sources_hint": "산업통상부 월간 발표 (1월 초 발표 뒤 확인)",
+      "url": "https://jinhwoikoo24-netizen.github.io/yujinbiotex/news/korea-textile-export-dec.html"
     },
     {
       "id": "20270102-4",
